@@ -36,6 +36,21 @@
 
 ## Week 45  - 2026
 
+### 06 / 11 / 2026
+
+**Task** : Réaliser la grille d'entretien "exploitant"
+
+**Action details**:
+* Tronc commun
+* Module responsable éditorial
+  
+**Encountered problem**:
+* Très difficile de séparer les questions producteurs et exploitants pour les profils mixtes
+
+**Solution found**:
+* Claude Code arrive plus facilement à faire la distinction et est d'une grande utilité.
+
+
 ### 04-05 / 11 / 2026
 
 **Task** : Réaliser la grille d'entretien "producer"
