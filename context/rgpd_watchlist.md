@@ -27,7 +27,13 @@ Chaque point est un avertissement à traiter lors de la conception (registre des
 > **Besoins d'adaptation des personnes interrogées** : recueillir les besoins d'adaptation d'un salarié pour un entretien (accessibilité de la salle, supports, sous-titrage) peut révéler une situation de handicap, donc une donnée de santé (article 9). La demande doit rester facultative et individuelle, jamais posée en groupe, et seule l'adaptation nécessaire est consignée, sans sa cause. L'information n'est pas conservée au-delà de l'organisation de l'entretien.
 
 > [!WARNING]
+> **Documents remis après les entretiens** : une capture d'écran, un tableur de suivi ou un bilan transmis par un exploitant peut contenir des données personnelles (pseudos d'internautes, signalements, coordonnées d'annonceurs). Ils sont demandés débarrassés de ces données, ou conservés avec les notes d'entretien et supprimés avec elles.
+
+> [!WARNING]
 > **Questionnaire aux bêta-testeurs** : un questionnaire envoyé par les community managers collecte des données personnelles (identité, habitudes culinaires, éventuellement des données de santé ou religieuses au travers des préférences alimentaires). L'outil de collecte est un sous-traitant, la finalité doit être annoncée et les questions limitées au strict nécessaire.
+
+> [!WARNING]
+> **Activité des bêta-testeurs collectée avant d'être exploitée** : le MVP enregistre déjà l'activité des bêta-testeurs (connexions, recherches, interactions), alors que les indicateurs qui la justifient ne sont pas encore définis. Le principe de limitation des finalités impose de déterminer et d'annoncer la finalité **avant** la collecte, et la minimisation de ne conserver que ce qu'elle exige. Les bêta-testeurs doivent en être informés, et ce qui a été collecté sans finalité établie doit être réexaminé, voire supprimé, une fois les besoins des exploitants recueillis.
 
 ## Plateforme existante
 
@@ -117,6 +123,9 @@ Chaque point est un avertissement à traiter lors de la conception (registre des
 > **Inférences sur les habitudes alimentaires** : analyser la régularité d'usage, les repas occasionnels (repas de fête) ou les recettes réalisées peut révéler indirectement des données sensibles, par exemple une pratique religieuse à travers les fêtes célébrées.
 
 > [!WARNING]
+> **Avis recueillis par l'intelligence collective** : chaque avis sur la saisonnalité, le type de plat ou, à terme, le caractère local d'une recette est rattaché à son auteur. Croisé avec sa ville, il peut renseigner sur ses habitudes. Seul le résultat agrégé est utile à l'équipe métier : les avis individuels n'ont pas à lui être exposés, et leur durée de conservation doit être limitée à la validation de l'information.
+
+> [!WARNING]
 > **Réactions par smileys classées par humeur** : elles révèlent l'état émotionnel exprimé par l'utilisateur.
 
 > [!WARNING]
@@ -126,6 +135,9 @@ Chaque point est un avertissement à traiter lors de la conception (registre des
 
 > [!WARNING]
 > **Données pseudonymisées** : des identifiants pseudonymisés dans l'entrepôt de données restent des données personnelles, soumises au RGPD. Seules des données réellement anonymisées en sortent.
+
+> [!WARNING]
+> **Accès des exploitants internes aux données individuelles** : la plupart des décisions métier (ligne éditoriale, plan d'animation, bilans de campagne) reposent sur des données agrégées. L'accès aux données d'un utilisateur identifiable (son engagement, sa régularité, son historique de modération) doit être réservé aux rôles dont la mission l'exige, par exemple les community managers pour attribuer des récompenses ou les modérateurs pour traiter un signalement. Il doit être encadré par des habilitations et tracé.
 
 ## Assistant de cuisine
 
