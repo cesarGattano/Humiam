@@ -40,24 +40,24 @@ Légende des colonnes : **TC** = tronc commun (Rôle = rôle et activités, Réc
 
 | Rubrique | TC Rôle | TC Récit | TC Irr. | TC Att. | Chef | Photo | Nutri | CM | Modé | Part. | RE | **Total** |
 |---|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
-| Processus | 2 | 5 | 2 | 1 | – | 2 | 6 | 8 | 5 | 3 | 1 | **35** |
-| Temporalité | 1 | 3 | 2 | – | – | – | – | 3 | 1 | 3 | 3 | **16** |
-| Gouvernance | 1 | 1 | – | – | 2 | 2 | 2 | 4 | 2 | 3 | 6 | **23** |
-| Données | – | 1 | – | – | – | – | – | 7 | 3 | 6 | 2 | **19** |
+| Processus | 2 | 5 | 3 | 1 | – | 2 | 6 | 8 | 2 | 3 | 1 | **33** |
+| Temporalité | 1 | 3 | 2 | – | – | – | – | 2 | – | 2 | 3 | **13** |
+| Gouvernance | 1 | 1 | – | – | 2 | 2 | – | 1 | – | 2 | 4 | **13** |
+| Données | – | 1 | – | – | – | – | – | 8 | 3 | 5 | 2 | **19** |
 | Caractérisation | – | 1 | – | – | 2 | 1 | 2 | 2 | – | – | – | **8** |
-| Sources extérieures | – | 1 | – | – | 1 | – | 2 | 2 | 1 | 3 | 1 | **11** |
-| Volume | – | 1 | – | – | – | 1 | 2 | 1 | 2 | 1 | – | **8** |
-| Qualité | – | 3 | – | – | 1 | 2 | 3 | 4 | 1 | 1 | 2 | **17** |
-| Métadonnées | – | 1 | – | – | 5 | 1 | 1 | 1 | 3 | – | 2 | **14** |
-| Accès | – | 4 | – | – | – | 2 | 1 | – | 1 | 4 | 1 | **13** |
-| Juridique | – | 2 | – | – | 1 | 5 | 1 | 2 | 5 | 3 | – | **19** |
+| Sources extérieures | – | 1 | – | – | 1 | – | 2 | 2 | – | 3 | 1 | **10** |
+| Volume | – | 1 | 1 | – | – | 1 | 2 | 1 | 2 | 1 | – | **9** |
+| Qualité | – | 3 | – | – | 1 | 2 | 3 | 3 | 1 | 1 | – | **14** |
+| Métadonnées | – | 1 | – | – | 5 | 1 | 1 | 1 | 1 | – | 2 | **12** |
+| Accès | – | 4 | – | – | – | 2 | 1 | – | 1 | 1 | 1 | **10** |
+| Juridique | – | 2 | – | – | 1 | 5 | 1 | 2 | 3 | 1 | – | **15** |
 | Stockage | – | 1 | – | – | – | 1 | – | 3 | 2 | 1 | 2 | **10** |
 | Cycle de vie | – | 2 | – | – | 1 | 2 | 1 | 2 | 4 | 2 | 1 | **15** |
 | Accessibilité | – | 1 | – | – | – | 2 | 1 | – | – | – | 1 | **5** |
 | Éco-conception | – | 1 | – | – | – | 3 | – | – | – | – | 1 | **5** |
-| *Relances étiquetées* | *4* | *23* | *4* | *1* | *12* | *18* | *22* | *36* | *23* | *24* | *20* | *187* |
+| *Relances étiquetées* | *4* | *23* | *6* | *1* | *12* | *18* | *20* | *33* | *15* | *19* | *16* | *167* |
 
-S'y ajoutent les relances portant une étiquette de méthode : **[Groupe]** dans Rôle, Récit et Irritants, **[Priorisation]** dans Attentes.
+S'y ajoutent les relances portant une étiquette de méthode : **[Groupe]** dans Rôle, Récit et Irritants, **[Priorisation]** dans Irritants et Attentes.
 
 ## Constats
 
@@ -66,3 +66,4 @@ S'y ajoutent les relances portant une étiquette de méthode : **[Groupe]** dans
 * **Module chef cuisinier·ère** : aucune relance propre en Accès, Stockage, Temporalité, Volume ni Données. Ces rubriques reposent entièrement sur le récit du tronc commun.
 * **Éco-conception** : rubrique dédiée, centrée sur la sobriété des contenus et de leur stockage, la conception du service relevant des équipes techniques. Posée à tous les rôles dans le récit (copies et versions conservées), approfondie dans le module photographe / vidéaste (poids, formats, fichiers bruts), et côté gouvernance dans le module responsable éditorial·e (sobriété fixée par la ligne éditoriale). Elle rejoint la minimisation du RGPD : ne produire et ne conserver que ce qui sert.
 * **Traitements appliqués** : critère explicite de C1, porté par l'étiquette Processus. Les relances qui nomment explicitement les traitements se trouvent dans le récit du tronc commun et dans le module photographe / vidéaste.
+* **Gouvernance des modules nutritionniste et modérateur·rice** : aucune relance propre. Les relances de gouvernance de ces modules portaient sur des décisions (suite donnée à un écart avec une marque, décisions de modération) : elles ont été rapatriées dans la grille des exploitants (voir [consumers_traceability_matrix.md](consumers_traceability_matrix.md)). Côté production, la gouvernance de leurs données repose sur le récit du tronc commun.
