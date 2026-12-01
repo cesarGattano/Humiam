@@ -76,7 +76,7 @@ Les rôles marqués d'un astérisque (\*) ont été **recrutés pour la nouvelle
 | Photographe / vidéaste | 2 | Crée les médias qui enrichissent les recettes |
 | Nutritionniste\* | 2 | Définit l'échelle du caractère sain des recettes et apporte son expertise, en s'appuyant sur les données nutritionnelles ouvertes |
 | Modérateur·rice | 3 | Assure la qualité et la légalité des contenus publiés |
-| Community manager | 2 | Anime la communauté ; sur la nouvelle plateforme, récompensera les actions des utilisateurs (aucun système de récompense n'existe sur la plateforme actuelle) |
+| Community manager | 2 | Analyse, d'un point de vue métier, les choix et le comportement des internautes, et oriente avec les chefs cuisiniers la création des contenus maison ; sur la nouvelle plateforme, fidélisera les utilisateurs à un usage régulier par des animations et un système de récompense (ni l'un ni l'autre n'existe sur la plateforme actuelle) |
 
 ## Équipe support (4)
 

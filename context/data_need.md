@@ -7,6 +7,8 @@
 
 ## Contexte
 
+### Plateforme actuelle
+
 * Humiam exploite déjà une **plateforme actuelle** de recettes :
   * collection de **recettes communautaires**, publiées par les internautes inscrits ;
   * recettes consultables et trouvables par **recherche par mot-clé** uniquement ;
@@ -14,12 +16,14 @@
   * aucun suivi des consultations, aucune personnalisation pour un abonné ;
   * l'ensemble est devenu difficile à utiliser et **irritant** pour les internautes ;
   * la publicité en particulier est devenue trop intrusive dans l'expérience.
+
+### Nouvelle plateforme
+
 * Le projet consiste à **créer une nouvelle plateforme**, indépendante de l'actuelle, de façon modulaire.
 * La nouvelle plateforme s'accompagne de **deux orientations stratégiques nouvelles** :
   * **alimentation saine** : sur la plateforme actuelle, aucun objectif explicite ne visait à promouvoir des recettes saines ; les chefs cuisiniers le faisaient de façon implicite, dans leur pratique. Avec la nouvelle plateforme, l'entreprise fait de ce thème, en progression dans le monde de la cuisine, un axe explicite ;
   * **publicité par recettes sponsorisées** : nouvelle activité commerciale que l'entreprise souhaite explorer, auprès des restaurateurs comme des représentants de marque (voir [business_model.md](business_model.md)).
 * Ces orientations justifient des **recrutements** : les deux nutritionnistes et le chargé·e de partenariats (voir [internal_roles.md](internal_roles.md)).
-* Une **version MVP** de la nouvelle plateforme est mise à disposition d'un **panel de bêta-testeurs**, qui alimente ses premières données par une pratique régulière. Une fois validée, elle **remplace** la plateforme actuelle, qui est **fermée à moyen terme**.
 * Les deux plateformes sont indépendantes : **aucun compte n'est repris** de la plateforme actuelle.
 * Les données disponibles au départ pour la nouvelle plateforme sont :
   * les **recettes communautaires de la plateforme actuelle**, dont la reprise reste à trancher (voir [Paramètres laissés ouverts](#paramètres-laissés-ouverts)) ;
@@ -29,6 +33,25 @@
 * Objectifs principaux de la plateforme :
     1. faciliter le quotidien des personnes en cuisine en leur permettant de gérer des catalogues de recettes et de facilement retrouver une recette pour préparer un repas.
     2. commencer à constituer une communauté d'utilisateurs autour du besoin de préparer à manger tous les jours et leur permettre d'interagir via des partages de recettes et des smileys en réaction aux recettes.
+
+### MVP
+
+* Une **version MVP** de la nouvelle plateforme est mise à disposition d'un **panel de bêta-testeurs**, qui alimente ses premières données par une pratique régulière. Une fois validée par la **direction**, elle **remplace** la plateforme actuelle, qui est **fermée à moyen terme**.
+* Le MVP comprend déjà :
+  * les **recettes des bêta-testeurs**, qui commencent à publier leurs propres recettes ;
+  * les premiers **contenus maison**, que l'équipe métier commence à produire ;
+  * les **catalogues** et les espaces personnels « **Inspiration** » et « **Cuisine** » (voir [Espaces personnels](#espaces-personnels)) ;
+  * la **recherche** par mot-clé, par ingrédients et par temps disponible ;
+  * les **réactions par smileys**, l'**abonnement** à un autre utilisateur et le **partage** de recettes ;
+  * l'**assistant pas à pas** (voir [Besoin premier](#besoin-premier)) ;
+  * une **première version de l'intelligence collective**, qui permet d'étiqueter la **saisonnalité** et le **type de plat** des recettes (voir [Tendances](#tendances)).
+* L'**activité** des bêta-testeurs est **collectée** (connexions, recherches, interactions), mais pas encore exploitée : aucun indicateur ni aucune restitution n'est disponible pour l'équipe métier. C'est l'objet du projet data.
+* Ne sont pas encore en place :
+  * le **système de récompenses** ;
+  * les **animations** de la communauté, qui n'existent pas non plus sur la plateforme actuelle ;
+  * le **parcours d'initiation** des nouveaux inscrits ;
+  * l'**affichage du caractère sain**, dont l'échelle reste à définir par les nutritionnistes ;
+  * les **recettes sponsorisées** : aucun partenariat n'est encore signé (voir [data_producers.md](data_producers.md)).
 
 ## Besoin premier
 
@@ -50,7 +73,7 @@ En plus de ses catalogues, chaque utilisateur dispose de deux espaces distincts 
 ## Commanditaire
 
 * **Sponsor** : la **direction** finance le projet et arbitre ses orientations.
-* **Expression du besoin** : le **responsable éditorial·e** et le **product manager**, épaulés des **community managers**.
+* **Expression du besoin** : le **responsable éditorial·e**, épaulé·e des **community managers**.
 * La grande majorité des données sont publiées par les utilisateurs. Sur la nouvelle plateforme, les premières données sont produites par le **panel de bêta-testeurs**.
 * L'équipe métier fournit des recettes de haute qualité suivant un fil conducteur qui évoluera au fil des saisons. Elle promeut une alimentation saine et de saison, favorisant les produits locaux.
 * La communauté n'est pas commanditaire : elle est **bénéficiaire** du projet. Le commanditaire porte sa voix au sein de l'organisation.
