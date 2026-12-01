@@ -1,4 +1,4 @@
-# Brouillon de la grille d'entretien des producteurs de données
+# Grille d'entretien des producteurs de données
 
 > Notions générales sur l'entretien semi-directif : voir [notions.md](notions.md).
 
@@ -22,12 +22,13 @@
 * Comprendre les activités, les processus et les données impliqués chez Humiam
 * Identifier les points irritants et les points bloquants de la plateforme actuelle
 * Comprendre l'impact de la nouvelle plateforme sur les activités de production, à l'aune de ses enjeux stratégiques : alimentation saine désormais explicite, nouvelle activité de recettes sponsorisées, lancement d'un MVP auprès d'un panel de bêta-testeurs
+* Préciser les mesures envisagées et les paramètres laissés ouverts du besoin
 
 #### Questions auxquelles on cherche à répondre à la suite des entretiens
 
 > Deux types d'étiquettes sont utilisés dans la grille :
 > * **étiquettes de rubrique**, en italique entre parenthèses, par exemple *(Stockage)* : chaque relance porte la ou les rubriques ci-dessous auxquelles elle contribue ;
-> * **étiquettes de méthode**, en gras entre crochets : **[Tronc commun]** signale un bloc posé à tous les rôles, **[Groupe]** une relance propre à l'entretien de groupe, **[Priorisation]** le classement des attentes, qui alimente la priorisation des fonctionnalités.
+> * **étiquettes de méthode**, en gras entre crochets : **[Tronc commun]** signale un bloc posé à tous les rôles, **[Groupe]** une relance propre à l'entretien de groupe, **[Priorisation]** une relance qui alimente la priorisation des fonctionnalités (classement des attentes, gravité d'un irritant…).
 
 **Données**
 * Quelles sont les données produites ?
@@ -98,7 +99,7 @@ Chaque entretien mêle un tronc commun avec un module spécifique au rôle inter
 4. **[Tronc commun]** Irritants et bloquants de l'existant
 5. **[Tronc commun]** Attentes vis-à-vis de la nouvelle plateforme
 
-## Corps du Guide d'entretien
+## Corps du guide d'entretien
 
 ### Introduction de l'entretien
 
@@ -121,7 +122,9 @@ Chaque entretien mêle un tronc commun avec un module spécifique au rôle inter
 
 > Les blocs **[Tronc commun]** s'appliquent à tous les rôles ; les modules spécifiques ne s'appliquent qu'au rôle concerné.
 >
-> Le ou la responsable éditorial·e, seul·e dans son rôle, est interrogé individuellement : les relances **[Groupe]** sont alors sans objet.
+> Le ou la responsable éditorial·e et le ou la chargé·e de partenariats, seul·e·s dans leur rôle, sont interrogé·e·s individuellement : les relances **[Groupe]** sont alors sans objet.
+>
+> ⚠️ Profils mixtes : les nutritionnistes, les community managers, les modérateurs, le ou la chargé·e de partenariats et le ou la responsable éditorial·e sont aussi interrogés avec la grille des exploitants, lors d'un entretien séparé mené après celui-ci.
 >
 > ⚠️ Rôles recrutés pour la nouvelle plateforme (nutritionnistes, chargé·e de partenariats) : ils n'ont pas d'expérience de la plateforme actuelle ; adapter les questions en conséquence.
 > * Nutritionnistes : l'**existant** correspond à leur expérience antérieure et au travail de préparation mené depuis leur arrivée.
@@ -201,7 +204,7 @@ Notes :
 >
 > Lien avec le besoin : questions métier *[Tendances](../../../context/data_need.md#tendances)*, *[Caractère sain](../../../context/data_need.md#caractère-sain)*, *[Caractère local](../../../context/data_need.md#caractère-local)*, *[Accueil des contenus maison](../../../context/data_need.md#accueil-des-contenus-maison)* ; axe *[Recettes en graphe](../../../context/data_need.md#recettes-en-graphe)* ; [paramètres ouverts](../../../context/data_need.md#paramètres-laissés-ouverts) *arbitrage de la saisonnalité entre calcul automatique et intelligence collective* et *modalités de l'intelligence collective pour le caractère local*.
 >
-> Exigences transverses : aucune exigence spécifique identifiée.
+> Exigences transverses : *RGPD* (sans objet : les recettes maison ne contiennent pas de données personnelles, hormis le nom de leur auteur, salarié de Humiam), *accessibilité* (structure de la recette lisible par un lecteur d'écran : étapes distinctes, quantités et unités explicites), *éco-conception* (sans objet pour le texte des recettes, léger ; le poids des médias relève du module photographe / vidéaste).
 >
 > *Durée indicative : 15 min*
 
@@ -292,11 +295,11 @@ Notes :
 
 ##### Module : Nutritionniste
 
-> Objectif : comprendre comment les nutritionnistes, recrutés pour la nouvelle plateforme, évaluaient le caractère sain d'une recette dans leur expérience antérieure et comment l'échelle Humiam est envisagée : sur quelles données elle repose, comment elle s'applique aux recettes, quel arbitrage est fait entre le calcul automatique et l'expertise, et comment sont vérifiées les données nutritionnelles des marques.
+> Objectif : comprendre comment les nutritionnistes, recrutés pour la nouvelle plateforme, évaluaient le caractère sain d'une recette dans leur expérience antérieure et comment l'échelle Humiam est envisagée : sur quelles données elle repose, comment elle s'applique aux recettes, quel arbitrage est fait entre le calcul automatique et l'expertise, et comment sont vérifiées les données nutritionnelles des marques. Les actions et décisions fondées sur le caractère sain des recettes, dont la suite donnée à un écart avec les données d'une marque, relèvent de la grille des exploitants.
 >
 > Lien avec le besoin : question métier *[Caractère sain](../../../context/data_need.md#caractère-sain)* ; axe *[Données nutritionnelles](../../../context/data_need.md#données-nutritionnelles)* ; [paramètres ouverts](../../../context/data_need.md#paramètres-laissés-ouverts) *échelle du caractère sain* et *articulation entre les données nutritionnelles des marques et l'évaluation de Humiam*.
 >
-> Exigences transverses : *accessibilité* (lisibilité du score).
+> Exigences transverses : *RGPD* (sans objet : l'évaluation porte sur les recettes, pas sur les personnes), *accessibilité* (score compréhensible sans les couleurs), *éco-conception* (nouveau calcul du score limité aux recettes créées ou modifiées, plutôt qu'un recalcul systématique de l'ensemble).
 >
 > *Durée indicative : 25 min*
 
@@ -338,10 +341,8 @@ Notes :
 *Données des marques*
 * *(Processus)* Comment envisagez-vous de contrôler les données nutritionnelles publiées par une marque ?
   * *(Volume)* Combien de contrôles cela représenterait-il ?
-  * *(Gouvernance)* En cas d'écart entre les données de la marque et votre évaluation, que se passe-t-il ?
-  * *(Gouvernance)* Qui décide de la donnée conservée ?
 
-*Restitution*
+*Affichage du score*
 * *(Processus)* Comment imaginez-vous l'affichage du score sur une recette ?
   * *(Accessibilité)* Le score resterait-il compréhensible sans les couleurs, par exemple pour une personne daltonienne ?
 
@@ -351,13 +352,13 @@ Notes :
 
 ##### Module : Community manager
 
-> Objectif : recueillir, à travers le regard du porte-parole de la communauté, les usages et irritants des internautes sur la plateforme actuelle, en l'absence de toute donnée d'usage mesurée ; comprendre l'organisation du panel de bêta-testeurs et de leurs retours ; comprendre les données produites directement par les community managers (animations, récompenses, intelligence collective) et les données personnelles qu'ils manipulent.
+> Objectif : recueillir, à travers le regard du porte-parole de la communauté, les usages et irritants des internautes sur la plateforme actuelle, en l'absence de toute donnée d'usage mesurée ; comprendre l'organisation du panel de bêta-testeurs et de leurs retours ; comprendre les données produites directement par les community managers (animations et récompenses envisagées, intelligence collective) et les données personnelles qu'ils manipulent. L'exploitation des données pour décider (régularité, concrétisation, retours des bêta-testeurs, intelligence collective, animations, récompenses) relève de la grille des exploitants.
 >
 > Lien avec le besoin : questions métier *[Interactivité](../../../context/data_need.md#interactivité)*, *[Tendances](../../../context/data_need.md#tendances)*, *[Accueil des contenus maison](../../../context/data_need.md#accueil-des-contenus-maison)*, *[Régularité d'usage](../../../context/data_need.md#régularité-dusage)*, *[Concrétisation](../../../context/data_need.md#concrétisation)* ; axe *[Activité et réactions](../../../context/data_need.md#activité-et-réactions)* ; [paramètres ouverts](../../../context/data_need.md#paramètres-laissés-ouverts) *reprise des recettes de la plateforme actuelle*, *poids de chaque niveau d'engagement*, *fenêtre de temps des tendances*, *arbitrage de la saisonnalité entre calcul automatique et intelligence collective* et *modalités de l'intelligence collective pour le caractère local*.
 >
-> Exigences transverses : *RGPD* (données sur les internautes et les bêta-testeurs, verbatims, réactions révélant une humeur, récompenses).
+> Exigences transverses : *RGPD* (données sur les internautes et les bêta-testeurs, verbatims, réactions révélant une humeur, récompenses), *accessibilité* (récompenses et animations présentées aux utilisateurs, questionnaires adressés aux bêta-testeurs), *éco-conception* (conservation des retours des bêta-testeurs et des données sur les internautes limitée à leur usage, en écho à la minimisation du RGPD).
 >
-> ⚠️ Profil mixte : les community managers sont aussi interrogés avec la grille des exploitants. Leur témoignage rapporte une **perception** de la communauté, à confronter plus tard aux données mesurées du MVP.
+> ⚠️ Porte-parole : le témoignage des community managers rapporte une **perception** de la communauté, à confronter plus tard aux données d'activité collectées par le MVP, une fois exploitées.
 >
 > *Durée indicative : 40 min*
 
@@ -381,7 +382,6 @@ Notes :
 *Usage et régularité*
 * *(Stockage)* Puisque la plateforme ne permet pas d'organiser ses recettes, comment les internautes s'y prennent-ils ?
 * *(Temporalité)* À quel rythme les internautes reviennent-ils sur la plateforme, selon vous ?
-  * *(Temporalité)* Pour vous, qu'est-ce qu'un internaute « régulier » ?
   * *(Données)* Quand l'usage est occasionnel, à quel besoin correspond-il (repas de fête, événement…) ?
 * *(Processus)* Que se passe-t-il quand un internaute ne trouve pas ce qu'il cherche ?
 * *(Données)* Quels sont, selon vous, les cinq usages les plus importants de la plateforme aujourd'hui ?
@@ -400,17 +400,15 @@ Notes :
 
 *Panel de bêta-testeurs*
 * *(Processus, Volume)* Comment les bêta-testeurs ont-ils été choisis, et combien sont-ils ?
-  * *(Processus)* Comment allez-vous recueillir leurs retours d'expérience ?
-  * *(Caractérisation)* Sous quelle forme ces retours arriveront-ils (questionnaires, messages libres, entretiens…) ?
-  * *(Stockage)* Où ces retours seront-ils stockés ?
-  * *(Gouvernance)* Qui sera chargé de traiter ces retours ?
-  * *(Gouvernance)* Qui prendra les décisions sur la base de leur synthèse ?
-  * *(Processus)* Comment la collaboration avec le product owner est-elle prévue sur ce sujet ?
+  * *(Processus)* Comment recueillez-vous leurs retours d'expérience ?
+  * *(Caractérisation)* Sous quelle forme ces retours arrivent-ils (questionnaires, messages libres, entretiens…) ?
+  * *(Stockage)* Où ces retours sont-ils stockés ?
 
 *Réactions par smileys*
 * *(Données)* Quand un internaute réagit à une recette, que cherche-t-il à exprimer, selon vous ?
   * *(Métadonnées)* Comment classeriez-vous les différentes réactions possibles ?
-  * *(Gouvernance)* Qui est responsable de cette classification ?* *(Données)* Parmi les gestes d'un internaute (réagir, sauvegarder, partager, refaire une recette…), lesquels traduisent selon vous un vrai attachement à une recette ?
+  * *(Gouvernance)* Qui est responsable de cette classification ?
+* *(Données)* Parmi les gestes d'un internaute (réagir, sauvegarder, partager, refaire une recette…), lesquels traduisent selon vous un vrai attachement à une recette ?
 
 ***Productions directes***
 
@@ -422,8 +420,8 @@ Notes :
   * *(Sources extérieures)* Sur quelles informations extérieures (calendrier des fêtes, saisons…) vous appuierez-vous pour construire le plan d'animation de l'année ?
 
 *Intelligence collective*
-* *(Processus)* Comment envisagez-vous de solliciter l'avis de la communauté, par exemple sur la saisonnalité ou le caractère local d'une recette ?
-  * *(Qualité, Gouvernance)* À partir de combien d'avis convergents considérer qu'une information est validée ? Qui tranche en cas de désaccord ?
+* *(Processus)* Comment sollicitez-vous l'avis des bêta-testeurs sur la saisonnalité et le type d'un plat ?
+  * *(Processus)* Et qu'envisagez-vous pour le caractère local d'un plat ?
 
 ***Transverse***
 
@@ -438,15 +436,15 @@ Notes :
 
 ##### Module : Modérateur·rice
 
-> Objectif : comprendre le circuit d'une décision de modération, les données qu'elle produit et transforme (statut, motif, date, auteur) ainsi que leur conservation ; comprendre le traitement des demandes juridiques ; évaluer l'état du stock de recettes communautaires de la plateforme actuelle.
+> Objectif : comprendre les données que produit une décision de modération (statut, motif, date, auteur), leur stockage, leur accès et leur conservation, ainsi que le devenir des contenus modérés ; évaluer l'état du stock de recettes communautaires de la plateforme actuelle. Les informations sur lesquelles reposent les décisions de modération et les actions qui les suivent, dont l'origine des recettes pour les demandes juridiques, relèvent de la grille des exploitants.
 >
 > Lien avec le besoin : question métier *[Interactivité](../../../context/data_need.md#interactivité)* (origine des recettes et demandes juridiques) ; [paramètre ouvert](../../../context/data_need.md#paramètres-laissés-ouverts) *reprise des recettes de la plateforme actuelle*.
 >
-> Exigences transverses : *RGPD* (auteur du contenu modéré, émetteur du signalement, sanctions sur un compte, conservation des contenus supprimés).
+> Exigences transverses : *RGPD* (auteur du contenu modéré, émetteur du signalement, sanctions sur un compte, conservation des contenus supprimés), *accessibilité* (messages adressés à l'auteur d'un contenu modéré : notification, explication, voie de contestation), *éco-conception* (durée de conservation des contenus supprimés et de l'historique des décisions limitée au besoin de preuve).
 >
 > *Durée indicative : 25 min*
 
-* Racontez-moi la dernière fois que vous avez dû modérer un contenu sur la plateforme actuelle.
+* Prenons la dernière décision de modération que vous avez prise : quelle trace en reste-t-il aujourd'hui ?
 
 ---
 Notes :
@@ -455,19 +453,12 @@ Notes :
 
 **Relance**
 
-*Stratégie de modération*
-* *(Processus)* Un contenu est-il modéré avant sa publication, après un signalement, lors d'un contrôle aléatoire, ou autrement ?
-  * *(Processus, Métadonnées)* Sur quoi vous appuyez-vous pour prendre une décision ? Ces critères sont-ils écrits quelque part ?
-  * *(Métadonnées)* Quelles sont les différentes décisions possibles ?
-
-*Traitement des signalements*
+*Signalements*
 * *(Processus)* Qui signale un contenu, et par quel moyen ?
-  * *(Gouvernance)* Qui analyse le signalement ?
-  * *(Gouvernance)* Qui prend la décision ?
-* *(Volume)* Combien de signalements recevez-vous par semaine ?
-  * *(Temporalité)* Combien de temps faut-il pour traiter un signalement ?
+  * *(Volume)* Combien de signalements recevez-vous par semaine ?
 
 *Données de modération*
+* *(Métadonnées)* Quelles sont les différentes décisions de modération possibles ?
 * *(Données)* Que gardez-vous comme trace d'une décision de modération ?
   * *(Stockage)* Où ces traces sont-elles consignées ?
   * *(Accès)* Qui peut consulter cet historique ?
@@ -478,11 +469,6 @@ Notes :
 * *(Données, Juridique)* Quelles sont les conséquences pour l'auteur d'un contenu supprimé ?
   * *(Juridique)* L'auteur est-il prévenu ? Reçoit-il une explication ?
   * *(Processus, Juridique)* Comment peut-il contester la décision ?
-
-*Suppression massive*
-* *(Processus, Juridique)* Racontez-moi s'il y a déjà eu une suppression massive de contenus, par exemple toutes les recettes issues d'un livre ou d'un site.
-  * *(Juridique, Sources extérieures)* Qui a fait la demande ?
-  * *(Métadonnées)* Comment avez-vous retrouvé les contenus concernés ?
 
 *Reprise des données*
 * *(Volume)* Combien de recettes communautaires compte aujourd'hui la plateforme actuelle, et combien de médias les accompagnent ?
@@ -495,11 +481,11 @@ Notes :
 
 ##### Module : Chargé·e de partenariats
 
-> Objectif : comprendre l'état du projet de la nouvelle forme de campagne publicitaire et les documents déjà produits, comprendre les attentes des prospects, comprendre le déroulé d'une campagne telle qu'elle est imaginée actuellement, les données, les restitutions, les délais, comprendre quelles données sont contractuelles.
+> Objectif : comprendre l'état du projet de la nouvelle forme de campagne publicitaire et les documents déjà produits, comprendre les attentes des prospects, comprendre le déroulé d'une campagne telle qu'elle est imaginée actuellement, les données, les délais, comprendre quelles données sont contractuelles. Le suivi et le bilan des campagnes, leur restitution aux partenaires et les décisions qui en découlent relèvent de la grille des exploitants.
 >
 > Lien avec le besoin : questions métier *[Visibilité générale](../../../context/data_need.md#visibilité-générale)*, *[Ciblage géographique](../../../context/data_need.md#ciblage-géographique-restaurateurs)*, *[Engagement](../../../context/data_need.md#engagement-représentants-de-marque)* ; [paramètre ouvert](../../../context/data_need.md#paramètres-laissés-ouverts) *articulation entre les données nutritionnelles publiées par les marques et l'évaluation de Humiam*.
 >
-> Exigences transverses : *RGPD* (coordonnées des annonceurs, restitution agrégée, consentement au ciblage géographique), *accessibilité* (mention « sponsorisé » perceptible par tous).
+> Exigences transverses : *RGPD* (coordonnées des annonceurs, consentement au ciblage géographique), *accessibilité* (mention « sponsorisé » perceptible par tous), *éco-conception* (poids et formats des médias fournis par les annonceurs, conservation des documents de campagne).
 >
 > ⚠️ Projet en cours : aucun partenariat n'est encore signé, le module recueille des **intentions** plutôt que des pratiques. Pour chaque élément évoqué, demander s'il est **décidé**, **en cours** de décision ou encore **ouvert** : les éléments décidés deviennent des exigences, les éléments ouverts alimentent les paramètres laissés ouverts du besoin. Un second entretien est à prévoir après la signature des premiers partenariats.
 >
@@ -524,8 +510,6 @@ Notes :
 * *(Données, Processus)* Qu'est-ce qui est saisi, et par qui ?
   * *(Données, Sources extérieures)* Qu'est-ce que l'annonceur doit fournir ?
   * *(Données)* Qu'est-ce que Humiam doit produire pour l'annonceur ?
-  * *(Accès)* Comment lui transmet-on ces informations ?
-  * *(Temporalité)* À quelle fréquence les bilans sont-ils faits ?
   * *(Qualité, Gouvernance)* Qui vérifie les données fournies par les annonceurs (médias, données nutritionnelles, accessibilité) ?
 
 *Prospects et signatures de contrats*
@@ -541,11 +525,8 @@ Notes :
 * *(Données)* Comment un restaurateur définit-il la distance pour le ciblage géographique ?
   * *(Sources extérieures)* Qu'ont demandé les restaurateurs approchés sur la zone couverte ?
 
-*Visibilité et engagement*
-* *(Données, Accès)* Quelles preuves les annonceurs approchés souhaitent-ils voir quant à la visibilité de leurs recettes sponsorisées ?
-  * *(Gouvernance)* Qui fixe les objectifs en matière d'engagement ?
-  * *(Juridique, Gouvernance)* Que se passe-t-il s'ils ne sont pas atteints ?
-* *(Juridique, Accès)* Que prévoyez-vous de communiquer aux annonceurs sur les utilisateurs qui ont vu ou cliqué leurs recettes ?
+*Objectifs d'engagement*
+* *(Gouvernance)* Qui fixe les objectifs en matière d'engagement ?
 
 *Volume*
 * *(Volume)* Combien de prospects ou de campagnes envisagez-vous la première année ?
@@ -553,11 +534,11 @@ Notes :
 
 ##### Module : Responsable éditorial·e
 
-> Objectif : comprendre les données de cadrage produites par le responsable éditorial (calendrier, ligne éditoriale, objectifs d'accueil des contenus maison) : leur forme, leur stockage, leur fréquence de révision et leur historisation ; comprendre le processus de validation des classifications des recettes.
+> Objectif : comprendre les données de cadrage produites par le responsable éditorial (calendrier, ligne éditoriale, objectifs d'accueil des contenus maison) : leur forme, leur stockage, leur fréquence de révision et leur historisation ; comprendre le référentiel des saisons et des types de plat qui sert à classer les recettes. La validation des classifications relève de la grille des exploitants.
 >
-> Lien avec le besoin : questions métier *[Tendances](../../../context/data_need.md#tendances)*, *[Accueil des contenus maison](../../../context/data_need.md#accueil-des-contenus-maison)* ; [paramètre ouvert](../../../context/data_need.md#paramètres-laissés-ouverts) *arbitrage de la saisonnalité entre calcul automatique et intelligence collective*.
+> Lien avec le besoin : questions métier *[Tendances](../../../context/data_need.md#tendances)*, *[Accueil des contenus maison](../../../context/data_need.md#accueil-des-contenus-maison)*.
 >
-> Exigences transverses : *accessibilité* et *éco-conception* (règles d'accessibilité et de sobriété des contenus fixées par la ligne éditoriale).
+> Exigences transverses : *RGPD* (sans objet : les données de cadrage ne contiennent pas de données personnelles), *accessibilité* et *éco-conception* (règles d'accessibilité et de sobriété des contenus fixées par la ligne éditoriale).
 >
 > *Durée indicative : 20 min*
 
@@ -585,20 +566,16 @@ Notes :
   * *(Données, Métadonnées)* Quelle forme prennent ces objectifs ? À quoi s'appliquent-ils : à chaque recette, à un thème ?
   * *(Temporalité)* Sur quelle période s'appliquent-ils ?
   * *(Stockage)* Où ces objectifs sont-ils consignés ?
-  * *(Qualité)* En l'absence de mesure de consultation, comment savez-vous aujourd'hui si un contenu maison a été bien accueilli ?
   * *(Temporalité)* À quelle fréquence les objectifs sont-ils réévalués ?
 
 *Classification des recettes*
 * *(Processus)* Comment la saisonnalité ou le type de plat d'une recette est-il défini aujourd'hui ?
   * *(Métadonnées)* Existe-t-il une liste écrite des saisons et des types de plat ?
   * *(Gouvernance)* Qui la fait évoluer ?
-  * *(Gouvernance)* Qui valide la classification d'une recette ?
-  * *(Qualité)* Que se passe-t-il quand une recette est mal classée ?
-  * *(Gouvernance)* Sur la nouvelle plateforme, entre le calcul automatique, l'avis de la communauté et la validation de l'équipe métier, qui aura le dernier mot ?
 
 #### **[Tronc commun]** Irritants et bloquants de l'existant
 
-> Objectif : identifier les éléments problématiques de l'existant.
+> Objectif : identifier les freins et les blocages rencontrés dans la production des contenus et des données de l'existant, leurs conséquences et les personnes concernées.
 >
 > *Durée indicative : 10 min*
 
@@ -611,15 +588,18 @@ Notes :
 ---
 
 **Relance** pour chaque élément relevé :
+* **[Priorisation]** Cela vous ralentit-il, ou vous empêche-t-il d'aller plus loin ?
 * *(Processus)* Pouvez-vous me raconter un cas concret où cela s'est produit ?
-* *(Temporalité)* Est-ce que cela arrive souvent ?
+* *(Processus)* Quelles conséquences cela a-t-il eues, à court ou à long terme ?
+* *(Volume)* Combien de personnes cela touche-t-il ?
+* *(Temporalité)* À quelle fréquence cela se produit-il ?
 * *(Processus)* Comment faites-vous actuellement pour contourner ce problème ?
-* *(Temporalité)* Combien de temps cela vous prend-il ?
+  * *(Temporalité)* Combien de temps cela vous prend-il ?
 * **[Groupe]** Est-ce que vous rencontrez tous ce problème ?
 
 #### **[Tronc commun]** Attentes vis-à-vis de la nouvelle plateforme
 
-> Objectif : identifier les attentes et leur priorité.
+> Objectif : identifier les attentes, ce qu'elles changeraient dans le travail de production, et leur priorité.
 >
 > *Durée indicative : 10 min*
 
@@ -655,7 +635,7 @@ Notes :
 #### Résumé et perspectives
 
 * Résumer en quelques points ce qui a été abordé
-* Lister les documents types mentionnés (exemple de fiche recette, modèle de contrat, export…) et convenir de leur envoi
+* Lister les documents types mentionnés (exemple de fiche recette, modèle de contrat, export…) et convenir de leur envoi, débarrassés des données personnelles qu'ils contiendraient
 * Demander s'il y a d'autres personnes à rencontrer pour compléter l'enquête
 * Remercier les participants pour leur temps
 * Expliquer la suite du processus après l'enquête : envoi du compte rendu pour relecture et validation, puis synthèse de l'ensemble des entretiens
