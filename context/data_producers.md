@@ -26,7 +26,7 @@ Ce document sert de base à la grille d'entretien des producteurs de données (�
     * chargé·e de partenariats : uniquement le **projet en cours** (documents déjà produits, échanges avec des prospects), aucune expérience antérieure n'étant supposée ;
   * les **irritants et points bloquants** rencontrés ;
   * les **attentes** vis-à-vis de la nouvelle plateforme.
-* Les profils mixtes, producteurs et exploitants, sont aussi interrogés avec la grille des exploitants.
+* Les profils mixtes, producteurs et exploitants, sont aussi interrogés avec la grille des exploitants, lors d'un **entretien séparé**, mené après celui-ci (voir [data_consumers.md](data_consumers.md#modalités-des-entretiens)). C'est le cas des nutritionnistes, des modérateurs, des community managers, du chargé·e de partenariats et du responsable éditorial·e.
 * À l'issue des entretiens, la **synthèse** de l'ensemble est soumise au responsable éditorial pour validation.
 
 ## Chef cuisinier·ère
@@ -86,7 +86,7 @@ C'est un profil mixte : il est aussi exploitant des données et commanditaire du
 
 Modalités propres à ce rôle :
 
-* **entretien individuel**, centré sur les données de cadrage qu'il est seul à pouvoir décrire (objectifs, calendrier, validation des classifications) : sa vision du besoin est déjà recueillie en tant que commanditaire (voir [data_need.md](data_need.md#commanditaire)). Il peut être mené dans la même séance que l'entretien de la grille des exploitants ;
+* **entretien individuel**, centré sur les données de cadrage qu'il est seul à pouvoir décrire (objectifs, calendrier, validation des classifications) : sa vision du besoin est déjà recueillie en tant que commanditaire (voir [data_need.md](data_need.md#commanditaire)) ;
 * **absence des entretiens des autres rôles** : il encadre l'équipe métier, et sa présence pourrait influencer les réponses ;
 * **validation de la synthèse** de tous les entretiens, une fois ceux-ci terminés.
 
@@ -96,12 +96,11 @@ Le community manager est le **porte-parole** de la communauté, qui représente 
 
 Il produit aussi des données directement :
 
-* **récompenses** attribuées aux utilisateurs, sur la nouvelle plateforme uniquement : la plateforme actuelle n'a aucun système de récompense ;
-* animations de la communauté ;
+* **récompenses** attribuées aux utilisateurs et **animations** de la communauté, sur la nouvelle plateforme uniquement : la plateforme actuelle n'a ni système de récompense ni animation, et le MVP n'en propose pas encore (voir [data_need.md](data_need.md#mvp)) ;
 * synthèse des **retours des bêta-testeurs** ;
 * éventuellement, modalités de l'intelligence collective (saisonnalité, caractère local).
 
-C'est un profil mixte : il épaule le responsable éditorial et le product manager dans l'expression du besoin (voir [data_need.md](data_need.md#commanditaire)), et il est aussi exploitant des données.
+C'est un profil mixte : il épaule le responsable éditorial dans l'expression du besoin (voir [data_need.md](data_need.md#commanditaire)), et il est aussi exploitant des données.
 
 ## Chargé·e de partenariats
 
@@ -121,6 +120,8 @@ Le chargé·e de partenariats a été **recruté pour la nouvelle plateforme** :
 * le déroulé d'une campagne fictive, de la signature au bilan, en distinguant ce qui est décidé, en cours ou encore ouvert.
 
 Ce témoignage recueille des **intentions** plutôt que des pratiques : un second entretien est à prévoir après la signature des premiers partenariats.
+
+Seul·e dans son rôle, le chargé·e de partenariats est interrogé·e en **entretien individuel**.
 
 ## Parties prenantes consultées
 
