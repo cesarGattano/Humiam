@@ -71,6 +71,7 @@ Ce projet s'inscrit dans le cadre de la certification RNCP37638 "Experts en infr
 * **Veille RGPD** : dès qu'une donnée ou une fonctionnalité évoquée soulève un enjeu RGPD, l'ajouter comme avertissement dans [context/rgpd_watchlist.md](context/rgpd_watchlist.md), même si elle n'est pas exploitée dans le projet.
 * **Commits** : format gitmoji conventionnel, en anglais (ex. `docs: :memo: Add interview grid`).
 * **Édition des fichiers** : toujours modifier les fichiers avec l'outil d'édition, par modifications ciblées, pour que César voie le diff dans VSCode. Jamais de script (Python, sed…) pour réécrire un fichier. Relire le fichier avant de le modifier : César peut l'avoir changé entre-temps.
+* **Coquilles** : lors de chaque relecture d'un document, corriger directement les coquilles (orthographe, accords, traits d'union, espaces, typographie française), sans attendre le polissage ni toucher aux formulations. Ne pas les énumérer dans la réponse : César les voit dans le diff. Les choix de formulation restent à César.
 
 ## Exigences transverses du référentiel
 
