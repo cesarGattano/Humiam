@@ -12,7 +12,6 @@
 * **Participants** :
 * **Date** :
 * **Enquêteur** :
-* **Besoins d'adaptation** : à recueillir lors de la prise de rendez-vous (accessibilité de la salle, supports adaptés, sous-titrage en visioconférence, aide technique…)
 * **Durée prévue** : fixée lors de la prise de rendez-vous, selon la disponibilité des personnes interrogées. La grille complète représente l'idéal, environ 1 h 30 à 2 h selon le module ; les questions sont sélectionnées en fonction de la durée retenue. Les durées indiquées pour chaque bloc sont des ordres de grandeur.
 
 ### Objectifs de l'enquête
@@ -208,7 +207,7 @@ Notes :
 >
 > *Durée indicative : 15 min*
 
-* Comment vous y prenez-vous pour que vos recettes soient saines, de saison et à base de produits locaux ?
+* Racontez-moi la dernière recette que vous avez rédigée pour la plateforme, de l'idée à sa publication.
 
 ---
 Notes :
@@ -219,6 +218,8 @@ Notes :
 **Relance**
 
 *Structure de la recette*
+* *(Caractérisation)* Comment avez-vous découpé la préparation en étapes ?
+  * *(Métadonnées)* Comment avez-vous estimé le temps et la difficulté de la recette ?
 * *(Caractérisation)* Comment exprimez-vous les quantités d'ingrédients et le nombre de parts ?
   * *(Caractérisation)* Qu'en est-il des quantités floues (une pincée, selon le goût…) ?
 
@@ -228,6 +229,7 @@ Notes :
   * *(Juridique)* Quelles règles devez-vous respecter quand vous vous inspirez d'une recette existante ?
 
 *Classification*
+* *(Processus)* Le caractère sain de cette recette a-t-il compté dans sa conception ? Comment ?
 * *(Métadonnées)* Comment décidez-vous qu'une recette est de saison ?
   * *(Métadonnées)* Et qu'elle relève d'un type de plat donné (street food, plat de fête…) ?
 * *(Métadonnées)* Quand on parle d'une recette à base de produits locaux, sur quels éléments vous basez-vous ?

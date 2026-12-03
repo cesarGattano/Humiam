@@ -12,7 +12,6 @@
 * **Participants** :
 * **Date** :
 * **Enquêteur** :
-* **Besoins d'adaptation** : à recueillir lors de la prise de rendez-vous (accessibilité de la salle, supports adaptés, sous-titrage en visioconférence, aide technique…), de même que l'adaptation du poste de travail pour consulter les restitutions
 * **Durée prévue** : fixée lors de la prise de rendez-vous, selon la disponibilité des personnes interrogées. La grille complète représente l'idéal, environ 1 h 30 à 2 h selon le module ; les questions sont sélectionnées en fonction de la durée retenue. Les durées indiquées pour chaque bloc sont des ordres de grandeur.
 
 ### Objectifs de l'enquête
@@ -36,6 +35,7 @@
 
 **Processus**
 * Existe-t-il des processus de décision sur la base de ces données ?
+* Quels traitements (calcul, croisement, agrégation…) sont appliqués à ces données avant ou après leur restitution, et par qui ?
 * Quelles sont ces décisions et leurs objectifs ?
 * Sur quels seuils reposent ces décisions ?
 
@@ -87,7 +87,7 @@
 
 **Accessibilité**
 * Les restitutions sont-elles accessibles à tous ?
-* Les postes de travail sont-ils adaptés ? *(traité hors grille, individuellement, lors de la prise de rendez-vous)*
+* Les postes de travail sont-ils adaptés ? *(traité hors grille, individuellement, lors de la prise de rendez-vous : voir l'[introduction](introduction.md))*
 
 **Éco-conception**
 * Certains indicateurs ne sont-ils jamais consultés ?
@@ -163,7 +163,7 @@ Notes :
 
 #### **[Tronc commun]** Récit d'un cas concret par action ou décision
 
-> Objectif : identifier les données exploitées, les granularités, les métadonnées, les processus d'action ou de décision, les modes de restitution, les lieux de stockage, les rythmes d'exécution, les accès.
+> Objectif : identifier les données exploitées, les granularités, les métadonnées, les traitements appliqués, les processus d'action ou de décision, les modes de restitution, les lieux de stockage, les rythmes d'exécution, les accès.
 >
 > *Durée indicative : 25 min*
 
@@ -183,6 +183,8 @@ Notes :
 * ☐ *(Sources extérieures)* Certaines de ces informations sont-elles extérieures à Humiam ?
 * ☐ *(Restitution)* Sous quelle forme ces données vous sont-elles présentées pour aider à l'action ou à la décision ?
 * ☐ *(Restitution, Accessibilité)* Cette présentation est-elle lisible par tous ceux qui s'en servent, par exemple sans s'appuyer uniquement sur les couleurs, ou avec une loupe ou un lecteur d'écran ?
+* ☐ *(Processus)* Ces informations ont-elles été retravaillées (calcul, croisement, agrégation, tableur…) avant de vous parvenir ou après, et par qui ?
+* ☐ *(Stockage)* Où conservez-vous ces informations pour les consulter ou y revenir ?
 * ☐ *(Données, Sources extérieures)* Quelle information vous a manqué qui aurait pu vous aider ?
 * ☐ *(Processus)* Comment avez-vous pallié ce manque ?
 * ☐ *(Métadonnées, Qualité)* Comment savez-vous si une information que vous recevez est pertinente ou fiable pour être prise en compte ?
@@ -246,9 +248,9 @@ Notes :
   * *(Processus)* Que se passe-t-il quand un objectif n'est pas atteint ?
 
 *Validation des classifications*
-* *(Gouvernance)* Pour classer une recette, comment arbitrez-vous entre le résultat d'un calcul automatique et l'avis de la communauté ?
-  * *(Qualité)* Que se passe-t-il quand une recette est mal classée ?
-  * *(Gouvernance)* Sur la nouvelle plateforme, entre le calcul automatique, l'avis de la communauté et la validation de l'équipe métier, qui aura le dernier mot ?
+* *(Gouvernance)* Sur la nouvelle plateforme, pour classer une recette, comment arbitreriez-vous entre le résultat d'un calcul automatique et l'avis de la communauté ?
+  * *(Qualité)* Que se passerait-il si une recette était mal classée ?
+  * *(Gouvernance)* Entre le calcul automatique, l'avis de la communauté et la validation de l'équipe métier, qui aurait le dernier mot ?
 
 *Tendances et engagement*
 * *(Temporalité)* Selon vous, combien de temps une recette reste-t-elle « à la mode » ?
@@ -306,7 +308,8 @@ Notes :
   * *(Qualité)* Un internaute est aujourd'hui jugé occasionnel lorsque, sur les 16 dernières semaines, ses semaines sans visite sont plus nombreuses que ses semaines avec visite. Cette règle correspond-elle à votre regard de métier ?
   * *(Qualité)* Un nouvel inscrit devient régulier après 4 semaines consécutives d'utilisation. Qu'en pensez-vous ?
 * *(Juridique)* Les bêta-testeurs savent-ils que leur activité est enregistrée, et dans quel but ?
-* *(Juridique)* En analysant le comportement d'un internaute, vous est-il déjà arrivé de déduire une information sensible, comme un régime médical ou une pratique religieuse ? Qu'en avez-vous fait ?
+* *(Juridique)* En suivant le comportement des internautes, quelles informations l'outil devrait-il vous empêcher de voir ou de déduire, par exemple un régime médical ou une pratique religieuse ?
+  > ⚠️ Point sensible : la régularité d'usage, les recettes consultées ou réalisées peuvent révéler un régime médical ou une pratique religieuse, données sensibles au sens de l'article 9 du RGPD (voir [rgpd_watchlist.md](../../../context/rgpd_watchlist.md)). Demander en groupe si une telle déduction a déjà été faite reviendrait à faire reconnaître, devant un collègue, un traitement potentiellement non conforme.
 
 *Concrétisation des recherches*
 * *(Qualité)* Aujourd'hui, comment savez-vous si un internaute a trouvé ce qu'il cherchait ?

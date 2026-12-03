@@ -29,7 +29,7 @@ Critères de la grille d'évaluation officielle (annexe 3 du règlement spécifi
 Hors rubriques :
 
 * **Enjeux stratégiques** (intitulé de C1) : portés par les objectifs de l'enquête et par la ligne « Lien avec le besoin » de chaque module, qui renvoie aux questions métier de [data_need.md](../../../context/data_need.md).
-* **Accessibilité des entretiens eux-mêmes** : champ « Besoins d'adaptation » de l'en-tête.
+* **Accessibilité des entretiens eux-mêmes** : besoins d'adaptation recueillis individuellement lors de la prise de rendez-vous, sans en consigner la cause (voir le plan d'enquête de l'[introduction](introduction.md)).
 * **RGPD des entretiens eux-mêmes** : formalités de l'introduction (finalité, conservation, destinataires, confidentialité, consentement).
 
 ## B. Rubriques et blocs de la grille
@@ -40,22 +40,22 @@ Légende des colonnes : **TC** = tronc commun (Rôle = rôle et activités, Réc
 
 | Rubrique | TC Rôle | TC Récit | TC Irr. | TC Att. | Chef | Photo | Nutri | CM | Modé | Part. | RE | **Total** |
 |---|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
-| Processus | 2 | 5 | 3 | 1 | – | 2 | 6 | 8 | 2 | 3 | 1 | **33** |
+| Processus | 2 | 5 | 3 | 1 | 1 | 2 | 6 | 8 | 2 | 3 | 1 | **34** |
 | Temporalité | 1 | 3 | 2 | – | – | – | – | 2 | – | 2 | 3 | **13** |
 | Gouvernance | 1 | 1 | – | – | 2 | 2 | – | 1 | – | 2 | 4 | **13** |
 | Données | – | 1 | – | – | – | – | – | 8 | 3 | 5 | 2 | **19** |
-| Caractérisation | – | 1 | – | – | 2 | 1 | 2 | 2 | – | – | – | **8** |
+| Caractérisation | – | 1 | – | – | 3 | 1 | 2 | 2 | – | – | – | **9** |
 | Sources extérieures | – | 1 | – | – | 1 | – | 2 | 2 | – | 3 | 1 | **10** |
 | Volume | – | 1 | 1 | – | – | 1 | 2 | 1 | 2 | 1 | – | **9** |
 | Qualité | – | 3 | – | – | 1 | 2 | 3 | 3 | 1 | 1 | – | **14** |
-| Métadonnées | – | 1 | – | – | 5 | 1 | 1 | 1 | 1 | – | 2 | **12** |
+| Métadonnées | – | 1 | – | – | 6 | 1 | 1 | 1 | 1 | – | 2 | **13** |
 | Accès | – | 4 | – | – | – | 2 | 1 | – | 1 | 1 | 1 | **10** |
 | Juridique | – | 2 | – | – | 1 | 5 | 1 | 2 | 3 | 1 | – | **15** |
 | Stockage | – | 1 | – | – | – | 1 | – | 3 | 2 | 1 | 2 | **10** |
 | Cycle de vie | – | 2 | – | – | 1 | 2 | 1 | 2 | 4 | 2 | 1 | **15** |
 | Accessibilité | – | 1 | – | – | – | 2 | 1 | – | – | – | 1 | **5** |
 | Éco-conception | – | 1 | – | – | – | 3 | – | – | – | – | 1 | **5** |
-| *Relances étiquetées* | *4* | *23* | *6* | *1* | *12* | *18* | *20* | *33* | *15* | *19* | *16* | *167* |
+| *Relances étiquetées* | *4* | *23* | *6* | *1* | *15* | *18* | *20* | *33* | *15* | *19* | *16* | *170* |
 
 S'y ajoutent les relances portant une étiquette de méthode : **[Groupe]** dans Rôle, Récit et Irritants, **[Priorisation]** dans Irritants et Attentes.
 
