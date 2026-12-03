@@ -1,7 +1,5 @@
 # Grille d'entretien des exploitants de données
 
-> Notions générales sur l'entretien semi-directif : voir [notions.md](notions.md).
-
 ## Préambule du guide d'entretien
 
 ### En-tête
@@ -188,6 +186,7 @@ Notes :
 * ☐ *(Données, Sources extérieures)* Quelle information vous a manqué qui aurait pu vous aider ?
 * ☐ *(Processus)* Comment avez-vous pallié ce manque ?
 * ☐ *(Métadonnées, Qualité)* Comment savez-vous si une information que vous recevez est pertinente ou fiable pour être prise en compte ?
+  * ☐ *(Métadonnées)* Qu'est-ce qui accompagne cette information pour vous y aider : date de mise à jour, provenance, mode de calcul… ?
 * ☐ *(Gouvernance)* Qui est responsable de vous fournir des informations de qualité ?
 * ☐ *(Qualité)* Que se passe-t-il quand les informations sont jugées peu fiables ?
 * ☐ *(Juridique)* Y a-t-il des règles juridiques que vous devez respecter ?
@@ -255,8 +254,8 @@ Notes :
 *Tendances et engagement*
 * *(Temporalité)* Selon vous, combien de temps une recette reste-t-elle « à la mode » ?
   * *(Processus)* Que changerait une durée plus courte ou plus longue ?
-* *(Métadonnées)* Pour juger de l'engagement, un utilisateur qui enregistre une recette dans son espace « Inspiration » ou dans un catalogue compte-t-il plus qu'une réaction par smiley ? Dans quelle mesure ?
-  * *(Métadonnées)* Et l'intention de réaliser la recette, voire sa réalisation déclarée ?
+* *(Données)* Selon vous, qu'est-ce qui montre qu'un utilisateur s'intéresse vraiment à une recette ?
+  * *(Processus)* Pour juger de l'engagement, comment compareriez-vous une réaction par smiley, l'enregistrement de la recette dans son espace « Inspiration » ou dans un catalogue, l'intention de la réaliser et sa réalisation déclarée ?
   * *(Gouvernance, Processus)* Qui devrait fixer l'importance de chaque geste, et sur quelle base ?
 
 *Recherches sans résultat*
@@ -345,7 +344,7 @@ Notes :
 *Animations*
 * *(Processus)* Comment décideriez-vous de la première animation à mettre en place ?
   * *(Processus)* Qu'est-ce qui la déclencherait ?
-  * *(Données)* Quel objectif viserait-elle ?
+  * *(Processus)* Quel objectif viserait-elle ?
   * *(Temporalité)* Combien de temps durerait-elle ?
   * *(Qualité)* Comment jugeriez-vous qu'elle a été utile et efficace ?
 * *(Processus)* Quel poids auraient les tendances dans vos choix d'animation ?
@@ -354,7 +353,7 @@ Notes :
 
 *Récompenses*
 * *(Processus)* Comment décideriez-vous de la première récompense à mettre en place ?
-  * *(Données)* Quel objectif viserait-elle ?
+  * *(Processus)* Quel objectif viserait-elle ?
   * *(Données, Processus)* À quelles conditions serait-elle obtenue ?
   * *(Processus)* Comment serait-elle attribuée ?
   * *(Accès)* Pour l'attribuer, auriez-vous besoin de consulter l'activité d'un utilisateur en particulier ?
@@ -391,7 +390,7 @@ Notes :
 *Déclenchement et critères de décision*
 * *(Processus)* Un contenu est-il modéré avant sa publication, après un signalement, lors d'un contrôle aléatoire, ou autrement ?
 * *(Données)* Sur quoi vous appuyez-vous pour prendre une décision ?
-  * *(Métadonnées)* Ces critères sont-ils écrits quelque part ?
+  * *(Gouvernance)* Ces critères sont-ils écrits quelque part ?
 * *(Gouvernance)* Qui prend la décision ?
 
 *Traitement des signalements*

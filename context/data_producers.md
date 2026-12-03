@@ -12,8 +12,8 @@ Ce document sert de base à la grille d'entretien des producteurs de données (�
 | Photographe / vidéaste | Métier | 2 | Direct | Médias et leurs métadonnées | Accueil des contenus maison |
 | Nutritionniste | Métier | 2 | Direct | Échelle et évaluations du caractère sain | Caractère sain |
 | Modérateur·rice | Métier | 3 | Direct | Décisions de modération, signalements traités | Interactivité (origine des recettes) |
-| Responsable éditorial·e | Métier | 1 | Direct (cadrage) | Ligne éditoriale, calendrier saisonnier, objectifs, validation des classifications | Accueil des contenus maison, Tendances |
-| Community manager | Métier | 2 | Porte-parole de la communauté, et direct | Récompenses, animations, retours des bêta-testeurs | Interactivité, Régularité d'usage, Concrétisation, Tendances |
+| Responsable éditorial·e | Métier | 1 | Direct (cadrage) | Ligne éditoriale, calendrier saisonnier, objectifs, référentiel des saisons et des types de plat | Accueil des contenus maison, Tendances |
+| Community manager | Métier | 2 | Porte-parole de la communauté, et direct | Récompenses, animations, retours des bêta-testeurs | Interactivité, Régularité d'usage, Concrétisation, Tendances, Accueil des contenus maison |
 | Chargé·e de partenariats | Support | 1 | Porte-parole des annonceurs, et direct | Données contractuelles | Visibilité générale, Ciblage géographique, Engagement |
 
 ## Modalités des entretiens
@@ -80,13 +80,13 @@ Le responsable éditorial produit des données de cadrage plutôt que des conten
 * ligne éditoriale et fil conducteur saisonnier des recettes maison ;
 * calendrier de production des contenus ;
 * **objectifs** d'accueil des contenus maison, fixés à l'avance (voir [Accueil des contenus maison](data_need.md#accueil-des-contenus-maison)) ;
-* validation des classifications : saisonnalité, type de plat.
+* référentiel des saisons et des types de plat qui sert à classer les recettes ; la validation des classifications relève de l'exploitation (voir [data_consumers.md](data_consumers.md#responsable-éditoriale)).
 
 C'est un profil mixte : il est aussi exploitant des données et commanditaire du projet.
 
 Modalités propres à ce rôle :
 
-* **entretien individuel**, centré sur les données de cadrage qu'il est seul à pouvoir décrire (objectifs, calendrier, validation des classifications) : sa vision du besoin est déjà recueillie en tant que commanditaire (voir [data_need.md](data_need.md#commanditaire)) ;
+* **entretien individuel**, centré sur les données de cadrage qu'il est seul à pouvoir décrire (objectifs, calendrier, référentiel des saisons et des types de plat) : sa vision du besoin est déjà recueillie en tant que commanditaire (voir [data_need.md](data_need.md#commanditaire)) ;
 * **absence des entretiens des autres rôles** : il encadre l'équipe métier, et sa présence pourrait influencer les réponses ;
 * **validation de la synthèse** de tous les entretiens, une fois ceux-ci terminés.
 

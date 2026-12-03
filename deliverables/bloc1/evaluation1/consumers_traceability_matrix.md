@@ -43,30 +43,30 @@ Légende des colonnes : **TC** = tronc commun (Rôle = rôle et responsabilités
 
 | Rubrique | TC Rôle | TC Récit | TC Irr. | TC Att. | RE | CM | Modé | Nutri | Part. | **Total** |
 |---|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
-| Processus | 2 | 4 | 3 | 1 | 10 | 20 | 7 | 8 | 8 | **63** |
+| Processus | 2 | 4 | 3 | 1 | 11 | 22 | 7 | 8 | 8 | **66** |
 | Temporalité | 1 | 2 | 2 | 1 | 1 | 9 | 1 | 2 | 3 | **22** |
-| Gouvernance | 1 | 1 | – | – | 3 | 4 | 1 | 1 | 1 | **12** |
+| Gouvernance | 1 | 1 | – | – | 3 | 4 | 2 | 1 | 1 | **13** |
 | Restitution | – | 3 | – | 1 | 2 | 5 | 1 | 1 | 6 | **19** |
-| Données | – | 2 | – | – | 3 | 9 | 2 | 4 | 1 | **21** |
+| Données | – | 2 | – | – | 4 | 7 | 2 | 4 | 1 | **20** |
 | Caractérisation | – | 1 | – | – | 1 | – | – | – | – | **2** |
 | Sources extérieures | – | 2 | – | – | 1 | – | 1 | 1 | – | **5** |
 | Volume | – | 4 | 1 | – | 1 | 1 | 3 | – | – | **10** |
 | Qualité | – | 2 | – | – | 3 | 9 | – | 4 | 8 | **26** |
-| Métadonnées | – | 1 | – | – | 2 | – | 2 | – | – | **5** |
+| Métadonnées | – | 2 | – | – | – | – | 1 | – | – | **3** |
 | Accès | – | 1 | – | – | – | 3 | 2 | – | – | **6** |
 | Juridique | – | 1 | – | – | – | 2 | 3 | 1 | 2 | **9** |
 | Stockage | – | 2 | – | – | 1 | – | – | – | – | **3** |
 | Cycle de vie | – | 2 | – | – | – | – | – | – | – | **2** |
 | Accessibilité | – | 2 | – | 1 | – | – | – | – | – | **3** |
 | Éco-conception | – | 1 | – | – | – | – | – | – | – | **1** |
-| *Relances étiquetées* | *4* | *27* | *6* | *3* | *23* | *56* | *19* | *21* | *27* | *186* |
+| *Relances étiquetées* | *4* | *28* | *6* | *3* | *23* | *56* | *19* | *21* | *27* | *187* |
 
 S'y ajoutent les relances portant une étiquette de méthode : **[Groupe]** dans Rôle, Récit et Irritants, **[Priorisation]** dans Irritants et Attentes.
 
 ## Constats
 
 * **Socle commun** : le récit d'un cas concret couvre les 16 rubriques. Chaque rôle est donc interrogé au moins une fois sur chacun des critères de C1 et sur les exigences transverses.
-* **Activités métiers et seuils** : Processus (63) et Qualité (26) dominent. C'est attendu dans une grille centrée sur l'action et la décision : la plupart des relances Qualité portent sur les seuils à partir desquels l'exploitant agit, qui rendent le besoin SMART.
+* **Activités métiers et seuils** : Processus (66) et Qualité (26) dominent. C'est attendu dans une grille centrée sur l'action et la décision : la plupart des relances Qualité portent sur les seuils à partir desquels l'exploitant agit, qui rendent le besoin SMART.
 * **Restitution** : présente dans le récit, dans les attentes et dans chaque module, avec un poids particulier pour le chargé·e de partenariats, porte-parole des annonceurs qui reçoivent les bilans.
 * **Traitements et stockage** : le récit du tronc commun demande, à chaque exploitant, si les informations reçues sont retravaillées (calcul, croisement, agrégation, tableur) avant ou après leur restitution et par qui, puis où il les conserve pour les consulter. Les deux critères sont donc interrogés côté exploitation, et pas seulement dans la grille des producteurs.
 * **Stockage, cycle de vie, métadonnées** : peu présents dans les modules. C'est cohérent avec le partage entre les grilles : la forme, le stockage et la conservation des données produites relèvent de la grille des producteurs, que chaque rôle exploitant passe aussi.

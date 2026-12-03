@@ -40,22 +40,22 @@ Légende des colonnes : **TC** = tronc commun (Rôle = rôle et activités, Réc
 
 | Rubrique | TC Rôle | TC Récit | TC Irr. | TC Att. | Chef | Photo | Nutri | CM | Modé | Part. | RE | **Total** |
 |---|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
-| Processus | 2 | 5 | 3 | 1 | 1 | 2 | 6 | 8 | 2 | 3 | 1 | **34** |
+| Processus | 2 | 5 | 3 | 1 | 1 | 2 | 6 | 12 | 2 | 3 | 1 | **38** |
 | Temporalité | 1 | 3 | 2 | – | – | – | – | 2 | – | 2 | 3 | **13** |
 | Gouvernance | 1 | 1 | – | – | 2 | 2 | – | 1 | – | 2 | 4 | **13** |
-| Données | – | 1 | – | – | – | – | – | 8 | 3 | 5 | 2 | **19** |
+| Données | – | 1 | – | – | – | – | – | 4 | 3 | 5 | 2 | **15** |
 | Caractérisation | – | 1 | – | – | 3 | 1 | 2 | 2 | – | – | – | **9** |
 | Sources extérieures | – | 1 | – | – | 1 | – | 2 | 2 | – | 3 | 1 | **10** |
 | Volume | – | 1 | 1 | – | – | 1 | 2 | 1 | 2 | 1 | – | **9** |
 | Qualité | – | 3 | – | – | 1 | 2 | 3 | 3 | 1 | 1 | – | **14** |
-| Métadonnées | – | 1 | – | – | 6 | 1 | 1 | 1 | 1 | – | 2 | **13** |
+| Métadonnées | – | 1 | – | – | 6 | 1 | 1 | 1 | 2 | – | 2 | **14** |
 | Accès | – | 4 | – | – | – | 2 | 1 | – | 1 | 1 | 1 | **10** |
-| Juridique | – | 2 | – | – | 1 | 5 | 1 | 2 | 3 | 1 | – | **15** |
+| Juridique | – | 2 | – | – | 1 | 5 | 1 | 2 | 4 | 1 | – | **16** |
 | Stockage | – | 1 | – | – | – | 1 | – | 3 | 2 | 1 | 2 | **10** |
-| Cycle de vie | – | 2 | – | – | 1 | 2 | 1 | 2 | 4 | 2 | 1 | **15** |
+| Cycle de vie | – | 2 | – | – | 1 | 2 | 1 | 2 | 5 | 2 | 1 | **16** |
 | Accessibilité | – | 1 | – | – | – | 2 | 1 | – | – | – | 1 | **5** |
 | Éco-conception | – | 1 | – | – | – | 3 | – | – | – | – | 1 | **5** |
-| *Relances étiquetées* | *4* | *23* | *6* | *1* | *15* | *18* | *20* | *33* | *15* | *19* | *16* | *170* |
+| *Relances étiquetées* | *4* | *23* | *6* | *1* | *15* | *18* | *20* | *33* | *17* | *19* | *16* | *172* |
 
 S'y ajoutent les relances portant une étiquette de méthode : **[Groupe]** dans Rôle, Récit et Irritants, **[Priorisation]** dans Irritants et Attentes.
 

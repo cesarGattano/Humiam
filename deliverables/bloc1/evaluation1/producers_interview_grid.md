@@ -1,7 +1,5 @@
 # Grille d'entretien des producteurs de données
 
-> Notions générales sur l'entretien semi-directif : voir [notions.md](notions.md).
-
 ## Préambule du guide d'entretien
 
 ### En-tête
@@ -305,7 +303,7 @@ Notes :
 >
 > *Durée indicative : 25 min*
 
-* Comment envisagez-vous de définir l'échelle du caractère sain des recettes de cuisine ?
+* Dans vos fonctions précédentes, racontez-moi la dernière fois que vous avez évalué le caractère sain d'une recette ou d'un repas.
 
 ---
 Notes :
@@ -316,12 +314,12 @@ Notes :
 **Relance**
 
 *Expérience antérieure*
-* *(Processus)* Dans vos fonctions précédentes, comment évaluiez-vous qu'une recette ou un repas était sain ? Racontez-moi la dernière fois que vous l'avez fait.
-  * *(Sources extérieures)* Sur quels outils ou quelles données vous appuyiez-vous ?
-  * *(Qualité)* Qu'est-ce qui fonctionnait bien, ou mal, dans cette façon de faire ?
+* *(Sources extérieures)* Sur quels outils ou quelles données vous appuyiez-vous ?
+* *(Qualité)* Qu'est-ce qui fonctionnait bien, ou mal, dans cette façon de faire ?
 
 *Structure de l'échelle*
-* *(Caractérisation)* Quelle forme prendra le score : note, catégorie, couleur… ?
+* *(Processus)* Comment envisagez-vous de définir l'échelle du caractère sain des recettes de cuisine ?
+  * *(Caractérisation)* Quelle forme prendra le score : note, catégorie, couleur… ?
   * *(Caractérisation)* Sera-t-il calculé par portion, ou pour un poids donné ?
 
 *Sources de référence*
@@ -378,15 +376,15 @@ Notes :
 
 *Témoignage et fiabilité*
 * *(Qualité)* Comment savez-vous cela ?
-* *(Données)* Quels sont les trois problèmes qu'ils font le plus souvent remonter ?
-  * *(Données)* Et les trois souhaits ?
+* *(Processus)* Quels sont les trois problèmes qu'ils font le plus souvent remonter ?
+  * *(Processus)* Et les trois souhaits ?
 
 *Usage et régularité*
 * *(Stockage)* Puisque la plateforme ne permet pas d'organiser ses recettes, comment les internautes s'y prennent-ils ?
 * *(Temporalité)* À quel rythme les internautes reviennent-ils sur la plateforme, selon vous ?
-  * *(Données)* Quand l'usage est occasionnel, à quel besoin correspond-il (repas de fête, événement…) ?
+  * *(Processus)* Quand l'usage est occasionnel, à quel besoin correspond-il (repas de fête, événement…) ?
 * *(Processus)* Que se passe-t-il quand un internaute ne trouve pas ce qu'il cherche ?
-* *(Données)* Quels sont, selon vous, les cinq usages les plus importants de la plateforme aujourd'hui ?
+* *(Processus)* Quels sont, selon vous, les cinq usages les plus importants de la plateforme aujourd'hui ?
 
 *Recettes communautaires*
 * *(Qualité)* Que pouvez-vous me dire des recettes publiées aujourd'hui par la communauté ?
@@ -475,6 +473,8 @@ Notes :
 *Reprise des données*
 * *(Volume)* Combien de recettes communautaires compte aujourd'hui la plateforme actuelle, et combien de médias les accompagnent ?
 * *(Données, Qualité)* Si l'on devait reprendre l'ensemble des recettes communautaires dans la nouvelle plateforme, que faudrait-il nettoyer ?
+  * *(Métadonnées)* Aujourd'hui, comment une recette est-elle rattachée à son auteur (pseudo, date de publication…) ?
+  * *(Cycle de vie, Juridique)* Les comptes n'étant pas repris, que devrait devenir ce lien d'auteur ?
 
 *Projection sur la nouvelle plateforme*
 * *(Cycle de vie)* Que devrait-il se passer quand une recette supprimée a été ajoutée par d'autres utilisateurs à leurs catalogues ?
