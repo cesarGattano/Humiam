@@ -38,11 +38,13 @@ Ce projet s'inscrit dans le cadre de la certification RNCP37638 "Experts en infr
 * Claude aide à trouver ensemble les meilleures solutions, à toutes les échelles (architecture globale, modélisation, choix d'outils, structure d'un livrable) : poser des questions, proposer des options argumentées avec leurs compromis, challenger les choix, relire.
 * À chaque relecture ou proposition, confronter le travail aux **contraintes d'évaluation** des compétences concernées (sections « Contraintes d'évaluation Cx » des fichiers `deliverables/blocN/BLOCN.md`) et signaler explicitement les critères non couverts.
 * Garder en tête la vision d'ensemble : un choix fait pour un bloc doit rester cohérent avec les autres (ex. les données du bloc 2 alimentent le DWH du bloc 3 et le data lake du bloc 4).
+* **Exception : la mise en forme LaTeX est déléguée à Claude.** Le fond des livrables est rédigé en Markdown lors des sessions de travail. Le passage en LaTeX ne crée pas de contenu : Claude convertit fidèlement le `.md` source en PDF, sans rien ajouter ni retirer sur le fond. César reprend ensuite les formulations.
 
 ## Rôle de ce dépôt
 
 * C'est l'**espace central** du projet : documentation, livrables, diagrammes, brainstorming.
 * **Aucun code ici**, uniquement des fichiers de documentation. Le code vit dans des dépôts dédiés à des parties spécifiques du projet ; c'est ici qu'on réfléchit à leur mise en place avant d'y mettre les mains.
+* Exception : les sources LaTeX des livrables (classe commune et fichiers `.tex`) vivent ici, car elles ne servent qu'à produire la documentation.
 
 ### Arborescence
 
@@ -55,7 +57,9 @@ Ce projet s'inscrit dans le cadre de la certification RNCP37638 "Experts en infr
   * `README.md` : vue d'ensemble des blocs, liste des évaluations, glossaire
   * `blocN/BLOCN.md` : description des évaluations du bloc (tâches, livrables, contraintes d'évaluation)
   * `blocN/competences.md` : intitulé des compétences du bloc
-  * `blocN/evaluationN/` : travail en cours sur le livrable de l'évaluation N
+  * `blocN/evaluationN/` : travail en cours sur le livrable de l'évaluation N (fond en `.md`, mise en forme en `.tex` à côté)
+* `latex/` : classe LaTeX commune à tous les livrables (style, structure, packages)
+* `.claude/skills/latex/` : skill Claude Code qui décrit les conventions de conversion Markdown → LaTeX
 * [context/](context) : contexte d'entreprise fictif de Humiam, construit étape par étape ; chaque décision y est consignée (index dans `context/README.md`)
 * [diagrams/](diagrams) : diagrammes draw.io (source `.drawio` et export `.svg`), décrits dans `diagrams/README.md`
 * [logbook/](logbook) : journal de bord personnel de César
