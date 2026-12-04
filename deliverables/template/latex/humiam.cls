@@ -200,6 +200,7 @@
 \RequirePackage{enumitem}
 \setlist[itemize,1]{label={\color{HumiamOchre}\textbullet}}
 \setlist[itemize,2]{label={\color{HumiamOchre}\normalfont\textendash}}
+\setlist[itemize,3]{label={\color{HumiamOchre}\scriptsize\textbullet}}
 \setlist[enumerate,1]{label={\color{HumiamBlue}\bfseries\arabic*.}}
 
 % Tables always span the full text width:
@@ -213,6 +214,24 @@
 \newcolumntype{Y}{>{\raggedright\arraybackslash}X}
 % Header row of a table: \tableheader before the first row
 \newcommand*{\tableheader}{\rowcolor{HumiamIce}}
+% Rotated header cell for narrow columns (matrices); \\ splits the label
+% into several lines to keep the header row short. \shortstack rather than a
+% nested tabular: a nested tabular would inherit the \tableheader row colour
+% and paint over the top rule.
+\newcommand*{\rothead}[1]{%
+  \rotatebox{90}{\bfseries\shortstack[l]{#1}\hspace{4pt}}}
+% Check mark for tables (Fira Sans has no U+2713 glyph): drawn with pict2e,
+% sized on the x-height, in the current text colour.
+\RequirePackage{pict2e}
+\newcommand*{\yes}{%
+  \begingroup
+  \setlength{\unitlength}{.1em}%
+  \begin{picture}(10,7)
+    \linethickness{.13em}%
+    \roundcap\roundjoin
+    \polyline(1,3.6)(3.8,0.6)(9,6.8)
+  \end{picture}%
+  \endgroup}
 
 % Code blocks: listings (no external tool). Ice background, ochre left rule,
 % Fira Mono; keywords blue, comments grey, strings dark ochre.
@@ -247,6 +266,9 @@
 \renewcommand*{\lstlistlistingname}{Liste des codes}
 
 \RequirePackage{graphicx}
+% Landscape pages (wide diagrams): landscape environment, page rotated in
+% PDF viewers
+\RequirePackage{pdflscape}
 
 % Captions (figures, tables, code): blue bold label, small text. The separator
 % is babel-french's " : ".
@@ -314,5 +336,99 @@
     pdfauthor = {\@author},
   }}
 \RequirePackage{lastpage}
+
+% ---------------------------------------------------------------------------
+% Interview grids: guidance boxes, tags and fillable form fields
+% ---------------------------------------------------------------------------
+% Guidance for the interviewer (Markdown blockquotes): ice background, ochre
+% left rule, like code blocks; breaks across pages.
+\RequirePackage{tcolorbox}
+\tcbuselibrary{breakable,skins}
+\newtcolorbox{guidance}{
+  enhanced, breakable, parbox=false,
+  frame hidden, sharp corners, boxrule=0pt,
+  colback=HumiamIce,
+  borderline west={3pt}{0pt}{HumiamOchre},
+  left=9pt, right=6pt, top=4pt, bottom=4pt,
+  before skip=.5\baselineskip, after skip=.5\baselineskip,
+}
+% Rubric tag, e.g. \rubric{Stockage}: italic, in brackets
+\newcommand*{\rubric}[1]{\textit{(#1)}}
+% Method tag, e.g. \method{Tronc commun}: bold, in square brackets
+\newcommand*{\method}[1]{\textbf{[#1]}}
+% Small italic title of a group of follow-up questions, kept with the list
+\newcommand*{\relancegroup}[1]{\par\textit{#1}\par\nobreak\@afterheading}
+% Warning sign (Fira has no U+26A0 glyph): ochre triangle, dark "!"
+\newcommand*{\warningsign}{%
+  \begingroup
+  \setlength{\unitlength}{.1em}%
+  \begin{picture}(12,10)
+    {\color{HumiamOchre}\polygon*(0,0)(12,0)(6,10.4)}%
+    \put(6,.8){\makebox(0,0)[b]{\fontsize{7.5pt}{7.5pt}\selectfont\bfseries\color{HumiamInk}!}}
+  \end{picture}%
+  \endgroup}
+
+% Fillable fields (hyperref forms). Fields must sit inside a Form
+% environment: wrap the grid chapters in \begin{Form} ... \end{Form}.
+% The frame is drawn by LaTeX, so it shows even in viewers without form
+% support and when printed; the field itself is borderless and transparent.
+% Field values use the viewer's font (Helvetica), not Fira.
+\newcounter{humiam@field}
+\renewcommand*{\LayoutTextField}[2]{#2}
+\renewcommand*{\LayoutCheckField}[2]{#2}
+\newlength{\humiam@fieldwidth}
+% Field frame: blue outline, no background (saves ink when printed)
+\newcommand*{\humiam@frame}[1]{{\color{HumiamBlue}\fbox{#1}}}
+% Notes area: "Notes :" label then a framed multi-line field, full width.
+% Optional argument: height of the field (default 4cm).
+\newcommand*{\notes}[1][4cm]{%
+  \par\addvspace{.3\baselineskip}%
+  \noindent\textbf{Notes :}\par\nobreak
+  \stepcounter{humiam@field}%
+  % parskip=half gives \parfillskip a 1em minimum: cancel it for this
+  % full-width box
+  {\setlength{\fboxrule}{.6pt}\setlength{\parfillskip}{0pt}%
+    \setlength{\humiam@fieldwidth}{\dimexpr\linewidth-2\fboxsep-2\fboxrule\relax}%
+    \noindent\humiam@frame{%
+      \TextField[name=notes\arabic{humiam@field}, multiline=true,
+        width=\humiam@fieldwidth, height=#1, borderwidth=0,
+        bordercolor={}, backgroundcolor={}, charsize=10pt]{}}\par}%
+  \addvspace{.3\baselineskip}}
+% Notes area filling the rest of the page, then a page break (replaces
+% \pagebreak in grids). Below 3cm of free space, plain page break.
+% \penalty\@M runs the page builder (so \pagetotal is up to date) without
+% allowing a break; the margin covers the label and the spacing of \notes.
+\newlength{\humiam@remaining}
+\newcommand*{\notesfill}{%
+  \par\penalty\@M
+  \ifdim\pagegoal<\maxdimen
+    \setlength{\humiam@remaining}{%
+      \dimexpr\pagegoal-\pagetotal-\pagedepth-3\baselineskip-12pt\relax}%
+    \ifdim\humiam@remaining>3cm
+      \notes[\humiam@remaining]%
+    \fi
+  \fi
+  \newpage}
+% Single-line field, inline (title block of a grid). Optional argument:
+% width (default 9cm).
+\newcommand*{\inlinefield}[1][9cm]{%
+  \stepcounter{humiam@field}%
+  {\setlength{\fboxsep}{1pt}\setlength{\fboxrule}{.6pt}%
+    \humiam@frame{%
+      \TextField[name=field\arabic{humiam@field},
+        width=#1, height=1.2em, borderwidth=0,
+        bordercolor={}, backgroundcolor={}, charsize=10pt]{}}}}
+% Checkbox, as the label of a checklist item
+\newcommand*{\checkfield}{%
+  \stepcounter{humiam@field}%
+  {\setlength{\fboxsep}{0pt}\setlength{\fboxrule}{.6pt}%
+    \raisebox{-.1em}{\humiam@frame{%
+      \CheckBox[name=check\arabic{humiam@field},
+        width=.75em, height=.75em, borderwidth=0,
+        bordercolor={}, backgroundcolor={}, color=HumiamInk]{}}}}}
+% Checklist (Markdown "* ☐ ..."): itemize with a fillable checkbox per item
+\newenvironment{checklist}
+  {\begin{itemize}[label=\checkfield]}
+  {\end{itemize}}
 
 \endinput
