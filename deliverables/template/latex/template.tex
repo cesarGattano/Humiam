@@ -1,0 +1,156 @@
+% Humiam deliverable template - copy this file to start a new deliverable
+\documentclass{humiam}
+
+\title{Titre du livrable}
+\shorttitle{Titre court du livrable}
+\author{César Gattano}
+\evaluation{Évaluation E1}
+\competences{Compétences C1 à C4}
+\docversion{0.1}
+\date{\today}
+
+\begin{document}
+
+\maketitle
+\tableofcontents
+
+\chapter{Premier chapitre}
+
+Ce paragraphe d'introduction illustre le texte courant du livrable. Il sert à juger de la lisibilité de la police, de l'interlignage et de l'espacement entre paragraphes.
+
+Un second paragraphe montre l'écart entre deux paragraphes successifs, ainsi qu'un lien vers le \href{https://www.francecompetences.fr/recherche/rncp/37638/}{référentiel RNCP37638}.
+
+\section{Première section}
+
+Une liste à puces :
+\begin{itemize}
+  \item premier élément ;
+  \item deuxième élément, avec une sous-liste :
+        \begin{itemize}
+          \item sous-élément ;
+          \item autre sous-élément ;
+        \end{itemize}
+  \item dernier élément.
+\end{itemize}
+
+Une liste numérotée :
+\begin{enumerate}
+  \item première étape ;
+  \item deuxième étape ;
+  \item troisième étape.
+\end{enumerate}
+
+\subsection{Première sous-section}
+
+Le tableau~\ref{tab:example} illustre le style des tableaux. Il occupe toute la largeur de la zone de texte : la colonne \enquote{Intitulé} prend la largeur restante.
+
+\begin{table}[htbp]
+  \centering
+  \caption{Exemple de tableau}
+  \label{tab:example}
+  \begin{tabularx}{\linewidth}{l Y l}
+    \toprule
+    \tableheader
+    \textbf{Compétence} & \textbf{Intitulé}         & \textbf{Statut} \\
+    \midrule
+    C1                  & Analyser le besoin        & Couverte        \\
+    C2                  & Cartographier les données & En cours        \\
+    C3                  & Concevoir l'architecture  & À faire         \\
+    \bottomrule
+  \end{tabularx}
+\end{table}
+
+\subsection{Seconde sous-section}
+
+La figure~\ref{fig:example} illustre le style des figures et leur texte alternatif.
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=.5\linewidth, alt={Image d'exemple : un paysage stylisé avec la lettre A}]{example-image-a}
+  \caption{Exemple de figure}
+  \label{fig:example}
+\end{figure}
+
+\section{Seconde section}
+
+Cette section, sans sous-section, montre l'enchaînement de deux sections, ainsi que le style des blocs de code. Le code~\ref{code:example} montre un bloc complet ; dans le texte, un extrait court s'écrit avec la macro \texttt{\textbackslash code}, par exemple \code{recipes["total_time"] <= 30}.
+
+\begin{lstlisting}[language=Python, caption={Exemple de bloc de code}, label={code:example}]
+import pandas as pd
+
+# Keep recipes that can be cooked in less than 30 minutes
+def quick_recipes(path: str, max_minutes: int = 30) -> pd.DataFrame:
+    recipes = pd.read_csv(path)
+    quick = recipes[recipes["total_time"] <= max_minutes]
+    return quick.sort_values("total_time")
+
+print(quick_recipes("recettes.csv").head())
+\end{lstlisting}
+
+\chapter{Second chapitre}
+
+\section{Une section}
+
+Ce chapitre montre la numérotation et la mise en page d'un second chapitre.
+
+\section{Tableau long}
+
+Le tableau~\ref{tab:long} illustre un tableau long (\code{xltabular}) : il occupe toute la largeur de la zone de texte, se poursuit sur plusieurs pages et répète sa ligne d'en-tête en haut de chaque page.
+
+\begin{xltabular}{\linewidth}{l Y c}
+  \caption{Compétences du référentiel RNCP37638}
+  \label{tab:long} \\
+  \toprule
+  \tableheader
+  \textbf{Compétence} & \textbf{Intitulé} & \textbf{Bloc} \\
+  \midrule
+  \endfirsthead
+  \toprule
+  \tableheader
+  \textbf{Compétence} & \textbf{Intitulé} & \textbf{Bloc} \\
+  \midrule
+  \endhead
+  \midrule
+  \multicolumn{3}{r}{\small\color{HumiamMuted}Suite page suivante} \\
+  \endfoot
+  \bottomrule
+  \endlastfoot
+  C1  & Analyser l'expression d'un besoin de projet data dans une étude de faisabilité en explorant, à l'aune des enjeux stratégiques de l'organisation, le besoin métier avec les parties prenantes pour valider les orientations et sélectionner les hypothèses techniques du projet avec le ou les commanditaire(s). & 1 \\
+  C2  & Cartographier les données disponibles en référençant les usages, les sources, les métadonnées et les données afin de valider les hypothèses techniques du projet data. & 1 \\
+  C3  & Concevoir un cadre technique d'exploitation des données en analysant les contraintes techniques, de moyens et la cartographie des données afin de définir une réponse technique adaptée aux ressources mobilisables dans le respect du RGPD et d'une démarche éco-responsable. & 1 \\
+  C4  & Réaliser une veille technique et réglementaire en sélectionnant des sources et en collectant et traitant les informations collectées afin de formuler des recommandations projet toujours en phase avec l'état de l'art. & 1 \\
+  C5  & Planifier la réalisation d'un projet data en attribuant les moyens nécessaires et en définissant les étapes de réalisation et les méthodes de suivi du projet afin d'organiser sa mise en œuvre. & 1 \\
+  C6  & Superviser la réalisation d'un projet data en organisant les méthodes, les outils de travail et la communication entre les parties prenantes, afin d'accompagner les membres de l'équipe dans la réussite du projet. & 1 \\
+  C7  & Communiquer tout au long de la réalisation du projet data sur les orientations, les réalisations et leurs impacts en élaborant la stratégie et les supports de communication afin d'informer toutes les parties prenantes des évolutions ou des opportunités internes comme externes, portés par le projet. & 1 \\
+  C8  & Automatiser l'extraction de données depuis un service web, une page web (scraping), un fichier de données, une base de données et un système big data en programmant le script adapté afin de pérenniser la collecte des données nécessaires au projet. & 2 \\
+  C9  & Développer des requêtes de type SQL d'extraction des données depuis un système de gestion de base de données et un système big data en appliquant le langage de requête propre au système afin de préparer la collecte des données nécessaires au projet. & 2 \\
+  C10 & Développer des règles d'agrégation de données issues de différentes sources en programmant, sous forme de script, la suppression des entrées corrompues et en programmant l'homogénéisation des formats des données afin de préparer le stockage du jeu de données final. & 2 \\
+  C11 & Créer une base de données dans le respect du RGPD en élaborant les modèles conceptuels et physiques des données à partir des données préparées et en programmant leur import afin de stocker le jeu de données du projet. & 2 \\
+  C12 & Partager le jeu de données en configurant des interfaces logicielles et en créant des interfaces programmables afin de mettre à disposition le jeu de données pour le développement du projet. & 2 \\
+  C13 & Modéliser la structure des données d'un entrepôt de données en s'appuyant sur les dimensions et les faits afin d'optimiser l'organisation des données pour les requêtes analytiques. & 3 \\
+  C14 & Créer un entrepôt de données à partir des paramètres du projet, des contraintes techniques et matérielles et de la modélisation de la structure des données afin de soutenir l'analyse de l'activité et l'aide à la décision stratégique de l'organisation. & 3 \\
+  C15 & Intégrer les ETL nécessaires en entrée et en sortie d'un entrepôt de données afin de garantir la qualité et le bon formatage des données en respectant les modélisations logiques et physiques préalablement établies. & 3 \\
+  C16 & Gérer l'entrepôt de données à l'aide des outils d'administration et de supervision dans le respect du RGPD, afin de garantir les bons accès, l'intégration des évolutions structurelles et son maintien en condition opérationnelle dans le temps. & 3 \\
+  C17 & Implémenter des variations dans les dimensions de l'entrepôt de données en appliquant la méthode adaptée en fonction du type de changement demandé afin d'historiser les évolutions de l'activité de l'organisation et maintenir ainsi une bonne capacité d'analyse. & 3 \\
+  C18 & Concevoir l'architecture du data lake en sélectionnant les technologies appropriées en fonction de la volumétrie, de la variété et de la vitesse des données dans le but de définir l'architecture technique optimale à intégrer. & 4 \\
+  C19 & Intégrer les différents composants d'infrastructure du data lake en appliquant la procédure adaptée, afin d'assurer l'acquisition, le stockage et la mise à disposition du catalogue de données. & 4 \\
+  C20 & Gérer le catalogue des données en tenant compte de leur nature, de leurs sources d'alimentation et de leur cycle de vie, dans le respect du RGPD, afin de garantir les fonctionnalités du service. & 4 \\
+  C21 & Implémenter les règles de gouvernance des données en sécurisant la recherche, la récupération et l'ajout de données afin de respecter les règles de gouvernance des données de l'organisation, dans le cadre du déploiement de la politique de protection des données. & 4 \\
+\end{xltabular}
+
+\chapter{Nouveau chapitre}
+
+\section{Une section}
+
+Je teste une modification du livrable, pour illustrer l'auto-compilation via VS Code et l'extension LaTeX Workshop.
+
+
+\appendix
+
+\chapter{Première annexe}
+
+\section{Une section d'annexe}
+
+Les annexes sont numérotées A, B, C\ldots{} et regroupées sous l'intertitre \enquote{Annexes} dans la table des matières.
+
+\end{document}

@@ -14,9 +14,21 @@ Humiam est un réseau social virtuel autour de la cuisine, c'est-à-dire une pla
 
 ## Contexte
 
-Ce projet s'inscrit dans le cadre de la certification RNCP37638 "Experts en infrastructure de données massives" (Simplon). Il a pour but de couvrir l'ensemble des évaluations attendues pour la certification. Les livrables attendus sont détaillés dans le dossier [deliverables](deliverables). Les évaluations couvrent 21 compétences (C1 à C21) qui s'enchaînent logiquement, réparties en 4 blocs et évaluées au travers de 7 évaluations.
+Ce projet s'inscrit dans le cadre de la certification RNCP37638 « Expert en infrastructures de données massives » (Simplon). Il a pour but de couvrir l'ensemble des évaluations attendues pour la certification. Les livrables attendus sont détaillés dans le dossier [deliverables](deliverables). Les évaluations couvrent 21 compétences (C1 à C21) qui s'enchaînent logiquement, réparties en 4 blocs et évaluées au travers de 7 évaluations.
 
 **Échéance : tous les livrables doivent être prêts pour le 1er avril 2027** (examen prévu en avril 2027, date exacte inconnue).
+
+### Fiche officielle de la certification
+
+Source : [fiche RNCP37638 sur France compétences](https://www.francecompetences.fr/recherche/rncp/37638/), consultée le 3 décembre 2026.
+
+* **Intitulé exact** : « Expert en infrastructures de données massives » (à reprendre tel quel dans les livrables)
+* **Code** : RNCP37638
+* **Niveau** : 7
+* **Certificateur** : SIMPLON.CO
+* **Date de décision** : 31 mai 2023
+* **Fin d'enregistrement** : 31 mai 2026 (fiche au statut « Inactive » depuis)
+* **Dernière délivrance possible** : 31 mai 2030, ce qui couvre l'examen d'avril 2027
 
 ### Périmètre couvert par Humiam
 
@@ -38,11 +50,13 @@ Ce projet s'inscrit dans le cadre de la certification RNCP37638 "Experts en infr
 * Claude aide à trouver ensemble les meilleures solutions, à toutes les échelles (architecture globale, modélisation, choix d'outils, structure d'un livrable) : poser des questions, proposer des options argumentées avec leurs compromis, challenger les choix, relire.
 * À chaque relecture ou proposition, confronter le travail aux **contraintes d'évaluation** des compétences concernées (sections « Contraintes d'évaluation Cx » des fichiers `deliverables/blocN/BLOCN.md`) et signaler explicitement les critères non couverts.
 * Garder en tête la vision d'ensemble : un choix fait pour un bloc doit rester cohérent avec les autres (ex. les données du bloc 2 alimentent le DWH du bloc 3 et le data lake du bloc 4).
+* **Exception : la mise en forme LaTeX est déléguée à Claude.** Le fond des livrables est rédigé en Markdown lors des sessions de travail. Le passage en LaTeX ne crée pas de contenu : Claude convertit fidèlement le `.md` source en PDF, sans rien ajouter ni retirer sur le fond. César reprend ensuite les formulations.
 
 ## Rôle de ce dépôt
 
 * C'est l'**espace central** du projet : documentation, livrables, diagrammes, brainstorming.
 * **Aucun code ici**, uniquement des fichiers de documentation. Le code vit dans des dépôts dédiés à des parties spécifiques du projet ; c'est ici qu'on réfléchit à leur mise en place avant d'y mettre les mains.
+* Exception : les sources LaTeX des livrables (classe commune et fichiers `.tex`) vivent ici, car elles ne servent qu'à produire la documentation.
 
 ### Arborescence
 
@@ -55,9 +69,12 @@ Ce projet s'inscrit dans le cadre de la certification RNCP37638 "Experts en infr
   * `README.md` : vue d'ensemble des blocs, liste des évaluations, glossaire
   * `blocN/BLOCN.md` : description des évaluations du bloc (tâches, livrables, contraintes d'évaluation)
   * `blocN/competences.md` : intitulé des compétences du bloc
-  * `blocN/evaluationN/` : travail en cours sur le livrable de l'évaluation N
+  * `blocN/evaluationN/` : travail en cours sur le livrable de l'évaluation N (fond en `.md`, mise en forme en `.tex` à côté)
+  * `template/latex/` : classe LaTeX commune à tous les livrables (`humiam.cls`), template de départ et configuration de compilation
+* `.claude/skills/latex/` : skill Claude Code qui décrit les conventions de conversion Markdown → LaTeX
 * [context/](context) : contexte d'entreprise fictif de Humiam, construit étape par étape ; chaque décision y est consignée (index dans `context/README.md`)
 * [diagrams/](diagrams) : diagrammes draw.io (source `.drawio` et export `.svg`), décrits dans `diagrams/README.md`
+* [logo/](logo) : logo Humiam en trois versions (carrée, empilée, horizontale), sources `.svg` et versions `.pdf` pour LaTeX
 * [logbook/](logbook) : journal de bord personnel de César
 
 ### Dépôts associés
@@ -78,5 +95,6 @@ Ce projet s'inscrit dans le cadre de la certification RNCP37638 "Experts en infr
 À vérifier sur chaque livrable concerné :
 * **RGPD** : registre des traitements, procédures de tri et suppression des données personnelles
 * **Accessibilité** : supports et outils conformes (RGAA, recommandations Valentin Haüy / Atalan - AcceDe), adaptation des postes de travail
+  * Exception (décision du 3 décembre 2026) : les PDF LaTeX remis au jury ne sont pas balisés pour l'accessibilité. Seules les règles de mise en page gratuites (contrastes, police, structure, textes alternatifs dans les sources) y sont appliquées. L'exigence reste entière dans le contexte métier fictif. Pour les livrables liés aux critères d'accessibilité de la grille (C4, C5, C7, C14), signaler le risque et décider du format au cas par cas.
 * **Éco-conception** : référentiel général d'éco-conception des services numériques (RGESN)
 * **Méthodes attendues** : objectifs SMART, priorisation RICE, modélisation MERISE (bloc 2), modélisation en étoile/flocon/constellation et SCD de Kimball (bloc 3)
