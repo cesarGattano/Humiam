@@ -12,8 +12,8 @@ Ce document sert de base à la grille d'entretien des producteurs de données (�
 | Photographe / vidéaste | Métier | 2 | Direct | Médias et leurs métadonnées | Accueil des contenus maison |
 | Nutritionniste | Métier | 2 | Direct | Échelle et évaluations du caractère sain | Caractère sain |
 | Modérateur·rice | Métier | 3 | Direct | Décisions de modération, signalements traités | Interactivité (origine des recettes) |
-| Responsable éditorial·e | Métier | 1 | Direct (cadrage) | Ligne éditoriale, calendrier saisonnier, objectifs, validation des classifications | Accueil des contenus maison, Tendances |
-| Community manager | Métier | 2 | Porte-parole de la communauté, et direct | Récompenses, animations, retours des bêta-testeurs | Interactivité, Régularité d'usage, Concrétisation, Tendances |
+| Responsable éditorial·e | Métier | 1 | Direct (cadrage) | Ligne éditoriale, calendrier saisonnier, objectifs, référentiel des saisons et des types de plat | Accueil des contenus maison, Tendances |
+| Community manager | Métier | 2 | Porte-parole de la communauté, et direct | Récompenses, animations, retours des bêta-testeurs | Interactivité, Régularité d'usage, Concrétisation, Tendances, Accueil des contenus maison |
 | Chargé·e de partenariats | Support | 1 | Porte-parole des annonceurs, et direct | Données contractuelles | Visibilité générale, Ciblage géographique, Engagement |
 
 ## Modalités des entretiens
@@ -26,7 +26,7 @@ Ce document sert de base à la grille d'entretien des producteurs de données (�
     * chargé·e de partenariats : uniquement le **projet en cours** (documents déjà produits, échanges avec des prospects), aucune expérience antérieure n'étant supposée ;
   * les **irritants et points bloquants** rencontrés ;
   * les **attentes** vis-à-vis de la nouvelle plateforme.
-* Les profils mixtes, producteurs et exploitants, sont aussi interrogés avec la grille des exploitants.
+* Les profils mixtes, producteurs et exploitants, sont aussi interrogés avec la grille des exploitants, lors d'un **entretien séparé**, mené après celui-ci (voir [data_consumers.md](data_consumers.md#modalités-des-entretiens)). C'est le cas des nutritionnistes, des modérateurs, des community managers, du chargé·e de partenariats et du responsable éditorial·e.
 * À l'issue des entretiens, la **synthèse** de l'ensemble est soumise au responsable éditorial pour validation.
 
 ## Chef cuisinier·ère
@@ -80,13 +80,13 @@ Le responsable éditorial produit des données de cadrage plutôt que des conten
 * ligne éditoriale et fil conducteur saisonnier des recettes maison ;
 * calendrier de production des contenus ;
 * **objectifs** d'accueil des contenus maison, fixés à l'avance (voir [Accueil des contenus maison](data_need.md#accueil-des-contenus-maison)) ;
-* validation des classifications : saisonnalité, type de plat.
+* référentiel des saisons et des types de plat qui sert à classer les recettes ; la validation des classifications relève de l'exploitation (voir [data_consumers.md](data_consumers.md#responsable-éditoriale)).
 
 C'est un profil mixte : il est aussi exploitant des données et commanditaire du projet.
 
 Modalités propres à ce rôle :
 
-* **entretien individuel**, centré sur les données de cadrage qu'il est seul à pouvoir décrire (objectifs, calendrier, validation des classifications) : sa vision du besoin est déjà recueillie en tant que commanditaire (voir [data_need.md](data_need.md#commanditaire)). Il peut être mené dans la même séance que l'entretien de la grille des exploitants ;
+* **entretien individuel**, centré sur les données de cadrage qu'il est seul à pouvoir décrire (objectifs, calendrier, référentiel des saisons et des types de plat) : sa vision du besoin est déjà recueillie en tant que commanditaire (voir [data_need.md](data_need.md#commanditaire)) ;
 * **absence des entretiens des autres rôles** : il encadre l'équipe métier, et sa présence pourrait influencer les réponses ;
 * **validation de la synthèse** de tous les entretiens, une fois ceux-ci terminés.
 
@@ -96,12 +96,11 @@ Le community manager est le **porte-parole** de la communauté, qui représente 
 
 Il produit aussi des données directement :
 
-* **récompenses** attribuées aux utilisateurs, sur la nouvelle plateforme uniquement : la plateforme actuelle n'a aucun système de récompense ;
-* animations de la communauté ;
+* **récompenses** attribuées aux utilisateurs et **animations** de la communauté, sur la nouvelle plateforme uniquement : la plateforme actuelle n'a ni système de récompense ni animation, et le MVP n'en propose pas encore (voir [data_need.md](data_need.md#mvp)) ;
 * synthèse des **retours des bêta-testeurs** ;
 * éventuellement, modalités de l'intelligence collective (saisonnalité, caractère local).
 
-C'est un profil mixte : il épaule le responsable éditorial et le product manager dans l'expression du besoin (voir [data_need.md](data_need.md#commanditaire)), et il est aussi exploitant des données.
+C'est un profil mixte : il épaule le responsable éditorial dans l'expression du besoin (voir [data_need.md](data_need.md#commanditaire)), et il est aussi exploitant des données.
 
 ## Chargé·e de partenariats
 
@@ -121,6 +120,8 @@ Le chargé·e de partenariats a été **recruté pour la nouvelle plateforme** :
 * le déroulé d'une campagne fictive, de la signature au bilan, en distinguant ce qui est décidé, en cours ou encore ouvert.
 
 Ce témoignage recueille des **intentions** plutôt que des pratiques : un second entretien est à prévoir après la signature des premiers partenariats.
+
+Seul·e dans son rôle, le chargé·e de partenariats est interrogé·e en **entretien individuel**.
 
 ## Parties prenantes consultées
 

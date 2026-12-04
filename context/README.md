@@ -12,6 +12,7 @@ Ce dossier centralise les décisions prises pour construire le contexte d'entrep
 | [external_actors.md](external_actors.md) | Acteurs externes à l'entreprise | Décidé |
 | [data_need.md](data_need.md) | Besoin data du projet | Décidé |
 | [data_producers.md](data_producers.md) | Rôles internes producteurs de données, modalités des entretiens | Décidé |
+| [data_consumers.md](data_consumers.md) | Rôles internes exploitants de données, modalités des entretiens | Décidé |
 | [rgpd_watchlist.md](rgpd_watchlist.md) | Points de vigilance RGPD sur les données évoquées | Alimenté au fil de l'eau |
 
 ## Démarche

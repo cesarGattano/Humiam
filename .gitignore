@@ -206,5 +206,23 @@ marimo/_static/
 marimo/_lsp/
 __marimo__/
 
+# LaTeX build artifacts
+*.aux
+*.bbl
+*.bcf
+*.blg
+*.fdb_latexmk
+*.fls
+*.lof
+*.lot
+*.out
+*.run.xml
+*.synctex.gz
+*.toc
+*.xmpdata
+*.xmpi
+# Generated deliverable PDFs (regenerated on demand; force-add with `git add -f` to freeze a version)
+deliverables/**/*.pdf
+
 # Official certification documents (internal to the training organization, not to be published)
 official/

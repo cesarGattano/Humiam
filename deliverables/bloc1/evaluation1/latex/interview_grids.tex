@@ -1,0 +1,1812 @@
+% Humiam deliverable - E1: interview grids
+\documentclass{humiam}
+
+\title{Grilles d'entretien}
+\shorttitle{Grilles d'entretien}
+\author{César Gattano}
+\evaluation{Évaluation E1}
+\competences{Compétence C1}
+\docversion{0.1}
+\date{\today}
+
+\begin{document}
+
+\maketitle
+\tableofcontents
+
+% Source: ../introduction.md
+\chapter{Introduction : démarche d'analyse du besoin}
+\label{chap:introduction}
+
+Humiam lance le MVP de sa nouvelle plateforme, destinée à devenir un réseau social autour du partage de recettes de cuisine. L'existant porte sur une plateforme de recettes de cuisine (type Marmiton), sans aspect interactionnel entre utilisateurs. L'entreprise souhaite développer un nouveau business model sur cette nouvelle plateforme, mêlant financement participatif des utilisateurs (type Wikipedia) et publicité ciblée pour les utilisateurs non contributeurs et pour ceux l'acceptant. Le projet data vise à mettre en place l'infrastructure data nécessaire à soutenir ce business model.
+
+Le besoin data est porté par le responsable éditorial, commanditaire du projet et responsable de l'équipe métier. L'enquête cible les rôles qui produisent les données et ceux qui les exploitent. Les rôles retenus s'appuient sur un organigramme fictif de l'entreprise (voir l'annexe~\ref{chap:organigram}).
+
+\section{Personnes interrogées}
+\label{sec:respondents}
+
+\begin{table}[htbp]
+  \centering
+  \caption{Personnes interrogées}
+  \label{tab:respondents}
+  \begin{tabularx}{\linewidth}{Y c c c l}
+    \toprule
+    \tableheader
+    \textbf{Rôle}            & \textbf{Effectif} & \textbf{Grille producteurs} & \textbf{Grille exploitants} & \textbf{Modalité} \\
+    \midrule
+    Chef cuisinier·ère       & 4                 & \yes                        &                             & Groupe            \\
+    Photographe / vidéaste   & 2                 & \yes                        &                             & Groupe            \\
+    Nutritionniste           & 2                 & \yes                        & \yes                        & Groupe            \\
+    Modérateur·rice          & 3                 & \yes                        & \yes                        & Groupe            \\
+    Community manager        & 2                 & \yes                        & \yes                        & Groupe            \\
+    Responsable éditorial·e  & 1                 & \yes                        & \yes                        & Individuel        \\
+    Chargé·e de partenariats & 1                 & \yes                        & \yes                        & Individuel        \\
+    \bottomrule
+  \end{tabularx}
+\end{table}
+
+Les profils mixtes sont interrogés sur les deux grilles lors d'entretiens séparés. La communauté et les annonceurs sont représentés par les community managers et par le chargé·e de partenariats.
+
+Pour chacun, l'\textbf{existant} correspond à leur expérience sur l'ancienne plateforme. Certains rôles ont été recrutés pour la nouvelle plateforme (nutritionnistes, chargé·e de partenariats) : ils n'ont pas d'expérience de la plateforme actuelle.
+\begin{itemize}
+  \item Nutritionnistes : l'\textbf{existant} correspond à leur expérience antérieure et au travail de préparation mené depuis leur arrivée.
+  \item Chargé·e de partenariats : la publicité par recettes sponsorisées est une activité nouvelle et atypique, aucune expérience antérieure n'est supposée. L'\textbf{existant} correspond uniquement au \textbf{projet en cours} : documents déjà produits et échanges avec des prospects.
+\end{itemize}
+
+
+
+\section{Plan d'enquête}
+\label{sec:survey-plan}
+
+\begin{enumerate}
+  \item Prise de rendez-vous, qui fixe la durée de chaque entretien et permet la sélection de questions pour respecter le timing. Les besoins d'adaptation à l'entretien et au poste de travail sont recueillis individuellement à cette occasion.
+  \item Entretiens producteurs (7 séances), puis entretiens exploitants (5 séances), chacun s'appuyant sur le compte rendu de l'entretien producteur.
+  \item Compte rendu de chaque entretien, soumis à relecture.
+  \item Synthèse de l'ensemble, validée par le responsable éditorial. Cette note de synthèse est présentée dans l'évaluation E2.
+\end{enumerate}
+
+% Source: ../producers_interview_grid.md
+\begin{Form}
+  \chapter{Grille d'entretien des producteurs de données}
+  \label{chap:producers-grid}
+
+  \section{En-tête}
+  \label{sec:producers-header}
+
+  \begin{guidance}
+    À compléter avant chaque entretien
+  \end{guidance}
+
+  \begin{itemize}
+    \item \textbf{Rôle interrogé} : \inlinefield
+    \item \textbf{Participants} : \inlinefield
+    \item \textbf{Date} : \inlinefield
+    \item \textbf{Enquêteur} : \inlinefield
+    \item \textbf{Durée prévue} : \inlinefield \\
+          La grille complète représente l'idéal, les questions sont sélectionnées en fonction de la durée retenue.
+  \end{itemize}
+
+  \section{Objectifs de l'enquête}
+  \label{sec:producers-objectives}
+
+  \begin{guidance}
+    Cette partie est pour l'enquêteur uniquement
+  \end{guidance}
+
+  \begin{itemize}
+    \item Comprendre les activités, les processus et les données impliqués chez Humiam
+    \item Identifier les points irritants et les points bloquants de la plateforme actuelle
+    \item Comprendre l'impact de la nouvelle plateforme sur les activités de production, à l'aune de ses enjeux stratégiques : alimentation saine désormais explicite, nouvelle activité de recettes sponsorisées, lancement d'un MVP auprès d'un panel de bêta-testeurs
+    \item Préciser les mesures envisagées et les paramètres laissés ouverts du besoin
+  \end{itemize}
+
+  \subsection{Questions auxquelles on cherche à répondre à la suite des entretiens}
+
+  \begin{guidance}
+    \textbf{Étiquettes de rubrique} utilisées dans la grille, en italique entre parenthèses, par exemple \rubric{Stockage} : chaque relance porte la ou les rubriques ci-dessous auxquelles elle contribue
+  \end{guidance}
+
+  \textbf{Données}
+  \begin{itemize}
+    \item Quelles sont les données produites ?
+  \end{itemize}
+
+  \textbf{Processus}
+  \begin{itemize}
+    \item Existe-t-il des traitements appliqués à ces données ?
+    \item Y a-t-il des processus en place durant la création de ces données ?
+    \item Quelle est la finalité de ces données ?
+  \end{itemize}
+
+  \textbf{Sources extérieures}
+  \begin{itemize}
+    \item Quelles sont les données entrantes dans ces processus ?
+  \end{itemize}
+
+  \textbf{Caractérisation}
+  \begin{itemize}
+    \item Comment sont structurées ces données ?
+  \end{itemize}
+
+  \textbf{Métadonnées}
+  \begin{itemize}
+    \item Quelles sont les métadonnées qui enrichissent ces données ?
+  \end{itemize}
+
+  \textbf{Stockage}
+  \begin{itemize}
+    \item Où sont stockées ces données ?
+    \item Existe-t-il plusieurs lieux de stockage selon les étapes de ces processus ?
+  \end{itemize}
+
+  \textbf{Temporalité}
+  \begin{itemize}
+    \item Y a-t-il une temporalité applicable à ces données ?
+    \item Y a-t-il une temporalité applicable aux processus ?
+  \end{itemize}
+
+  \textbf{Volume}
+  \begin{itemize}
+    \item Quel est le volume de ces données ?
+  \end{itemize}
+
+  \textbf{Accès}
+  \begin{itemize}
+    \item Quelle est la stratégie d'accès à ces données ?
+  \end{itemize}
+
+  \textbf{Juridique}
+  \begin{itemize}
+    \item Existe-t-il des contraintes juridiques sur les données produites ?
+    \item Existe-t-il des contraintes juridiques sur les données entrantes ?
+  \end{itemize}
+
+  \textbf{Qualité}
+  \begin{itemize}
+    \item Qu'est-ce qui conditionne la qualité de ces données ?
+  \end{itemize}
+
+  \textbf{Cycle de vie}
+  \begin{itemize}
+    \item Qu'est-ce qui conditionne le cycle de vie de ces données ?
+  \end{itemize}
+
+  \notesfill
+
+  \textbf{Gouvernance}
+  \begin{itemize}
+    \item Qui est responsable de la gouvernance de ces données ?
+  \end{itemize}
+
+  \textbf{Accessibilité}
+  \begin{itemize}
+    \item Les contenus produits sont-ils accessibles aux personnes en situation de handicap ?
+    \item Qui produit les éléments nécessaires à cette accessibilité (textes alternatifs, sous-titres\ldots) ?
+  \end{itemize}
+
+  \textbf{Éco-conception}
+  \begin{itemize}
+    \item Quels contenus, copies ou versions sont produits ou conservés sans usage avéré ?
+    \item Qu'est-ce qui détermine le poids et le format des contenus produits ?
+  \end{itemize}
+
+  \subsection{Thèmes à aborder durant l'enquête}
+
+  Chaque entretien mêle un tronc commun avec un module spécifique au rôle interrogé :
+
+  \begin{enumerate}
+    \item \method{Tronc commun} Rôle et activités
+    \item \method{Tronc commun} Récit d'un cas concret par activité
+    \item Module spécifique au rôle :
+          \begin{itemize}
+            \item Chef cuisinier·ère
+            \item Photographe / vidéaste
+            \item Nutritionniste
+            \item Community manager
+            \item Modérateur·rice
+            \item Chargé·e de partenariats
+            \item Responsable éditorial·e
+          \end{itemize}
+    \item \method{Tronc commun} Irritants et bloquants de l'existant
+    \item \method{Tronc commun} Attentes vis-à-vis de la nouvelle plateforme
+  \end{enumerate}
+
+  \notesfill
+
+  \section{Introduction de l'entretien}
+  \label{sec:producers-opening}
+
+  \begin{guidance}
+    C'est ici que démarre l'échange avec les enquêtés
+
+    \emph{Durée indicative : 5~min}
+  \end{guidance}
+
+  \begin{itemize}
+    \item Se présenter
+    \item Poser une question pour briser la glace
+    \item Expliquer l'enjeu de cet entretien
+    \item Indiquer la durée et le déroulé de l'entretien
+    \item Expliquer les formalités :
+          \begin{itemize}
+            \item finalité de la prise de notes, durée de conservation, destinataires du compte rendu ;
+            \item confidentialité : le compte rendu diffusé ne nomme personne ;
+            \item consentement à l'enregistrement ;
+            \item possibilité de ne pas répondre à une question ou de mettre fin à l'entretien.
+          \end{itemize}
+    \item Expliquer la règle de prise de parole : pas de bonne réponse, les avis différents sont bienvenus, pas de jugement, chacun a sa place dans l'échange
+  \end{itemize}
+
+  \section{Enquête}
+  \label{sec:producers-survey}
+
+  \begin{guidance}
+    \warningsign{} Profils mixtes : les nutritionnistes, les community managers, les modérateurs, le ou la chargé·e de partenariats et le ou la responsable éditorial·e sont aussi interrogés avec la grille des exploitants, lors d'un entretien séparé mené après celui-ci.
+  \end{guidance}
+
+  \subsection{\method{Tronc commun} Rôle et activités}
+
+  \begin{guidance}
+    Objectif : définir le rôle, les activités, les rythmes, les interactions et les outils.
+
+    \emph{Durée indicative : 10~min}
+  \end{guidance}
+
+  \begin{itemize}
+    \item Pourriez-vous me décrire votre rôle et vos activités chez Humiam ?
+  \end{itemize}
+
+  \notes
+
+  \textbf{Relance}
+  \begin{itemize}
+    \item \rubric{Temporalité} À quelle fréquence effectuez-vous cette activité ?
+    \item \rubric{Processus} Avec qui collaborez-vous dans cette activité ?
+    \item \rubric{Processus} Quels outils utilisez-vous pour cette activité ?
+    \item \rubric{Gouvernance} Êtes-vous responsable de cette activité ou l'exécutez-vous pour quelqu'un d'autre ?
+    \item \method{Groupe} Avez-vous tous les mêmes activités, ou chacun a-t-il ses spécialités ?
+  \end{itemize}
+
+  \subsection{\method{Tronc commun} Récit d'un cas concret par activité}
+
+  \begin{guidance}
+    Objectif : identifier les processus, outils, données, métadonnées, lieux de stockage, méthodes de validation et finalités.
+
+    \emph{Durée indicative : 25~min}
+  \end{guidance}
+
+  \emph{(Sélectionner 1 à 3 activités en fonction du temps alloué à l'entretien)}
+
+  \begin{itemize}
+    \item Racontez-moi en détail la dernière fois que vous avez réalisé cette activité.
+  \end{itemize}
+
+  \notes[7cm]
+
+  \textbf{Relance} : à chaque étape identifiée, si le récit n'a pas répondu à ces questions :
+
+  \begin{checklist}
+    \item \rubric{Sources extérieures} Sur quoi vous basez-vous pour réaliser cela ?
+    \item \rubric{Juridique} Y a-t-il des règles d'utilisation de ces sources ?
+    \item \rubric{Données} Que produisez-vous à cette étape ?
+    \item \rubric{Caractérisation} Sous quelle forme se présente ce que vous produisez : texte libre, formulaire, fichier, tableau\ldots{} ?
+    \item \rubric{Accessibilité} À cette étape, que faites-vous pour que ce contenu soit accessible à une personne en situation de handicap (texte alternatif, sous-titres, structure lisible par un lecteur d'écran\ldots) ?
+    \item \rubric{Processus} Quels traitements ce contenu subit-il à cette étape : correction, conversion, calcul, mise en forme\ldots{} ?
+    \item \rubric{Métadonnées} Quelles informations accompagnent ce contenu (date, auteur, catégorie, mots-clés\ldots) ?
+    \item \rubric{Stockage} Où stockez-vous ce contenu à ce moment-là ?
+    \item \rubric{Volume, Temporalité} Combien de fois réalisez-vous cela par mois ?
+    \item \rubric{Temporalité} Le faites-vous régulièrement tout au long de l'année ?
+    \item \rubric{Accès} À cette étape, qui a le droit de consulter le contenu ?
+    \item \rubric{Accès} S'agit-il d'un contenu public, interne ou confidentiel ?
+    \item \rubric{Accès, Processus} Après vous, qui intervient sur ce travail ou est susceptible de le faire (relecture, validation, complément, transformation) ?
+    \item \rubric{Temporalité} Ces personnes le font-elles régulièrement ?
+    \item \rubric{Accès} En dehors de ces interventions, d'autres personnes sont-elles autorisées à modifier ce contenu ?
+    \item \rubric{Qualité} Quelles erreurs ou quels oublis sont susceptibles de survenir à cette étape ?
+    \item \rubric{Qualité, Processus} Qui est susceptible de repérer ces erreurs ?
+    \item \rubric{Qualité, Processus} Savez-vous comment s'y prend cette personne ?
+    \item \rubric{Processus} À qui ou à quoi sert ce que vous produisez ?
+    \item \rubric{Gouvernance} Qui porte la responsabilité de la qualité de ce qui est produit ?
+    \item \rubric{Cycle de vie} Que devient ce contenu ensuite ?
+    \item \rubric{Éco-conception, Cycle de vie} Conservez-vous plusieurs copies ou versions de ce contenu ? Que devient ce qui ne sert plus ?
+    \item \rubric{Juridique} Y a-t-il des règles d'utilisation de ce que vous produisez ?
+    \item \method{Groupe} Procédez-vous tous de la même façon ?
+  \end{checklist}
+
+  \notesfill
+
+  \subsection{Module : Chef cuisinier·ère}
+
+  \begin{guidance}
+    Objectif : comprendre la structure d'une \emph{recette de cuisine}, les liens entre recettes, les processus qui les impliquent, leurs critères de classification (saison, type de plat, caractère local) et la valeur ajoutée des \emph{contenus maison}.
+
+    \emph{Durée indicative : 15~min}
+  \end{guidance}
+
+  \begin{itemize}
+    \item Racontez-moi la dernière recette que vous avez rédigée pour la plateforme, de l'idée à sa publication.
+  \end{itemize}
+
+  \notes[6cm]
+
+  \textbf{Relance}
+
+  \relancegroup{Structure de la recette}
+  \begin{itemize}
+    \item \rubric{Caractérisation} Comment avez-vous découpé la préparation en étapes ?
+          \begin{itemize}
+            \item \rubric{Métadonnées} Comment avez-vous estimé le temps et la difficulté de la recette ?
+          \end{itemize}
+    \item \rubric{Caractérisation} Comment exprimez-vous les quantités d'ingrédients et le nombre de parts ?
+          \begin{itemize}
+            \item \rubric{Caractérisation} Qu'en est-il des quantités floues (une pincée, selon le goût\ldots) ?
+          \end{itemize}
+  \end{itemize}
+
+  \relancegroup{Origine et variantes}
+  \begin{itemize}
+    \item \rubric{Sources extérieures} La dernière fois que vous avez adapté une recette existante, comment avez-vous procédé ?
+          \begin{itemize}
+            \item \rubric{Cycle de vie} Avez-vous gardé une trace de la recette d'origine ? Si oui, sous quelle forme ?
+            \item \rubric{Juridique} Quelles règles devez-vous respecter quand vous vous inspirez d'une recette existante ?
+          \end{itemize}
+  \end{itemize}
+
+  \relancegroup{Classification}
+  \begin{itemize}
+    \item \rubric{Processus} Le caractère sain de cette recette a-t-il compté dans sa conception ? Comment ?
+    \item \rubric{Métadonnées} Comment décidez-vous qu'une recette est de saison ?
+          \begin{itemize}
+            \item \rubric{Métadonnées} Et qu'elle relève d'un type de plat donné (street food, plat de fête\ldots) ?
+          \end{itemize}
+    \item \rubric{Métadonnées} Quand on parle d'une recette à base de produits locaux, sur quels éléments vous basez-vous ?
+          \begin{itemize}
+            \item \rubric{Métadonnées} À quelle échelle définissez-vous le caractère local : région, pays\ldots{} ?
+          \end{itemize}
+  \end{itemize}
+
+  \relancegroup{Valeur ajoutée et publication}
+  \begin{itemize}
+    \item \rubric{Métadonnées} Quelles informations supplémentaires apportez-vous, qui distinguent vos recettes de celles des utilisateurs ?
+    \item \rubric{Qualité, Gouvernance} Qu'est-ce qui rend une recette publiable selon la ligne éditoriale de Humiam ?
+          \begin{itemize}
+            \item \rubric{Gouvernance} Qui en décide ?
+          \end{itemize}
+  \end{itemize}
+
+  \notesfill
+
+  \subsection{Module : Photographe / vidéaste}
+
+  \begin{guidance}
+    Objectif : comprendre la nature des médias qui accompagnent une \emph{recette de cuisine}, leurs formats, leurs volumes, leurs traitements, leurs droits et leur accessibilité, ainsi que la valeur qu'ils apportent.
+
+    \emph{Durée indicative : 20~min}
+  \end{guidance}
+
+  \begin{itemize}
+    \item Racontez-moi comment vous avez réalisé les médias de la dernière recette publiée à laquelle vous avez contribué.
+  \end{itemize}
+
+  \notes[6cm]
+
+  \textbf{Relance}
+
+  \relancegroup{Coordination}
+  \begin{itemize}
+    \item \rubric{Processus} Comment un média est-il rattaché à la recette qu'il illustre ?
+          \begin{itemize}
+            \item \rubric{Caractérisation} Un média peut-il illustrer une étape précise de la recette ? Comment le lien est-il fait ?
+          \end{itemize}
+  \end{itemize}
+
+  \relancegroup{Médias et formats}
+  \begin{itemize}
+    \item \rubric{Qualité, Éco-conception} À quels critères techniques doivent répondre les médias que vous produisez (type, format, résolution, poids\ldots) ?
+    \item \rubric{Volume, Éco-conception} Combien de médias produisez-vous en moyenne pour une recette ? Que représentent-ils en taille de fichiers ?
+  \end{itemize}
+
+  \relancegroup{Droits}
+  \begin{itemize}
+    \item \rubric{Juridique} Quelles règles devez-vous respecter quand vous produisez une photo ?
+          \begin{itemize}
+            \item \rubric{Juridique} Et une vidéo (musique, voix off\ldots) ?
+          \end{itemize}
+    \item \rubric{Juridique} Lorsque des personnes apparaissent sur vos médias, comment recueillez-vous leur accord ?
+    \item \rubric{Juridique, Accès} À qui appartiennent les médias que vous produisez, et qui peut les réutiliser ?
+  \end{itemize}
+
+  \relancegroup{Projection sur la nouvelle plateforme : variantes}
+  \begin{itemize}
+    \item \rubric{Cycle de vie} Sur la nouvelle plateforme, lorsqu'une variante d'une recette sera créée, que devraient devenir ses médias ?
+          \begin{itemize}
+            \item \rubric{Accès} Un utilisateur devrait-il pouvoir reprendre vos médias dans sa propre variante ?
+          \end{itemize}
+  \end{itemize}
+
+  \relancegroup{Processus}
+  \begin{itemize}
+    \item \rubric{Processus} Quels traitements appliquez-vous à chaque type de média, de la prise de vue à la publication ?
+          \begin{itemize}
+            \item \rubric{Stockage} Que conservez-vous entre les traitements (fichiers bruts, versions intermédiaires), et où ?
+            \item \rubric{Cycle de vie, Éco-conception} Combien de temps conservez-vous ces fichiers bruts et versions intermédiaires après la publication ?
+            \item \rubric{Métadonnées, Juridique} Que deviennent les métadonnées EXIF (géolocalisation, appareil) ?
+          \end{itemize}
+  \end{itemize}
+
+  \relancegroup{Validation et publication}
+  \begin{itemize}
+    \item \rubric{Qualité, Gouvernance} Qu'est-ce qui rend un média publiable selon la ligne éditoriale de Humiam ?
+          \begin{itemize}
+            \item \rubric{Gouvernance} Qui en décide ?
+          \end{itemize}
+  \end{itemize}
+
+  \relancegroup{Accessibilité}
+  \begin{itemize}
+    \item \rubric{Accessibilité} Aujourd'hui, comment une personne aveugle ou sourde accède-t-elle au contenu de vos médias ?
+          \begin{itemize}
+            \item \rubric{Accessibilité} Qui rédige les textes alternatifs ou les sous-titres des vidéos ?
+          \end{itemize}
+  \end{itemize}
+
+  \notesfill
+
+  \subsection{Module : Nutritionniste}
+
+  \begin{guidance}
+    Objectif : comprendre comment les nutritionnistes, recrutés pour la nouvelle plateforme, évaluaient le caractère sain d'une recette dans leur expérience antérieure et comment l'échelle Humiam est envisagée : sur quelles données elle repose, comment elle s'applique aux recettes, quel arbitrage est fait entre le calcul automatique et l'expertise, et comment sont vérifiées les données nutritionnelles des marques. Les actions et décisions fondées sur le caractère sain des recettes, dont la suite donnée à un écart avec les données d'une marque, relèvent de la grille des exploitants.
+
+    \emph{Durée indicative : 25~min}
+  \end{guidance}
+
+  \begin{itemize}
+    \item Dans vos fonctions précédentes, racontez-moi la dernière fois que vous avez évalué le caractère sain d'une recette ou d'un repas.
+  \end{itemize}
+
+  \notes[6cm]
+
+  \textbf{Relance}
+
+  \relancegroup{Expérience antérieure}
+  \begin{itemize}
+    \item \rubric{Sources extérieures} Sur quels outils ou quelles données vous appuyiez-vous ?
+    \item \rubric{Qualité} Qu'est-ce qui fonctionnait bien, ou mal, dans cette façon de faire ?
+  \end{itemize}
+
+  \relancegroup{Structure de l'échelle}
+  \begin{itemize}
+    \item \rubric{Processus} Comment envisagez-vous de définir l'échelle du caractère sain des recettes de cuisine ?
+          \begin{itemize}
+            \item \rubric{Caractérisation} Quelle forme prendra le score : note, catégorie, couleur\ldots{} ?
+            \item \rubric{Caractérisation} Sera-t-il calculé par portion, ou pour un poids donné ?
+          \end{itemize}
+  \end{itemize}
+
+  \relancegroup{Sources de référence}
+  \begin{itemize}
+    \item \rubric{Sources extérieures} Sur quelles données pensez-vous que ce calcul reposera ?
+          \begin{itemize}
+            \item \rubric{Qualité} Comment relier les ingrédients d'une recette aux données de référence ?
+            \item \rubric{Qualité} Que faire lorsqu'un ingrédient est absent de ces données ?
+          \end{itemize}
+  \end{itemize}
+
+  \relancegroup{Arbitrage entre calcul et expertise}
+  \begin{itemize}
+    \item \rubric{Processus} Comment envisagez-vous l'arbitrage entre le calcul automatique et votre expertise ?
+          \begin{itemize}
+            \item \rubric{Processus} Comment choisir les recettes qui doivent être évaluées par un nutritionniste ?
+            \item \rubric{Métadonnées} Comment distinguer un score calculé automatiquement d'un score issu de votre expertise ?
+            \item \rubric{Volume} Combien d'évaluations pensez-vous pouvoir réaliser par semaine ?
+          \end{itemize}
+  \end{itemize}
+
+  \relancegroup{Variantes}
+  \begin{itemize}
+    \item \rubric{Cycle de vie} Lorsqu'une recette est modifiée, ou qu'une variante est créée, que devient le score ?
+          \begin{itemize}
+            \item \rubric{Processus} Qui déclenche le nouveau calcul ?
+            \item \rubric{Accès} Un utilisateur pourrait-il proposer sa propre appréciation du caractère sain ?
+          \end{itemize}
+  \end{itemize}
+
+  \relancegroup{Données des marques}
+  \begin{itemize}
+    \item \rubric{Processus} Comment envisagez-vous de contrôler les données nutritionnelles publiées par une marque ?
+          \begin{itemize}
+            \item \rubric{Volume} Combien de contrôles cela représenterait-il ?
+          \end{itemize}
+  \end{itemize}
+
+  \relancegroup{Affichage du score}
+  \begin{itemize}
+    \item \rubric{Processus} Comment imaginez-vous l'affichage du score sur une recette ?
+          \begin{itemize}
+            \item \rubric{Accessibilité} Le score resterait-il compréhensible sans les couleurs, par exemple pour une personne daltonienne ?
+          \end{itemize}
+  \end{itemize}
+
+  \relancegroup{Juridique}
+  \begin{itemize}
+    \item \rubric{Juridique} Quelles règles encadrent ce que l'on peut affirmer sur le caractère sain d'une recette ?
+  \end{itemize}
+
+  \notesfill
+
+  \subsection{Module : Community manager}
+
+  \begin{guidance}
+    Objectif : recueillir, à travers le regard du porte-parole de la communauté, les usages et irritants des internautes sur la plateforme actuelle, en l'absence de toute donnée d'usage mesurée ; comprendre l'organisation du panel de bêta-testeurs et de leurs retours ; comprendre les données produites directement par les community managers (animations et récompenses envisagées, intelligence collective) et les données personnelles qu'ils manipulent. L'exploitation des données pour décider (régularité, concrétisation, retours des bêta-testeurs, intelligence collective, animations, récompenses) relève de la grille des exploitants.
+
+    \warningsign{} Porte-parole : le témoignage des community managers rapporte une \textbf{perception} de la communauté, à confronter plus tard aux données d'activité collectées par le MVP, une fois exploitées.
+
+    \emph{Durée indicative : 40~min}
+  \end{guidance}
+
+  \begin{itemize}
+    \item Que vous disent les internautes de la façon dont ils gèrent leurs recettes aujourd'hui ? Racontez-moi le dernier retour marquant que vous avez reçu.
+  \end{itemize}
+
+  \notes[6cm]
+
+  \textbf{Relance}
+
+  \relancegroup{\textbf{Porte-parole de la communauté : l'existant}}
+
+  \relancegroup{Témoignage et fiabilité}
+  \begin{itemize}
+    \item \rubric{Qualité} Comment savez-vous cela ?
+    \item \rubric{Processus} Quels sont les trois problèmes qu'ils font le plus souvent remonter ?
+          \begin{itemize}
+            \item \rubric{Processus} Et les trois souhaits ?
+          \end{itemize}
+  \end{itemize}
+
+  \relancegroup{Usage et régularité}
+  \begin{itemize}
+    \item \rubric{Stockage} Puisque la plateforme ne permet pas d'organiser ses recettes, comment les internautes s'y prennent-ils ?
+    \item \rubric{Temporalité} À quel rythme les internautes reviennent-ils sur la plateforme, selon vous ?
+          \begin{itemize}
+            \item \rubric{Processus} Quand l'usage est occasionnel, à quel besoin correspond-il (repas de fête, événement\ldots) ?
+          \end{itemize}
+    \item \rubric{Processus} Que se passe-t-il quand un internaute ne trouve pas ce qu'il cherche ?
+    \item \rubric{Processus} Quels sont, selon vous, les cinq usages les plus importants de la plateforme aujourd'hui ?
+  \end{itemize}
+
+  \relancegroup{Recettes communautaires}
+  \begin{itemize}
+    \item \rubric{Qualité} Que pouvez-vous me dire des recettes publiées aujourd'hui par la communauté ?
+          \begin{itemize}
+            \item \rubric{Qualité} Quels défauts reviennent le plus souvent (recettes incomplètes, doublons\ldots) ?
+            \item \rubric{Sources extérieures, Juridique} D'où proviennent-elles : créations personnelles, recettes copiées d'un site ou d'un livre ?
+          \end{itemize}
+  \end{itemize}
+
+  \relancegroup{Tendances}
+  \begin{itemize}
+    \item \rubric{Données} Qu'est-ce qu'une recette \enquote{à la mode} dans la communauté ?
+          \begin{itemize}
+            \item \rubric{Temporalité} Combien de temps une recette reste-t-elle à la mode ?
+          \end{itemize}
+    \item \rubric{Données} Comment la communauté accueille-t-elle aujourd'hui les recettes de l'équipe Humiam ?
+  \end{itemize}
+
+  \relancegroup{\textbf{Porte-parole de la communauté : la nouvelle plateforme}}
+
+  \relancegroup{Panel de bêta-testeurs}
+  \begin{itemize}
+    \item \rubric{Processus, Volume} Comment les bêta-testeurs ont-ils été choisis, et combien sont-ils ?
+          \begin{itemize}
+            \item \rubric{Processus} Comment recueillez-vous leurs retours d'expérience ?
+            \item \rubric{Caractérisation} Sous quelle forme ces retours arrivent-ils (questionnaires, messages libres, entretiens\ldots) ?
+            \item \rubric{Stockage} Où ces retours sont-ils stockés ?
+          \end{itemize}
+  \end{itemize}
+
+  \relancegroup{Réactions par smileys}
+  \begin{itemize}
+    \item \rubric{Données} Quand un internaute réagit à une recette, que cherche-t-il à exprimer, selon vous ?
+          \begin{itemize}
+            \item \rubric{Métadonnées} Comment classeriez-vous les différentes réactions possibles ?
+            \item \rubric{Gouvernance} Qui est responsable de cette classification ?
+          \end{itemize}
+    \item \rubric{Données} Parmi les gestes d'un internaute (réagir, sauvegarder, partager, refaire une recette\ldots), lesquels traduisent selon vous un vrai attachement à une recette ?
+  \end{itemize}
+
+  \relancegroup{\textbf{Productions directes}}
+
+  \relancegroup{Animation et récompenses}
+  \begin{itemize}
+    \item \rubric{Processus} Qu'envisagez-vous pour animer la communauté ?
+          \begin{itemize}
+            \item \rubric{Caractérisation} Sous quelle forme envisagez-vous les récompenses et privilèges accordés aux utilisateurs ?
+            \item \rubric{Cycle de vie} Quelles règles régiront l'attribution des récompenses, leur conservation dans le temps et leur révocation ?
+            \item \rubric{Processus} Qu'est-il envisagé pour le parcours d'initiation des nouveaux inscrits ?
+            \item \rubric{Sources extérieures} Sur quelles informations extérieures (calendrier des fêtes, saisons\ldots) vous appuierez-vous pour construire le plan d'animation de l'année ?
+          \end{itemize}
+  \end{itemize}
+
+  \relancegroup{Intelligence collective}
+  \begin{itemize}
+    \item \rubric{Processus} Comment sollicitez-vous l'avis des bêta-testeurs sur la saisonnalité et le type d'un plat ?
+          \begin{itemize}
+            \item \rubric{Processus} Et qu'envisagez-vous pour le caractère local d'un plat ?
+          \end{itemize}
+  \end{itemize}
+
+  \relancegroup{\textbf{Transverse}}
+
+  \relancegroup{Données personnelles}
+  \begin{itemize}
+    \item \rubric{Juridique} Quelles données sur les internautes manipulez-vous aujourd'hui (pseudos, messages, échanges\ldots) ?
+          \begin{itemize}
+            \item \rubric{Stockage} Où sont-elles stockées ?
+            \item \rubric{Cycle de vie} Combien de temps sont-elles conservées ?
+          \end{itemize}
+  \end{itemize}
+
+  \relancegroup{Collaboration}
+  \begin{itemize}
+    \item \rubric{Processus} Comment travaillez-vous avec les modérateurs sur les signalements ?
+  \end{itemize}
+
+  \notesfill
+
+  \subsection{Module : Modérateur·rice}
+
+  \begin{guidance}
+    Objectif : comprendre les données que produit une décision de modération (statut, motif, date, auteur), leur stockage, leur accès et leur conservation, ainsi que le devenir des contenus modérés ; évaluer l'état du stock de recettes communautaires de la plateforme actuelle. Les informations sur lesquelles reposent les décisions de modération et les actions qui les suivent, dont l'origine des recettes pour les demandes juridiques, relèvent de la grille des exploitants.
+
+    \emph{Durée indicative : 25~min}
+  \end{guidance}
+
+  \begin{itemize}
+    \item Prenons la dernière décision de modération que vous avez prise : quelle trace en reste-t-il aujourd'hui ?
+  \end{itemize}
+
+  \notes[6cm]
+
+  \textbf{Relance}
+
+  \relancegroup{Signalements}
+  \begin{itemize}
+    \item \rubric{Processus} Qui signale un contenu, et par quel moyen ?
+          \begin{itemize}
+            \item \rubric{Volume} Combien de signalements recevez-vous par semaine ?
+          \end{itemize}
+  \end{itemize}
+
+  \relancegroup{Données de modération}
+  \begin{itemize}
+    \item \rubric{Métadonnées} Quelles sont les différentes décisions de modération possibles ?
+    \item \rubric{Données} Que gardez-vous comme trace d'une décision de modération ?
+          \begin{itemize}
+            \item \rubric{Stockage} Où ces traces sont-elles consignées ?
+            \item \rubric{Accès} Qui peut consulter cet historique ?
+          \end{itemize}
+  \end{itemize}
+
+  \relancegroup{Conséquences et devenir des contenus}
+  \begin{itemize}
+    \item \rubric{Cycle de vie, Stockage} Que deviennent les contenus supprimés ?
+          \begin{itemize}
+            \item \rubric{Cycle de vie} Combien de temps sont-ils conservés ?
+          \end{itemize}
+    \item \rubric{Données, Juridique} Quelles sont les conséquences pour l'auteur d'un contenu supprimé ?
+          \begin{itemize}
+            \item \rubric{Juridique} L'auteur est-il prévenu ? Reçoit-il une explication ?
+            \item \rubric{Processus, Juridique} Comment peut-il contester la décision ?
+          \end{itemize}
+  \end{itemize}
+
+  \relancegroup{Reprise des données}
+  \begin{itemize}
+    \item \rubric{Volume} Combien de recettes communautaires compte aujourd'hui la plateforme actuelle, et combien de médias les accompagnent ?
+    \item \rubric{Données, Qualité} Si l'on devait reprendre l'ensemble des recettes communautaires dans la nouvelle plateforme, que faudrait-il nettoyer ?
+          \begin{itemize}
+            \item \rubric{Métadonnées} Aujourd'hui, comment une recette est-elle rattachée à son auteur (pseudo, date de publication\ldots) ?
+            \item \rubric{Cycle de vie, Juridique} Les comptes n'étant pas repris, que devrait devenir ce lien d'auteur ?
+          \end{itemize}
+  \end{itemize}
+
+  \relancegroup{Projection sur la nouvelle plateforme}
+  \begin{itemize}
+    \item \rubric{Cycle de vie} Que devrait-il se passer quand une recette supprimée a été ajoutée par d'autres utilisateurs à leurs catalogues ?
+          \begin{itemize}
+            \item \rubric{Cycle de vie} Et quand des variantes ont été créées à partir d'elle ?
+          \end{itemize}
+  \end{itemize}
+
+  \notesfill
+
+  \subsection{Module : Chargé·e de partenariats}
+
+  \begin{guidance}
+    Objectif : comprendre l'état du projet de la nouvelle forme de campagne publicitaire et les documents déjà produits, comprendre les attentes des prospects, comprendre le déroulé d'une campagne telle qu'elle est imaginée actuellement, les données, les délais, comprendre quelles données sont contractuelles. Le suivi et le bilan des campagnes, leur restitution aux partenaires et les décisions qui en découlent relèvent de la grille des exploitants.
+
+    \warningsign{} Projet en cours : aucun partenariat n'est encore signé, le module recueille des \textbf{intentions} plutôt que des pratiques. Pour chaque élément évoqué, demander s'il est \textbf{décidé}, \textbf{en cours} de décision ou encore \textbf{ouvert} : les éléments décidés deviennent des exigences, les éléments ouverts alimentent les paramètres laissés ouverts du besoin. Un second entretien est à prévoir après la signature des premiers partenariats.
+
+    \emph{Durée indicative : 25~min}
+  \end{guidance}
+
+  \begin{itemize}
+    \item Si un restaurateur sur Lyon signe un partenariat avec Humiam demain, décrivez-moi sa campagne de la signature au bilan.
+  \end{itemize}
+
+  \notes[6cm]
+
+  \textbf{Relance}
+
+  \relancegroup{Campagne publicitaire}
+  \begin{itemize}
+    \item \rubric{Processus} Si c'est le représentant de la marque X qui signe maintenant, qu'est-ce que cela change ?
+    \item \rubric{Temporalité} Combien de temps peut durer une campagne publicitaire ?
+          \begin{itemize}
+            \item \rubric{Temporalité} Est-ce renouvelable ?
+            \item \rubric{Cycle de vie} Que se passe-t-il à la fin de la campagne ?
+          \end{itemize}
+  \end{itemize}
+
+  \relancegroup{Données échangées}
+  \begin{itemize}
+    \item \rubric{Données, Processus} Qu'est-ce qui est saisi, et par qui ?
+          \begin{itemize}
+            \item \rubric{Données, Sources extérieures} Qu'est-ce que l'annonceur doit fournir ?
+            \item \rubric{Données} Qu'est-ce que Humiam doit produire pour l'annonceur ?
+            \item \rubric{Qualité, Gouvernance} Qui vérifie les données fournies par les annonceurs (médias, données nutritionnelles, accessibilité) ?
+          \end{itemize}
+  \end{itemize}
+
+  \relancegroup{Prospects et signatures de contrats}
+  \begin{itemize}
+    \item \rubric{Processus} Où en est la préparation de l'offre ?
+          \begin{itemize}
+            \item \rubric{Sources extérieures} Quels types de prospects avez-vous déjà contactés ? Qu'ont-ils demandé ?
+            \item \rubric{Données} Quels documents avez-vous déjà produits ?
+            \item \rubric{Stockage} Où sont stockés ces documents ?
+            \item \rubric{Cycle de vie} Pour quelle durée ?
+            \item \rubric{Accès} Qui y a accès ?
+            \item \rubric{Juridique} Quelles sont les obligations sous-jacentes aux contrats ?
+          \end{itemize}
+  \end{itemize}
+
+  \relancegroup{Ciblage géographique}
+  \begin{itemize}
+    \item \rubric{Données} Comment un restaurateur définit-il la distance pour le ciblage géographique ?
+          \begin{itemize}
+            \item \rubric{Sources extérieures} Qu'ont demandé les restaurateurs approchés sur la zone couverte ?
+          \end{itemize}
+  \end{itemize}
+
+  \relancegroup{Objectifs d'engagement}
+  \begin{itemize}
+    \item \rubric{Gouvernance} Qui fixe les objectifs en matière d'engagement ?
+  \end{itemize}
+
+  \relancegroup{Volume}
+  \begin{itemize}
+    \item \rubric{Volume} Combien de prospects ou de campagnes envisagez-vous la première année ?
+  \end{itemize}
+
+  \notesfill
+
+  \subsection{Module : Responsable éditorial·e}
+
+  \begin{guidance}
+    Objectif : comprendre les données de cadrage produites par le responsable éditorial (calendrier, ligne éditoriale, objectifs d'accueil des contenus maison) : leur forme, leur stockage, leur fréquence de révision et leur historisation ; comprendre le référentiel des saisons et des types de plat qui sert à classer les recettes. La validation des classifications relève de la grille des exploitants.
+
+    \emph{Durée indicative : 20~min}
+  \end{guidance}
+
+  \begin{itemize}
+    \item Racontez-moi comment vous avez construit le calendrier de la saison en cours.
+  \end{itemize}
+
+  \notes[6cm]
+
+  \textbf{Relance}
+
+  \relancegroup{Ligne éditoriale et calendrier}
+  \begin{itemize}
+    \item \rubric{Sources extérieures} Sur quoi repose la ligne éditoriale ?
+          \begin{itemize}
+            \item \rubric{Données} Sous quelle forme le calendrier est-il exprimé ? Avec quel niveau de détail ?
+            \item \rubric{Stockage} Où ces informations sont-elles stockées ?
+            \item \rubric{Accès} Qui y a accès, et qui peut les modifier ?
+            \item \rubric{Cycle de vie} Conserve-t-on un historique des versions précédentes ?
+            \item \rubric{Temporalité} À quelle fréquence le calendrier est-il revu ?
+          \end{itemize}
+    \item \rubric{Accessibilité, Gouvernance} Quelle place la ligne éditoriale donne-t-elle à l'accessibilité des contenus publiés (textes alternatifs, sous-titrage\ldots) ?
+    \item \rubric{Éco-conception, Gouvernance} Quelle place la ligne éditoriale donne-t-elle à la sobriété des contenus (nombre de médias, recours à la vidéo, formats) ?
+  \end{itemize}
+
+  \relancegroup{Objectifs d'accueil des contenus maison}
+  \begin{itemize}
+    \item \rubric{Gouvernance} Qui définit les objectifs d'accueil des contenus maison par la communauté ?
+          \begin{itemize}
+            \item \rubric{Données, Métadonnées} Quelle forme prennent ces objectifs ? À quoi s'appliquent-ils : à chaque recette, à un thème ?
+            \item \rubric{Temporalité} Sur quelle période s'appliquent-ils ?
+            \item \rubric{Stockage} Où ces objectifs sont-ils consignés ?
+            \item \rubric{Temporalité} À quelle fréquence les objectifs sont-ils réévalués ?
+          \end{itemize}
+  \end{itemize}
+
+  \relancegroup{Classification des recettes}
+  \begin{itemize}
+    \item \rubric{Processus} Comment la saisonnalité ou le type de plat d'une recette est-il défini aujourd'hui ?
+          \begin{itemize}
+            \item \rubric{Métadonnées} Existe-t-il une liste écrite des saisons et des types de plat ?
+            \item \rubric{Gouvernance} Qui la fait évoluer ?
+          \end{itemize}
+  \end{itemize}
+
+  \notesfill
+
+  \subsection{\method{Tronc commun} Irritants et bloquants de l'existant}
+
+  \begin{guidance}
+    Objectif : identifier les freins et les blocages rencontrés dans la production des contenus et des données de l'existant, leurs conséquences et les personnes concernées.
+
+    \emph{Durée indicative : 10~min}
+  \end{guidance}
+
+  \begin{itemize}
+    \item Quels sont aujourd'hui les freins et les obstacles à votre travail ?
+  \end{itemize}
+
+  \notes[5cm]
+
+  \textbf{Relance} pour chaque élément relevé :
+  \begin{itemize}
+    \item \method{Priorisation} Cela vous ralentit-il, ou vous empêche-t-il d'aller plus loin ?
+    \item \rubric{Processus} Pouvez-vous me raconter un cas concret où cela s'est produit ?
+    \item \rubric{Processus} Quelles conséquences cela a-t-il eues, à court ou à long terme ?
+    \item \rubric{Volume} Combien de personnes cela touche-t-il ?
+    \item \rubric{Temporalité} À quelle fréquence cela se produit-il ?
+    \item \rubric{Processus} Comment faites-vous actuellement pour contourner ce problème ?
+          \begin{itemize}
+            \item \rubric{Temporalité} Combien de temps cela vous prend-il ?
+          \end{itemize}
+    \item \method{Groupe} Est-ce que vous rencontrez tous ce problème ?
+  \end{itemize}
+
+  \notesfill
+
+  \subsection{\method{Tronc commun} Attentes vis-à-vis de la nouvelle plateforme}
+
+  \begin{guidance}
+    Objectif : identifier les attentes, ce qu'elles changeraient dans le travail de production, et leur priorité.
+
+    \emph{Durée indicative : 10~min}
+  \end{guidance}
+
+  \begin{itemize}
+    \item Si vous aviez une baguette magique, qu'est-ce que vous souhaiteriez voir dans la nouvelle plateforme ?
+  \end{itemize}
+
+  \notes[5cm]
+
+  \textbf{Relance} pour chaque élément relevé :
+  \begin{itemize}
+    \item \rubric{Processus} Qu'est-ce que cela changerait dans votre façon de travailler ?
+  \end{itemize}
+
+  \textbf{Relance} une fois tous les éléments relevés :
+  \begin{itemize}
+    \item \method{Priorisation} Parmi tout ce que vous m'avez cité, dans quel ordre les placeriez-vous en termes d'importance ?
+  \end{itemize}
+
+  \notesfill
+
+  \section{Clôture}
+  \label{sec:producers-closing}
+
+  \begin{guidance}
+    \emph{Durée indicative : 10~min}
+  \end{guidance}
+
+  \subsection{Proposition d'ouverture}
+
+  \begin{itemize}
+    \item Nous arrivons à la fin de cet entretien : y a-t-il un aspect que nous n'avons pas abordé et que vous souhaiteriez détailler ?
+  \end{itemize}
+
+  \notes[3cm]
+
+  \subsection{Résumé et perspectives}
+
+  \begin{itemize}
+    \item Résumer en quelques points ce qui a été abordé
+    \item Lister les documents types mentionnés (exemple de fiche recette, modèle de contrat, export\ldots) et convenir de leur envoi, débarrassés des données personnelles qu'ils contiendraient
+    \item Demander s'il y a d'autres personnes à rencontrer pour compléter l'enquête
+    \item Remercier les participants pour leur temps
+    \item Expliquer la suite du processus après l'enquête : envoi du compte rendu pour relecture et validation, puis synthèse de l'ensemble des entretiens
+    \item Mentionner la possibilité d'un entretien individuel si souhaité
+    \item Demander si les participants ont des suggestions pour améliorer cet exercice
+  \end{itemize}
+
+  \notes
+
+  % Source: ../consumers_interview_grid.md
+  \chapter{Grille d'entretien des exploitants de données}
+  \label{chap:consumers-grid}
+
+  \section{En-tête}
+  \label{sec:consumers-header}
+
+  \begin{guidance}
+    À compléter avant chaque entretien
+  \end{guidance}
+
+  \begin{itemize}
+    \item \textbf{Rôle interrogé} : \inlinefield
+    \item \textbf{Participants} : \inlinefield
+    \item \textbf{Date} : \inlinefield
+    \item \textbf{Enquêteur} : \inlinefield
+    \item \textbf{Durée prévue} : \inlinefield \\
+          La grille complète représente l'idéal, les questions sont sélectionnées en fonction de la durée retenue.
+  \end{itemize}
+
+  \section{Objectifs de l'enquête}
+  \label{sec:consumers-objectives}
+
+  \begin{guidance}
+    Cette partie est pour l'enquêteur uniquement
+  \end{guidance}
+
+  \begin{itemize}
+    \item Comprendre les décisions et les données sur lesquelles elles reposent chez Humiam
+    \item Identifier les irritants et les bloquants de la plateforme actuelle, notamment les décisions prises en l'absence de données, ainsi que leurs contournements
+    \item Comprendre l'impact de la nouvelle plateforme sur les processus de décision basés sur l'exploitation des données, à l'aune de ses enjeux stratégiques : alimentation saine désormais explicite, nouvelle activité de recettes sponsorisées, lancement d'un MVP auprès d'un panel de bêta-testeurs
+    \item Recueillir les seuils et les objectifs sur lesquels reposent les décisions (objectif d'accueil des contenus maison, objectif d'engagement convenu avec une marque\ldots)
+    \item Préciser les mesures envisagées et les paramètres laissés ouverts du besoin
+  \end{itemize}
+
+  \subsection{Questions auxquelles on cherche à répondre à la suite des entretiens}
+
+  \begin{guidance}
+    \textbf{Étiquettes de rubrique} utilisées dans la grille, en italique entre parenthèses, par exemple \rubric{Stockage} : chaque relance porte la ou les rubriques ci-dessous auxquelles elle contribue
+  \end{guidance}
+
+  \textbf{Données}
+  \begin{itemize}
+    \item Quelles sont les données exploitées ?
+  \end{itemize}
+
+  \textbf{Processus}
+  \begin{itemize}
+    \item Existe-t-il des processus de décision sur la base de ces données ?
+    \item Quels traitements (calcul, croisement, agrégation\ldots) sont appliqués à ces données avant ou après leur restitution, et par qui ?
+    \item Quelles sont ces décisions et leurs objectifs ?
+    \item Sur quels seuils reposent ces décisions ?
+  \end{itemize}
+
+  \textbf{Sources extérieures}
+  \begin{itemize}
+    \item Quelles sont les données entrantes dans ces processus ?
+  \end{itemize}
+
+  \textbf{Restitution}
+  \begin{itemize}
+    \item Qu'est-ce qui est restitué à l'exploitant ?
+    \item Sous quelle forme : tableau de bord, export, rapport, alerte\ldots{} ?
+    \item Qu'est-ce qui est transmis à des tiers ?
+  \end{itemize}
+
+  \textbf{Caractérisation}
+  \begin{itemize}
+    \item Quelle granularité est nécessaire pour les processus de décision ?
+    \item Faut-il des données agrégées ou individuelles ?
+  \end{itemize}
+
+  \textbf{Métadonnées}
+  \begin{itemize}
+    \item Quelles métadonnées accompagnent ces données pour permettre la prise de décision (date de calcul, provenance, fiabilité\ldots) ?
+  \end{itemize}
+
+  \textbf{Stockage}
+  \begin{itemize}
+    \item Où sont stockées les données exploitées ?
+    \item Où sont conservées les traces des décisions prises ?
+  \end{itemize}
+
+  \textbf{Temporalité}
+  \begin{itemize}
+    \item Quel délai est acceptable entre un événement et sa restitution ?
+    \item À quelle fréquence les données sont-elles consultées ?
+    \item À quel rythme les décisions sont-elles prises ou revues ?
+  \end{itemize}
+
+  \textbf{Volume}
+  \begin{itemize}
+    \item Combien d'indicateurs sont suivis ?
+    \item Quelle profondeur d'historique est nécessaire pour ces indicateurs ?
+    \item Combien de personnes suivent les indicateurs ?
+  \end{itemize}
+
+  \textbf{Accès}
+  \begin{itemize}
+    \item Y a-t-il des restrictions d'accès aux indicateurs ?
+  \end{itemize}
+
+  \textbf{Juridique}
+  \begin{itemize}
+    \item Existe-t-il des contraintes juridiques sur les données exploitées ?
+    \item Existe-t-il des contraintes juridiques sur les données transmises à des tiers ?
+  \end{itemize}
+
+  \textbf{Qualité}
+  \begin{itemize}
+    \item Quel niveau de fiabilité suffit pour prendre une décision ?
+    \item Que se passe-t-il si la qualité des données n'est pas suffisante ?
+  \end{itemize}
+
+  \textbf{Cycle de vie}
+  \begin{itemize}
+    \item Combien de temps une donnée reste-t-elle utile dans un cycle de décision ?
+  \end{itemize}
+
+  \textbf{Gouvernance}
+  \begin{itemize}
+    \item Qui prend la responsabilité de la définition des indicateurs utiles aux prises de décision ?
+  \end{itemize}
+
+  \textbf{Accessibilité}
+  \begin{itemize}
+    \item Les restitutions sont-elles accessibles à tous ?
+    \item Les postes de travail sont-ils adaptés ? \emph{(traité hors grille, individuellement, lors de la prise de rendez-vous : voir l'\hyperref[sec:survey-plan]{introduction})}
+  \end{itemize}
+
+  \textbf{Éco-conception}
+  \begin{itemize}
+    \item Certains indicateurs ne sont-ils jamais consultés ?
+    \item Certaines données sont-elles rafraîchies plus souvent que nécessaire ?
+  \end{itemize}
+
+  \subsection{Thèmes à aborder durant l'enquête}
+
+  Chaque entretien mêle un tronc commun avec un module spécifique au rôle interrogé :
+
+  \begin{enumerate}
+    \item \method{Tronc commun} Rôle et responsabilités
+    \item \method{Tronc commun} Récit d'un cas concret par action ou décision
+    \item Module spécifique au rôle :
+          \begin{itemize}
+            \item Responsable éditorial·e
+            \item Community manager
+            \item Modérateur·rice
+            \item Nutritionniste
+            \item Chargé·e de partenariats
+          \end{itemize}
+    \item \method{Tronc commun} Irritants et bloquants de l'existant
+    \item \method{Tronc commun} Attentes vis-à-vis de la nouvelle plateforme
+  \end{enumerate}
+
+  \notesfill
+
+  \section{Introduction de l'entretien}
+  \label{sec:consumers-opening}
+
+  \begin{guidance}
+    C'est ici que démarre l'échange avec les enquêtés
+
+    \emph{Durée indicative : 5~min}
+  \end{guidance}
+
+  \begin{itemize}
+    \item Se présenter
+    \item Poser une question pour briser la glace
+    \item Expliquer l'enjeu de cet entretien
+    \item Indiquer la durée et le déroulé de l'entretien
+    \item Expliquer les formalités :
+          \begin{itemize}
+            \item finalité de la prise de notes, durée de conservation, destinataires du compte rendu ;
+            \item confidentialité : le compte rendu diffusé ne nomme personne ;
+            \item consentement à l'enregistrement ;
+            \item possibilité de ne pas répondre à une question ou de mettre fin à l'entretien.
+          \end{itemize}
+    \item Expliquer la règle de prise de parole : pas de bonne réponse, les avis différents sont bienvenus, pas de jugement, chacun a sa place dans l'échange
+  \end{itemize}
+
+  \section{Enquête}
+  \label{sec:consumers-survey}
+
+  \subsection{\method{Tronc commun} Rôle et responsabilités}
+
+  \begin{guidance}
+    Objectif : définir le rôle, les responsabilités qui lui incombent, les rythmes d'action et de décision, les interactions et les outils.
+
+    \warningsign{} Profils mixtes : tous les rôles exploitants sont aussi producteurs, et ont déjà été interrogés avec la grille des producteurs. Ne pas reposer les questions sur le rôle. Reformuler ce qui a été retenu du compte rendu de l'entretien producteur, le faire valider, puis passer directement aux actions et aux décisions.
+
+    \emph{Durée indicative : 10~min}
+  \end{guidance}
+
+  \begin{itemize}
+    \item Pourriez-vous me décrire votre rôle et les responsabilités qui vous incombent, comme les actions à mener ou les décisions à prendre ?
+  \end{itemize}
+
+  \notesfill
+
+  \textbf{Relance}
+  \begin{itemize}
+    \item \rubric{Temporalité} À quelle fréquence menez-vous ces actions ou prenez-vous ces décisions ?
+    \item \rubric{Processus} Avec qui travaillez-vous pour mener ces actions ou pour prendre ces décisions ?
+    \item \rubric{Processus} Quels outils utilisez-vous pour mener ces actions ou pour prendre ces décisions ?
+    \item \rubric{Gouvernance} Êtes-vous responsable de ces actions et décisions, ou quelqu'un d'autre doit-il les valider ?
+    \item \method{Groupe} Avez-vous tous les mêmes responsabilités, ou chacun a-t-il une expertise propre ?
+  \end{itemize}
+
+  \subsection{\method{Tronc commun} Récit d'un cas concret par action ou décision}
+
+  \begin{guidance}
+    Objectif : identifier les données exploitées, les granularités, les métadonnées, les traitements appliqués, les processus d'action ou de décision, les modes de restitution, les lieux de stockage, les rythmes d'exécution, les accès.
+
+    \emph{Durée indicative : 25~min}
+  \end{guidance}
+
+  \emph{(Sélectionner 1 à 3 actions/décisions en fonction du temps alloué à l'entretien)}
+
+  \begin{itemize}
+    \item Racontez-moi la dernière fois que vous avez mené cette action ou pris cette décision, comment cela s'est-il fait ?
+  \end{itemize}
+
+  \notes[7cm]
+
+  \textbf{Relance} : à chaque étape identifiée, si le récit n'a pas répondu à ces questions :
+
+  \begin{checklist}
+    \item \rubric{Données} Sur quoi vous basez-vous pour mener cette action ou prendre cette décision ?
+    \item \rubric{Sources extérieures} Certaines de ces informations sont-elles extérieures à Humiam ?
+    \item \rubric{Restitution} Sous quelle forme ces données vous sont-elles présentées pour aider à l'action ou à la décision ?
+    \item \rubric{Restitution, Accessibilité} Cette présentation est-elle lisible par tous ceux qui s'en servent, par exemple sans s'appuyer uniquement sur les couleurs, ou avec une loupe ou un lecteur d'écran ?
+    \item \rubric{Processus} Ces informations ont-elles été retravaillées (calcul, croisement, agrégation, tableur\ldots) avant de vous parvenir ou après, et par qui ?
+    \item \rubric{Stockage} Où conservez-vous ces informations pour les consulter ou y revenir ?
+    \item \rubric{Données, Sources extérieures} Quelle information vous a manqué qui aurait pu vous aider ?
+    \item \rubric{Processus} Comment avez-vous pallié ce manque ?
+    \item \rubric{Métadonnées, Qualité} Comment savez-vous si une information que vous recevez est pertinente ou fiable pour être prise en compte ?
+    \begin{checklist}
+      \item \rubric{Métadonnées} Qu'est-ce qui accompagne cette information pour vous y aider : date de mise à jour, provenance, mode de calcul\ldots{} ?
+    \end{checklist}
+    \item \rubric{Gouvernance} Qui est responsable de vous fournir des informations de qualité ?
+    \item \rubric{Qualité} Que se passe-t-il quand les informations sont jugées peu fiables ?
+    \item \rubric{Juridique} Y a-t-il des règles juridiques que vous devez respecter ?
+    \item \rubric{Volume} Combien de cas prenez-vous en compte pour mener cette action ou prendre cette décision ?
+    \item \rubric{Volume} Combien d'informations ou d'indicateurs différents suivez-vous pour cela ?
+    \item \rubric{Volume, Cycle de vie} Jusqu'où remontez-vous dans le passé pour comparer ?
+    \item \rubric{Volume} Combien de personnes consultent ces mêmes informations ?
+    \item \rubric{Caractérisation} Sur quel périmètre ou échelle de temps porte cette action ou cette décision ?
+    \item \rubric{Temporalité} Combien de temps pouvez-vous prendre pour mener cette action ou prendre cette décision ?
+    \item \rubric{Temporalité} Et de quand dataient les informations utilisées ?
+    \item \rubric{Processus} Quels seuils ou critères de validation avez-vous appliqués pour choisir ?
+    \item \rubric{Restitution} Transmettez-vous des informations à quelqu'un en dehors de Humiam ?
+    \item \rubric{Stockage} Gardez-vous des traces de vos actions ou de vos décisions ?
+    \item \rubric{Accès} Ces actions ou décisions sont-elles confidentielles ?
+    \item \rubric{Processus} Qui bénéficie des actions que vous menez ou des décisions que vous prenez ?
+    \item \rubric{Accessibilité} Ces actions ou décisions sont-elles transposées sous des formes accessibles à tous ?
+    \item \rubric{Cycle de vie} Combien de temps votre action ou votre décision reste-t-elle valable ?
+    \item \rubric{Éco-conception} Recevez-vous des informations que vous n'utilisez jamais dans ce processus ?
+    \item \method{Groupe} Est-ce que vous fonctionnez tous de la même manière ?
+  \end{checklist}
+
+  \notesfill
+
+  \subsection{Module : Responsable éditorial·e}
+
+  \begin{guidance}
+    Objectif : comprendre les processus décisionnels du responsable éditorial·e : les décisions qu'il prend, les données sur lesquelles elles reposent, les objectifs et seuils qu'il fixe, et le rythme de ces décisions ; en particulier, comprendre comment sont décidés la ligne éditoriale et le calendrier, la validation des classifications entre calcul automatique et intelligence collective, et les suites données aux recherches sans résultat. Les données de cadrage elles-mêmes (forme, stockage et historisation du calendrier, de la ligne éditoriale et des objectifs) relèvent de la grille des producteurs.
+
+    \emph{Durée indicative : 25~min}
+  \end{guidance}
+
+  \begin{itemize}
+    \item Racontez-moi la dernière fois que la ligne éditoriale a été révisée, comment cela s'est-il passé ?
+  \end{itemize}
+
+  \notes[6cm]
+
+  \textbf{Relance}
+
+  \relancegroup{Ligne éditoriale et calendrier}
+  \begin{itemize}
+    \item \rubric{Processus} Qu'est-ce qui vous amène à changer la ligne éditoriale ?
+          \begin{itemize}
+            \item \rubric{Processus} Et le calendrier ?
+            \item \rubric{Processus} Comment le calendrier est-il utilisé dans vos prises de décision ?
+            \item \rubric{Données, Processus} Comment les caractères sain et local sont-ils pris en compte dans la ligne éditoriale ?
+          \end{itemize}
+    \item \rubric{Données, Sources extérieures} Sur quoi vous appuyez-vous pour modifier la ligne éditoriale ?
+          \begin{itemize}
+            \item \rubric{Restitution} Sous quelles formes ces informations vous sont-elles présentées ?
+            \item \rubric{Caractérisation} À quelle échelle : par recette, par thème, par saison\ldots{} ?
+            \item \rubric{Stockage} Où sont consignées les décisions prises sur la ligne éditoriale ?
+          \end{itemize}
+  \end{itemize}
+
+  \relancegroup{Objectifs d'accueil des contenus maison}
+  \begin{itemize}
+    \item \rubric{Processus} Qu'est-ce qui vous amène à revoir les objectifs d'accueil des contenus maison par la communauté ?
+          \begin{itemize}
+            \item \rubric{Restitution} Comment suivez-vous le respect de ces objectifs ?
+            \item \rubric{Qualité} En l'absence de mesure de consultation, comment savez-vous aujourd'hui si un contenu maison a été bien accueilli ?
+            \item \rubric{Processus} Que se passe-t-il quand un objectif n'est pas atteint ?
+          \end{itemize}
+  \end{itemize}
+
+  \relancegroup{Validation des classifications}
+  \begin{itemize}
+    \item \rubric{Gouvernance} Sur la nouvelle plateforme, pour classer une recette, comment arbitreriez-vous entre le résultat d'un calcul automatique et l'avis de la communauté ?
+          \begin{itemize}
+            \item \rubric{Qualité} Que se passerait-il si une recette était mal classée ?
+            \item \rubric{Gouvernance} Entre le calcul automatique, l'avis de la communauté et la validation de l'équipe métier, qui aurait le dernier mot ?
+          \end{itemize}
+  \end{itemize}
+
+  \relancegroup{Tendances et engagement}
+  \begin{itemize}
+    \item \rubric{Temporalité} Selon vous, combien de temps une recette reste-t-elle \enquote{à la mode} ?
+          \begin{itemize}
+            \item \rubric{Processus} Que changerait une durée plus courte ou plus longue ?
+          \end{itemize}
+    \item \rubric{Données} Selon vous, qu'est-ce qui montre qu'un utilisateur s'intéresse vraiment à une recette ?
+          \begin{itemize}
+            \item \rubric{Processus} Pour juger de l'engagement, comment compareriez-vous une réaction par smiley, l'enregistrement de la recette dans son espace \enquote{Inspiration} ou dans un catalogue, l'intention de la réaliser et sa réalisation déclarée ?
+            \item \rubric{Gouvernance, Processus} Qui devrait fixer l'importance de chaque geste, et sur quelle base ?
+          \end{itemize}
+  \end{itemize}
+
+  \relancegroup{Recherches sans résultat}
+  \begin{itemize}
+    \item \rubric{Données, Qualité} Comment repérez-vous aujourd'hui les manques du contenu disponible ?
+          \begin{itemize}
+            \item \rubric{Processus} Si vous saviez qu'une recherche n'aboutissait pas, que feriez-vous ?
+            \item \rubric{Volume, Processus} Combien de recherches sans résultat faudrait-il pour que cela devienne alarmant ?
+          \end{itemize}
+  \end{itemize}
+
+  \notesfill
+
+  \subsection{Module : Community manager}
+
+  \begin{guidance}
+    Objectif : comprendre comment le community manager analyse aujourd'hui le comportement des internautes pour orienter les chefs cuisiniers sur les contenus maison ; sur le MVP, comprendre comment il juge la régularité des internautes, nouveaux inscrits ou non, la concrétisation de leurs recherches et la façon dont ils centralisent leurs propres recettes ou vont chercher celles des autres, comment il exploite les retours des bêta-testeurs et les avis recueillis par l'intelligence collective (seuils, arbitrage en cas d'avis partagés), et comment les bêta-testeurs perçoivent les informations qui leur sont restituées (contenus maison, saisonnalité et type de plat) ; pour les animations, les récompenses et le parcours d'initiation envisagés, comprendre ce qui les déclencherait, comment il jugerait leur efficacité, à quel rythme il les ferait évoluer et quel poids y auraient les tendances. Les données que produisent les community managers (forme des animations et des récompenses, retours des bêta-testeurs, données personnelles manipulées) relèvent de la grille des producteurs.
+
+    \emph{Durée indicative : 50~min}
+  \end{guidance}
+
+  \begin{itemize}
+    \item Racontez-moi la dernière fois que vous avez analysé le comportement des internautes pour conseiller les chefs cuisiniers.
+  \end{itemize}
+
+  \notes[6cm]
+
+  \textbf{Relance}
+
+  \relancegroup{\textbf{Plateforme actuelle}}
+
+  \relancegroup{Analyse du comportement des internautes}
+  \begin{itemize}
+    \item \rubric{Processus} Qu'est-ce qui vous avait amené à faire cette analyse ?
+    \item \rubric{Temporalité} À quel rythme faites-vous ce genre d'analyse ?
+    \item \rubric{Données} Sur quoi vous êtes-vous appuyé ?
+          \begin{itemize}
+            \item \rubric{Restitution} Sous quelle forme ces informations vous parviennent-elles ?
+          \end{itemize}
+    \item \rubric{Processus} Sous quelle forme avez-vous transmis vos conseils aux chefs cuisiniers ?
+          \begin{itemize}
+            \item \rubric{Gouvernance} Qui a décidé de les prendre en compte ?
+            \item \rubric{Qualité} Comment avez-vous su si l'orientation donnée aux chefs avait fonctionné ?
+          \end{itemize}
+  \end{itemize}
+
+  \relancegroup{\textbf{MVP}}
+
+  \relancegroup{Régularité des internautes}
+  \begin{itemize}
+    \item \rubric{Données, Temporalité} Un bêta-testeur vous a-t-il déjà interpellé par la régularité, ou l'irrégularité, de son usage de la plateforme ? Racontez-moi.
+          \begin{itemize}
+            \item \rubric{Données} Sur quoi vous êtes-vous appuyé pour le remarquer ?
+            \item \rubric{Accès} Pour suivre ce bêta-testeur, aviez-vous besoin de voir ses données à lui, ou une vue d'ensemble du panel aurait-elle suffi ?
+            \item \rubric{Accès} En dehors des community managers, qui devrait pouvoir consulter l'activité d'un utilisateur en particulier ?
+            \item \rubric{Processus} Qu'avez-vous fait ensuite ?
+          \end{itemize}
+    \item \rubric{Temporalité} Pour vous, qu'est-ce qu'un internaute \enquote{régulier} ?
+          \begin{itemize}
+            \item \rubric{Qualité} Un internaute est aujourd'hui jugé occasionnel lorsque, sur les 16 dernières semaines, ses semaines sans visite sont plus nombreuses que ses semaines avec visite. Cette règle correspond-elle à votre regard de métier ?
+            \item \rubric{Qualité} Un nouvel inscrit devient régulier après 4 semaines consécutives d'utilisation. Qu'en pensez-vous ?
+          \end{itemize}
+    \item \rubric{Juridique} Les bêta-testeurs savent-ils que leur activité est enregistrée, et dans quel but ?
+    \item \rubric{Juridique} En suivant le comportement des internautes, quelles informations l'outil devrait-il vous empêcher de voir ou de déduire, par exemple un régime médical ou une pratique religieuse ?
+          \begin{guidance}
+            \warningsign{} Point sensible : la régularité d'usage, les recettes consultées ou réalisées peuvent révéler un régime médical ou une pratique religieuse, données sensibles au sens de l'article 9 du RGPD (voir \code{rgpd_watchlist.md}). Demander en groupe si une telle déduction a déjà été faite reviendrait à faire reconnaître, devant un collègue, un traitement potentiellement non conforme.
+          \end{guidance}
+  \end{itemize}
+
+  \relancegroup{Concrétisation des recherches}
+  \begin{itemize}
+    \item \rubric{Qualité} Aujourd'hui, comment savez-vous si un internaute a trouvé ce qu'il cherchait ?
+          \begin{itemize}
+            \item \rubric{Qualité} Selon vous, une recherche suivie de l'ajout d'une recette à un espace \enquote{Inspiration} est-elle aboutie ? Et une recherche dont les résultats ont été consultés sans suite ?
+            \item \rubric{Processus} Que faites-vous quand vous constatez qu'une recherche n'aboutit pas ?
+          \end{itemize}
+  \end{itemize}
+
+  \relancegroup{Centralisation des recettes}
+  \begin{itemize}
+    \item \rubric{Données} D'après ce que vous observez, les bêta-testeurs centralisent-ils plutôt leurs propres recettes, ou vont-ils chercher celles des autres ?
+          \begin{itemize}
+            \item \rubric{Données} Sur quoi vous appuyez-vous pour le dire ?
+          \end{itemize}
+  \end{itemize}
+
+  \relancegroup{Retours des bêta-testeurs}
+  \begin{itemize}
+    \item \rubric{Processus} Racontez-moi la dernière fois que vous avez analysé les retours des bêta-testeurs.
+          \begin{itemize}
+            \item \rubric{Processus, Volume} Qu'est-ce qui a déclenché cette analyse (nombre de retours, événement\ldots) ?
+            \item \rubric{Temporalité} Combien de temps s'écoule entre deux analyses ?
+            \item \rubric{Gouvernance} Qui participe au traitement de ces retours ?
+            \item \rubric{Processus} Qu'est-ce que cette analyse a fait évoluer ?
+            \item \rubric{Gouvernance} Qui prend les décisions sur la base de leur synthèse ?
+            \item \rubric{Processus} Comment collaborez-vous avec le product owner sur ce sujet ?
+          \end{itemize}
+    \item \rubric{Restitution, Qualité} Comment les bêta-testeurs perçoivent-ils les informations qui leur sont restituées ?
+          \begin{itemize}
+            \item \rubric{Restitution} Pour les contenus maison ?
+            \item \rubric{Restitution} Pour les étiquettes de saison et de type de plat ?
+          \end{itemize}
+  \end{itemize}
+
+  \relancegroup{Intelligence collective}
+  \begin{itemize}
+    \item \rubric{Processus} Racontez-moi la dernière fois que vous avez examiné les avis de la communauté sur la saison d'un plat.
+          \begin{itemize}
+            \item \rubric{Qualité} À partir de combien d'avis convergents l'information a-t-elle été validée ?
+            \item \rubric{Qualité} Que s'est-il passé quand les avis étaient divisés ?
+            \item \rubric{Gouvernance} Dans ce cas, qui a tranché ?
+            \item \rubric{Processus} Le processus est-il le même pour le type de plat ?
+            \item \rubric{Processus} Le prévoiriez-vous identique pour le caractère local d'une recette ?
+          \end{itemize}
+  \end{itemize}
+
+  \relancegroup{\textbf{Nouvelle plateforme : projections}}
+
+  \relancegroup{Animations}
+  \begin{itemize}
+    \item \rubric{Processus} Comment décideriez-vous de la première animation à mettre en place ?
+          \begin{itemize}
+            \item \rubric{Processus} Qu'est-ce qui la déclencherait ?
+            \item \rubric{Processus} Quel objectif viserait-elle ?
+            \item \rubric{Temporalité} Combien de temps durerait-elle ?
+            \item \rubric{Qualité} Comment jugeriez-vous qu'elle a été utile et efficace ?
+          \end{itemize}
+    \item \rubric{Processus} Quel poids auraient les tendances dans vos choix d'animation ?
+          \begin{itemize}
+            \item \rubric{Temporalité} Combien de temps une tendance devrait-elle durer pour que vous en teniez compte ?
+          \end{itemize}
+    \item \rubric{Temporalité} À quel rythme réviseriez-vous le plan d'animation ?
+  \end{itemize}
+
+  \relancegroup{Récompenses}
+  \begin{itemize}
+    \item \rubric{Processus} Comment décideriez-vous de la première récompense à mettre en place ?
+          \begin{itemize}
+            \item \rubric{Processus} Quel objectif viserait-elle ?
+            \item \rubric{Données, Processus} À quelles conditions serait-elle obtenue ?
+            \item \rubric{Processus} Comment serait-elle attribuée ?
+            \item \rubric{Accès} Pour l'attribuer, auriez-vous besoin de consulter l'activité d'un utilisateur en particulier ?
+            \item \rubric{Restitution} Sous quelle forme serait-elle présentée à l'internaute ?
+            \item \rubric{Temporalité} Au bout de combien de temps en feriez-vous le bilan ?
+          \end{itemize}
+  \end{itemize}
+
+  \relancegroup{Parcours d'initiation}
+  \begin{itemize}
+    \item \rubric{Processus} Sous quelle forme envisageriez-vous le parcours d'initiation ?
+          \begin{itemize}
+            \item \rubric{Temporalité, Processus} Si un nouvel inscrit ne le suivait pas, le relanceriez-vous, et au bout de combien de temps ?
+            \item \rubric{Données, Processus} Sur quelle base le feriez-vous évoluer ?
+          \end{itemize}
+  \end{itemize}
+
+  \notesfill
+
+  \subsection{Module : Modérateur·rice}
+
+  \begin{guidance}
+    Objectif : comprendre ce qui déclenche une décision de modération et sur quelles informations elle repose (signalements, antécédents de l'auteur, critères) ; comprendre comment les signalements sont priorisés et traités, dans quels délais, et les actions qui suivent une décision, jusqu'à la sanction d'un compte ; comprendre comment l'origine des recettes est exploitée pour répondre aux demandes juridiques ; savoir si une modération s'applique déjà au MVP. La trace d'une décision de modération (forme, stockage, conservation) et le devenir des contenus modérés relèvent de la grille des producteurs.
+
+    \emph{Durée indicative : 25~min}
+  \end{guidance}
+
+  \begin{itemize}
+    \item Racontez-moi la dernière fois que vous avez dû modérer un contenu sur la plateforme actuelle.
+  \end{itemize}
+
+  \notes[6cm]
+
+  \textbf{Relance}
+
+  \relancegroup{\textbf{Plateforme actuelle}}
+
+  \relancegroup{Déclenchement et critères de décision}
+  \begin{itemize}
+    \item \rubric{Processus} Un contenu est-il modéré avant sa publication, après un signalement, lors d'un contrôle aléatoire, ou autrement ?
+    \item \rubric{Données} Sur quoi vous appuyez-vous pour prendre une décision ?
+          \begin{itemize}
+            \item \rubric{Gouvernance} Ces critères sont-ils écrits quelque part ?
+          \end{itemize}
+    \item \rubric{Gouvernance} Qui prend la décision ?
+  \end{itemize}
+
+  \relancegroup{Traitement des signalements}
+  \begin{itemize}
+    \item \rubric{Restitution} Sous quelle forme les signalements vous arrivent-ils ?
+    \item \rubric{Processus, Volume} Comment choisissez-vous les signalements à traiter en premier (récurrence des signalements, nombre de recettes concernées\ldots) ?
+          \begin{itemize}
+            \item \rubric{Volume} À partir de combien de signalements un contenu passe-t-il en priorité ?
+          \end{itemize}
+    \item \rubric{Temporalité} Combien de temps faut-il pour traiter un signalement ?
+    \item \rubric{Processus} Quelles actions suivent une décision de modération ?
+  \end{itemize}
+
+  \relancegroup{Historique et récidive}
+  \begin{itemize}
+    \item \rubric{Données} Comment retrouvez-vous les antécédents de l'auteur d'un contenu ?
+          \begin{itemize}
+            \item \rubric{Accès} En dehors des modérateurs, qui peut aujourd'hui consulter l'historique d'un compte ?
+            \item \rubric{Accès, Juridique} Garde-t-on une trace de qui a consulté cet historique ?
+            \item \rubric{Processus} Qu'est-ce qui peut déclencher une sanction plus lourde ?
+            \item \rubric{Volume} À partir de combien de contenus modérés un compte est-il sanctionné ?
+          \end{itemize}
+  \end{itemize}
+
+  \relancegroup{Suppression massive}
+  \begin{itemize}
+    \item \rubric{Processus, Juridique} Y a-t-il déjà eu une suppression massive de contenus, par exemple de toutes les recettes issues d'un livre ou d'un site ? Racontez-moi.
+          \begin{itemize}
+            \item \rubric{Juridique, Sources extérieures} Qui a fait la demande ?
+            \item \rubric{Métadonnées} Comment avez-vous retrouvé les contenus concernés ?
+          \end{itemize}
+  \end{itemize}
+
+  \relancegroup{\textbf{MVP}}
+
+  \relancegroup{Modération du MVP}
+  \begin{itemize}
+    \item \rubric{Processus} Les contenus publiés par les bêta-testeurs sont-ils modérés ?
+          \begin{itemize}
+            \item \rubric{Processus} Si oui, selon la même stratégie que sur la plateforme actuelle ?
+          \end{itemize}
+  \end{itemize}
+
+  \notesfill
+
+  \subsection{Module : Nutritionniste}
+
+  \begin{guidance}
+    Objectif : comprendre les décisions que le nutritionniste prenait et les actions qu'il menait à partir de l'évaluation du caractère sain d'une recette, dans ses précédentes expériences, et celles déjà menées ou prises sur le MVP depuis son arrivée ; sur la nouvelle plateforme, comprendre les informations qu'il prévoit de suivre et ce qui déclencherait une expertise ou une révision de l'échelle, en particulier à partir de quel écart entre le calcul automatique et son expertise il agirait ; comprendre les actions qu'il mènerait et les décisions qu'il prendrait si les recettes tendance étaient peu saines ou si leur caractère sain se dégradait dans le temps, et à partir de quel niveau il jugerait la situation dégradée ; comprendre la suite donnée à un écart entre les données nutritionnelles publiées par une marque et l'évaluation de Humiam. La construction de l'échelle, l'évaluation du caractère sain et le contrôle des données des marques relèvent de la grille des producteurs.
+
+    \emph{Durée indicative : 25~min}
+  \end{guidance}
+
+  \begin{itemize}
+    \item Racontez-moi, dans vos précédentes fonctions, une fois marquante où vous avez mené une action ou pris une décision basée sur l'évaluation du caractère sain de recettes.
+  \end{itemize}
+
+  \notes[6cm]
+
+  \textbf{Relance}
+
+  \relancegroup{\textbf{Expérience antérieure}}
+  \begin{itemize}
+    \item \rubric{Processus} Qu'est-ce qui avait déclenché cette action ou cette décision ?
+          \begin{itemize}
+            \item \rubric{Données, Sources extérieures} Sur quelles autres informations s'appuyait-elle ?
+            \item \rubric{Processus} Quel objectif visait-elle ?
+            \item \rubric{Qualité} Comment avez-vous jugé si elle avait eu l'effet escompté ?
+          \end{itemize}
+    \item \rubric{Temporalité} À quel rythme meniez-vous ce genre d'action ou preniez-vous ce genre de décision ?
+    \item \rubric{Juridique} Dans quel cadre juridique s'inscrivaient-elles ?
+  \end{itemize}
+
+  \relancegroup{\textbf{MVP}}
+  \begin{itemize}
+    \item \rubric{Processus} Depuis votre arrivée, avez-vous déjà mené une action ou pris une décision à partir des recettes du MVP ? Racontez-moi.
+          \begin{itemize}
+            \item \rubric{Données} Sur quelles informations vous êtes-vous appuyé ?
+          \end{itemize}
+  \end{itemize}
+
+  \relancegroup{\textbf{Nouvelle plateforme : projections}}
+
+  \relancegroup{Suivi du caractère sain}
+  \begin{itemize}
+    \item \rubric{Données} Que prévoyez-vous de suivre sur la nouvelle plateforme pour exercer vos missions ?
+          \begin{itemize}
+            \item \rubric{Restitution} Sous quelle forme souhaiteriez-vous consulter ces informations ?
+            \item \rubric{Temporalité} À quel rythme les consulteriez-vous ?
+          \end{itemize}
+    \item \rubric{Processus} Imaginons que les recettes tendance soient majoritairement peu saines, ou que leur caractère sain se dégrade au fil des semaines : quelles actions mèneriez-vous, quelles décisions prendriez-vous ?
+          \begin{itemize}
+            \item \rubric{Qualité} Comment jugeriez-vous que la situation est dégradée ? Cela peut-il se traduire par un seuil ?
+            \item \rubric{Données} Une recette qui suscite beaucoup d'engagement devrait-elle peser davantage dans ce jugement ?
+            \item \rubric{Processus} À l'inverse, quelles actions mèneriez-vous, quelles décisions prendriez-vous si la situation s'améliorait ?
+          \end{itemize}
+    \item \rubric{Processus} Qu'est-ce qui pourrait vous amener à réviser l'échelle du caractère sain ?
+  \end{itemize}
+
+  \relancegroup{Écart entre calcul et expertise}
+  \begin{itemize}
+    \item \rubric{Processus} Imaginons que le calcul automatique attribue à une recette un score qui vous surprend : que feriez-vous ?
+          \begin{itemize}
+            \item \rubric{Qualité} À partir de quel écart entre le calcul automatique et votre évaluation interviendriez-vous ?
+          \end{itemize}
+  \end{itemize}
+
+  \relancegroup{Données des marques}
+  \begin{itemize}
+    \item \rubric{Processus} Imaginons qu'une marque publie des données nutritionnelles qui diffèrent de votre évaluation : quelles actions mèneriez-vous, quelles décisions prendriez-vous ?
+          \begin{itemize}
+            \item \rubric{Qualité} À partir de quel écart interviendriez-vous ?
+            \item \rubric{Gouvernance} Qui trancherait sur l'information affichée sur la recette ?
+          \end{itemize}
+  \end{itemize}
+
+  \notesfill
+
+  \subsection{Module : Chargé·e de partenariats}
+
+  \begin{guidance}
+    Objectif : comprendre comment le chargé de partenariats suivrait une campagne en cours : ce qu'il restituerait aux partenaires (restaurateurs et représentants de marque), sous quelle forme et à quel rythme, et les actions qu'il mènerait ou les décisions qu'il prendrait ; comprendre comment il dresserait et transmettrait le bilan d'une campagne, comment les partenaires en jugeraient l'efficacité et quelles décisions ils prendraient à partir de ces restitutions ; comprendre ce qui déclencherait une proposition de renouvellement, et ce qui l'amènerait à réviser les offres ou la grille tarifaire ; déterminer ses seuils de décision et ceux des partenaires, et si tous ces points sont établis ou encore révisables. La définition des données contractuelles (rayon de ciblage, objectif d'engagement) relève de la grille des producteurs.
+
+    \warningsign{} Projet en cours : aucun partenariat n'est encore signé, le module recueille des \textbf{intentions} plutôt que des pratiques. Pour chaque élément évoqué, demander s'il est \textbf{décidé}, \textbf{en cours} de décision ou encore \textbf{ouvert} : les éléments décidés deviennent des exigences, les éléments ouverts alimentent les paramètres laissés ouverts du besoin. Un second entretien est à prévoir après la signature des premiers partenariats.
+
+    \emph{Durée indicative : 30~min}
+  \end{guidance}
+
+  \begin{itemize}
+    \item Imaginons que la première campagne d'un restaurateur partenaire démarre : quelles actions mèneriez-vous, quelles décisions prendriez-vous, jusqu'à son bilan ?
+  \end{itemize}
+
+  \notes[6cm]
+
+  \textbf{Relance}
+
+  \relancegroup{Suivi de campagne}
+  \begin{itemize}
+    \item \rubric{Restitution} D'après vos échanges avec les prospects, comment le restaurateur souhaiterait-il savoir si ses recettes sont visibles auprès des utilisateurs qui acceptent la publicité ?
+          \begin{itemize}
+            \item \rubric{Restitution} Sous quelle forme cette information lui serait-elle transmise ?
+            \item \rubric{Temporalité} À quel rythme souhaiterait-il la recevoir ?
+            \item \rubric{Données} Qu'est-ce qui compterait le plus pour lui : le nombre d'affichages ou leur position dans les résultats ?
+            \item \rubric{Qualité} À partir de quelle part des affichages dans sa zone ciblée souhaiterait-il un changement ? Et à partir de quel nombre de clics vers son site ?
+                  \begin{itemize}
+                    \item \rubric{Processus} Quelles adaptations demanderait-il alors ?
+                  \end{itemize}
+          \end{itemize}
+    \item \rubric{Processus} Et pour un représentant de marque : qu'est-ce qui se ferait de la même façon, qu'est-ce qui changerait ?
+          \begin{itemize}
+            \item \rubric{Qualité} À partir de quel niveau d'engagement, ou de quel nombre de clics vers son site, chercherait-il une adaptation ?
+          \end{itemize}
+    \item \rubric{Processus} De votre côté, quelles actions mèneriez-vous, quelles décisions prendriez-vous en cours de campagne ?
+          \begin{itemize}
+            \item \rubric{Processus} Qu'est-ce qui les déclencherait ?
+            \item \rubric{Temporalité} À quelle fréquence suivriez-vous les campagnes en cours ?
+            \item \rubric{Qualité} À partir de quel seuil jugeriez-vous qu'une campagne évolue mal ?
+            \item \rubric{Qualité} À l'inverse, à partir de quel seuil jugeriez-vous qu'elle dépasse ses objectifs ?
+          \end{itemize}
+    \item \rubric{Juridique, Restitution} Que prévoyez-vous de communiquer aux annonceurs sur les utilisateurs qui ont vu ou cliqué leurs recettes ?
+  \end{itemize}
+
+  \relancegroup{Bilan de campagne}
+  \begin{itemize}
+    \item \rubric{Restitution} Imaginons maintenant que la campagne prenne fin : comment en dresseriez-vous le bilan ?
+          \begin{itemize}
+            \item \rubric{Restitution} Comment le transmettriez-vous au partenaire ?
+            \item \rubric{Qualité} Comment celui-ci jugerait-il l'efficacité de sa campagne ?
+            \item \rubric{Qualité} Qu'est-ce qui pourrait le rendre mécontent ?
+            \item \rubric{Processus} Qu'est-ce qui serait différent pour un représentant de marque ?
+            \item \rubric{Juridique, Gouvernance} Que se passerait-il si l'objectif d'engagement convenu avec la marque n'était pas atteint ?
+          \end{itemize}
+  \end{itemize}
+
+  \relancegroup{Renouvellement de campagne}
+  \begin{itemize}
+    \item \rubric{Processus} Qu'est-ce qui vous amènerait à proposer le renouvellement d'une campagne ?
+          \begin{itemize}
+            \item \rubric{Qualité} À partir de quel résultat un restaurateur serait-il susceptible de le demander ou de l'accepter ?
+            \item \rubric{Qualité} Et un représentant de marque ?
+          \end{itemize}
+  \end{itemize}
+
+  \relancegroup{Offre et tarification}
+  \begin{itemize}
+    \item \rubric{Processus} Qu'est-ce qui vous amènerait à réviser une offre, ou l'ensemble des offres ?
+          \begin{itemize}
+            \item \rubric{Processus} Et la grille tarifaire ?
+            \item \rubric{Restitution} Sous quelle forme souhaiteriez-vous consulter les informations qui vous servent à les évaluer ?
+            \item \rubric{Temporalité} À quel rythme feriez-vous cette évaluation ?
+          \end{itemize}
+  \end{itemize}
+
+  \notesfill
+
+  \subsection{\method{Tronc commun} Irritants et bloquants de l'existant}
+
+  \begin{guidance}
+    Objectif : identifier les freins et les blocages liés aux informations et aux outils de l'existant, leurs conséquences et les personnes concernées.
+
+    \emph{Durée indicative : 10~min}
+  \end{guidance}
+
+  \begin{itemize}
+    \item Dans les informations et les outils dont vous disposez aujourd'hui, qu'est-ce qui vous freine ou vous bloque pour mener vos actions ou prendre vos décisions ?
+  \end{itemize}
+
+  \notes[5cm]
+
+  \textbf{Relance} pour chaque élément relevé :
+  \begin{itemize}
+    \item \method{Priorisation} Cela vous ralentit-il, ou vous empêche-t-il d'aller plus loin ?
+    \item \rubric{Processus} Pouvez-vous me raconter un cas concret où cela s'est produit ?
+    \item \rubric{Processus} Quelles conséquences cela a-t-il eues, à court ou à long terme ?
+    \item \rubric{Volume} Combien de personnes cela touche-t-il ?
+    \item \rubric{Temporalité} À quelle fréquence cela se produit-il ?
+    \item \rubric{Processus} Comment faites-vous actuellement pour contourner ce problème ?
+          \begin{itemize}
+            \item \rubric{Temporalité} Combien de temps cela vous prend-il ?
+          \end{itemize}
+    \item \method{Groupe} Est-ce que vous rencontrez tous ce problème ?
+  \end{itemize}
+
+  \notesfill
+
+  \subsection{\method{Tronc commun} Attentes vis-à-vis de la nouvelle plateforme}
+
+  \begin{guidance}
+    Objectif : identifier les attentes, les actions ou décisions qu'elles serviraient, et leur priorité.
+
+    \emph{Durée indicative : 10~min}
+  \end{guidance}
+
+  \begin{itemize}
+    \item Si vous aviez une baguette magique, qu'est-ce que vous souhaiteriez avoir à votre disposition dans la nouvelle plateforme pour mener vos actions ou prendre vos décisions ?
+  \end{itemize}
+
+  \notes[5cm]
+
+  \textbf{Relance} pour chaque élément relevé :
+  \begin{itemize}
+    \item \rubric{Processus} Quelle action ou quelle décision cela vous permettrait-il de mener ou de prendre ?
+    \item \rubric{Restitution, Temporalité} Sous quelle forme et à quel rythme aimeriez-vous recevoir cette information ?
+          \begin{itemize}
+            \item \rubric{Accessibilité} Cette forme conviendrait-elle à tous ceux qui en auraient besoin, y compris une personne qui ne distingue pas certaines couleurs ou utilise un lecteur d'écran ?
+          \end{itemize}
+  \end{itemize}
+
+  \textbf{Relance} une fois tous les éléments relevés :
+  \begin{itemize}
+    \item \method{Priorisation} Parmi tout ce que vous m'avez cité, dans quel ordre les placeriez-vous en termes d'importance ?
+  \end{itemize}
+
+  \notesfill
+
+  \section{Clôture}
+  \label{sec:consumers-closing}
+
+  \begin{guidance}
+    \emph{Durée indicative : 10~min}
+  \end{guidance}
+
+  \subsection{Proposition d'ouverture}
+
+  \begin{itemize}
+    \item Nous arrivons à la fin de cet entretien : y a-t-il un aspect que nous n'avons pas abordé et que vous souhaiteriez détailler ?
+  \end{itemize}
+
+  \notes[3cm]
+
+  \subsection{Résumé et perspectives}
+
+  \begin{itemize}
+    \item Résumer en quelques points ce qui a été abordé
+    \item Lister les documents types mentionnés (capture d'écran d'un outil, tableur de suivi, bilan de campagne\ldots) et convenir de leur envoi, débarrassés des données personnelles qu'ils contiendraient
+    \item Demander s'il y a d'autres personnes à rencontrer pour compléter l'enquête
+    \item Remercier les participants pour leur temps
+    \item Expliquer la suite du processus après l'enquête : envoi du compte rendu pour relecture et validation, puis synthèse de l'ensemble des entretiens
+    \item Mentionner la possibilité d'un entretien individuel si souhaité
+    \item Demander si les participants ont des suggestions pour améliorer cet exercice
+  \end{itemize}
+
+  \notes
+\end{Form}
+
+\appendix
+
+\chapter{Organigramme fictif de l'entreprise} \label{chap:organigram}
+
+\section{Organigramme}
+
+Voir les images \ref{fig:org-internal} et \ref{fig:org-external}.
+
+\section{Rôles non interrogés}
+
+Plusieurs acteurs ne sont pas interrogés :
+
+\begin{itemize}
+  \item \textbf{Direction} : elle pilote l'entreprise à partir des synthèses des rôles interrogés. La validation du MVP, qui lui revient, est une décision stratégique fondée sur ces mêmes synthèses : elle ne relève pas du projet data.
+  \item \textbf{Pilotage produit} : il consomme les exigences issues de l'enquête plutôt que les données. Il intervient lors de la priorisation.
+  \item \textbf{Équipes techniques} : elles transforment ou restituent les données sans en tirer de décision métier. Elles interviennent lors de l'étude technique.
+  \item \textbf{Juriste / DPO} : consulté sur les limites d'exploitation des données.
+\end{itemize}
+
+
+% Source: diagrams/individuals.drawio.png (5192 x 2342 px, 1 px = 1 bp),
+% split in two with trim = left bottom right top
+\begin{landscape}
+  \begin{figure}[p]
+    \centering
+    \includegraphics[width=\linewidth, height=.9\textheight, keepaspectratio,
+      trim={95 482 2742 100}, clip,
+      alt={Organigramme des équipes et rôles chez Humiam. La direction (directeur général, directeur technique, directeur des opérations) encadre trois ensembles : les équipes techniques (data, IA, infra et cloud, base de données, développement, pilotage produit), l'équipe métier (responsable éditorial, chefs cuisiniers, photographes et vidéastes, nutritionnistes, modérateurs, community managers) et l'équipe support (responsable administratif et financier, chargé RH, juriste et DPO, chargé de partenariats). Chaque rôle est accompagné de son effectif et de ses missions.}]{../../../../diagrams/individuals.drawio.png}
+    \caption{Les équipes et rôles chez Humiam}
+    \label{fig:org-internal}
+  \end{figure}
+
+  \begin{figure}[p]
+    \centering
+    \includegraphics[width=\linewidth, height=.9\textheight, keepaspectratio,
+      trim={2980 1157 12 75}, clip,
+      alt={Acteurs externes en lien avec Humiam, en cinq groupes : la communauté utilisatrice (visiteur, utilisateur standard, utilisateur créateur de contenu, donateur, bêta-testeur), les annonceurs (restaurateur, représentant de marque), les prestataires (prestataire de paiement, hébergeur cloud), les fournisseurs de données (Open Food Facts, Ciqual, référentiel de communes, référentiel de productions par territoire, calendrier des fêtes, site web à scraper) et les autorités (CNIL).}]{../../../../diagrams/individuals.drawio.png}
+    \caption{Les acteurs externes en lien avec Humiam}
+    \label{fig:org-external}
+  \end{figure}
+\end{landscape}
+
+
+\chapter{Couverture des critères}
+\label{chap:criteria-coverage}
+
+Chaque relance des grilles porte une étiquette de rubrique, en italique entre parenthèses. Le tableau~\ref{tab:criteria-coverage} met en regard ces rubriques, les critères de la compétence C1 et les exigences transverses du référentiel.
+
+\begin{table}[htbp]
+  \centering
+  \caption{Couverture des critères par les rubriques}
+  \label{tab:criteria-coverage}
+  \begin{tabularx}{\linewidth}{Y *{9}{c}}
+    \toprule
+    \tableheader
+    \textbf{Rubrique}
+                              & \rothead{Activités                                                               \\métiers}
+                              & \rothead{Caractérisation                                                         \\des données}
+                              & \rothead{Métadonnées}
+                              & \rothead{Accès}
+                              & \rothead{Stockages}
+                              & \rothead{Traitements                                                             \\appliqués}
+                              & \rothead{RGPD}
+                              & \rothead{Accessibilité}
+                              & \rothead{Éco-conception}                                                         \\
+    \midrule
+    Processus                 & \yes                     &      &      &      &      & \yes &      &      &      \\
+    Temporalité               & \yes                     & \yes &      &      &      &      &      &      &      \\
+    Gouvernance               & \yes                     &      &      & \yes &      &      &      &      &      \\
+    Restitution (exploitants) & \yes                     &      &      & \yes &      & \yes & \yes & \yes & \yes \\
+    Données                   &                          & \yes &      &      &      &      &      &      &      \\
+    Caractérisation           &                          & \yes &      &      &      &      &      &      &      \\
+    Sources extérieures       &                          & \yes &      &      &      &      &      &      &      \\
+    Volume                    &                          & \yes &      &      &      &      &      &      & \yes \\
+    Qualité                   &                          & \yes &      &      &      & \yes &      &      &      \\
+    Métadonnées               &                          &      & \yes &      &      &      &      &      &      \\
+    Accès                     &                          &      &      & \yes &      &      &      &      &      \\
+    Juridique                 &                          &      &      & \yes &      &      & \yes &      &      \\
+    Stockage                  &                          &      &      &      & \yes &      &      &      & \yes \\
+    Cycle de vie              &                          &      &      &      & \yes & \yes & \yes &      & \yes \\
+    Accessibilité             &                          &      &      &      &      &      &      & \yes &      \\
+    Éco-conception            &                          &      &      &      & \yes &      &      &      & \yes \\
+    \bottomrule
+  \end{tabularx}
+\end{table}
+
+Les enjeux stratégiques sont portés par les objectifs de l'enquête et par la ligne \enquote{Lien avec le besoin} de chaque module, qui renvoie aux questions métier du besoin. Le récit d'un cas concret, commun à tous les rôles, couvre l'ensemble des rubriques de chaque grille.
+
+\end{document}
