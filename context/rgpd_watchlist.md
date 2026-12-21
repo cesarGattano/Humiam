@@ -38,13 +38,16 @@ Chaque point est un avertissement à traiter lors de la conception (registre des
 ## Plateforme existante
 
 > [!WARNING]
-> **Reprise des recettes communautaires** : aucun compte n'est repris, mais les recettes de la plateforme actuelle restent rattachées à leurs auteurs (pseudo, date de publication, éventuelles photos). Leur reprise éventuelle dans la nouvelle plateforme doit être compatible avec la finalité de la collecte initiale, ou faire l'objet d'une information des auteurs. Le sort du lien d'auteur doit être tranché (anonymisation ou maintien), en plus des questions de droit d'auteur sur les contenus.
+> **Reprise des recettes communautaires** : aucun compte n'est repris, mais les recettes de la plateforme actuelle restent rattachées à leurs auteurs (pseudo, date de publication, éventuelles photos). Leur reprise éventuelle dans la nouvelle plateforme doit être compatible avec la finalité de la collecte initiale, ou faire l'objet d'une information des auteurs. Le sort du lien d'auteur doit être tranché (anonymisation ou maintien), en plus des questions de droit d'auteur sur les contenus. **Décision** : les recettes reprises sont anonymisées et leurs photos ne sont pas reprises. Le texte repris ne doit pas permettre d'identifier l'auteur (nom cité, anecdote personnelle, lieu) : l'anonymisation ne se limite pas au pseudo.
 
 > [!WARNING]
 > **Bannières publicitaires de la plateforme actuelle** : les bannières reposent généralement sur des cookies et traceurs publicitaires, souvent déposés par des régies tierces. Ils exigent un consentement préalable, et les régies concernées doivent être identifiées (responsables conjoints ou sous-traitants).
 
 > [!WARNING]
 > **Fermeture de la plateforme actuelle** : à la fermeture, les comptes et données personnelles des internautes doivent être supprimés ou anonymisés selon une procédure définie, après information des personnes concernées.
+
+> [!WARNING]
+> **Adresses IP dans les statistiques de l'hébergeur** : une adresse IP est une donnée personnelle. Les statistiques de fréquentation fournies par l'hébergeur ne doivent être restituées qu'agrégées, et la durée de conservation des journaux qui les contiennent doit être limitée.
 
 ## Hébergement et transferts
 
@@ -97,7 +100,7 @@ Chaque point est un avertissement à traiter lors de la conception (registre des
 ## Contenus publiés
 
 > [!WARNING]
-> **Photos et vidéos** : elles peuvent contenir des métadonnées EXIF (géolocalisation, appareil) et montrer des visages ou des lieux privés. Le droit à l'image des personnes représentées, utilisateurs comme salariés, doit être respecté.
+> **Photos et vidéos** : elles peuvent contenir des métadonnées EXIF (géolocalisation, appareil) et montrer des visages ou des lieux privés. Le droit à l'image des personnes représentées, utilisateurs comme salariés, doit être respecté. **Décision** : les photos des utilisateurs, facultatives, ne montrent que le plat, sans élément permettant d'identifier une personne. Cette règle de publication ne dispense pas de supprimer les métadonnées EXIF au dépôt.
 
 > [!WARNING]
 > **Signalements et décisions de modération** : une décision de modération est rattachée à l'auteur du contenu, et un signalement à la personne qui l'a émis. Ce sont des données personnelles, au même titre que les sanctions éventuelles sur un compte (avertissement, suspension). L'identité de l'auteur d'un signalement ne doit pas être communiquée à la personne signalée, et la durée de conservation des contenus supprimés et de l'historique des décisions doit être définie, en conciliant preuve en cas de litige et minimisation.
@@ -111,7 +114,7 @@ Chaque point est un avertissement à traiter lors de la conception (registre des
 > **Données d'activité** : réactions, consultations, recherches et abonnements permettent de profiler un utilisateur, notamment pour le système de recommandation.
 
 > [!WARNING]
-> **Historique de recherche** : les termes recherchés peuvent révéler des données sensibles (« sans gluten », « halal », « diabétique »…). Leur conservation et leur rattachement à un compte doivent être limités.
+> **Historique de recherche** : les termes recherchés peuvent révéler des données sensibles (« sans gluten », « halal », « diabétique »…). Leur conservation et leur rattachement à un compte doivent être limités. La liste des recherches sans résultat restituée à l'équipe métier est détachée des comptes et filtrée sur les recherches liées à la cuisine, sans seuil minimal d'utilisateurs distincts : une expression rare peut encore contenir un nom propre ou un pseudo, et le filtre doit l'écarter.
 
 > [!WARNING]
 > **Graphe social** : abonnements et partages privés entre utilisateurs révèlent leurs relations. Le contenu et les destinataires d'un partage privé relèvent de la confidentialité des échanges.

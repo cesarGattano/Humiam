@@ -13,6 +13,7 @@ Ce dossier centralise les décisions prises pour construire le contexte d'entrep
 | [data_need.md](data_need.md) | Besoin data du projet | Décidé |
 | [data_producers.md](data_producers.md) | Rôles internes producteurs de données, modalités des entretiens | Décidé |
 | [data_consumers.md](data_consumers.md) | Rôles internes exploitants de données, modalités des entretiens | Décidé |
+| [survey_synthesis.md](survey_synthesis.md) | Synthèse de l'enquête : constats, cibles, paramètres arbitrés, priorités, thèmes transverses | Décidé |
 | [rgpd_watchlist.md](rgpd_watchlist.md) | Points de vigilance RGPD sur les données évoquées | Alimenté au fil de l'eau |
 
 ## Démarche

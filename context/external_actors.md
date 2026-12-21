@@ -44,6 +44,7 @@ Sources externes qui enrichissent les données de Humiam : données libres ou ex
 | Référentiel des communes                   | Communes et coordonnées géographiques, pour le ciblage des restaurateurs                                   |
 | Référentiel des productions par territoire | Productions agricoles et alimentaires par région, pour le caractère local                                  |
 | Calendrier des fêtes et événements         | Dates des fêtes et événements, pour l'analyse de la régularité d'usage                                     |
+| Référentiel des produits de saison         | Périodes de saison des fruits, légumes et autres produits végétaux, pour la saisonnalité des recettes (source à identifier) |
 | Sites web                                  | Données extraites par scraping, sous réserve de légalité (CGU, droit d'auteur, droit des bases de données) |
 
 ## Autorités

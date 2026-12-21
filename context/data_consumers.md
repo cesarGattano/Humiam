@@ -40,7 +40,7 @@ Le responsable éditorial s'appuie sur les données pour piloter la production d
 * suivi de l'**accueil des contenus maison** au regard des objectifs fixés à l'avance (voir [Accueil des contenus maison](data_need.md#accueil-des-contenus-maison)) ;
 * suivi des **tendances**, de leur saisonnalité, de leur caractère sain et local, pour ajuster la ligne éditoriale et le calendrier ;
 * repérage des **recherches sans résultat**, qui révèlent les manques du contenu disponible (voir [Concrétisation](data_need.md#concrétisation)) ;
-* validation des classifications (saisonnalité, type de plat), à partir du calcul automatique et de l'avis de la communauté.
+* validation des classifications (saisonnalité, type de plat) : analyse des écarts entre le calcul automatique et l'avis de la communauté, et correction des classifications manifestement erronées (voir [survey_synthesis.md](survey_synthesis.md#arbitrage-entre-calcul-automatique-et-intelligence-collective)).
 
 C'est un profil mixte : il est aussi producteur des données de cadrage et commanditaire du projet.
 

@@ -13,7 +13,7 @@
   * collection de **recettes communautaires**, publiées par les internautes inscrits ;
   * recettes consultables et trouvables par **recherche par mot-clé** uniquement ;
   * aucune organisation possible des recettes par l'internaute (ni catalogue, ni espace personnel) ;
-  * aucun suivi des consultations, aucune personnalisation pour un abonné ;
+  * aucun suivi des consultations par internaute, aucune personnalisation pour un abonné : seuls des **compteurs globaux de pages vues**, fournis par l'hébergeur, sont disponibles ;
   * l'ensemble est devenu difficile à utiliser et **irritant** pour les internautes ;
   * la publicité en particulier est devenue trop intrusive dans l'expérience.
 
@@ -36,7 +36,7 @@
 
 ### MVP
 
-* Une **version MVP** de la nouvelle plateforme est mise à disposition d'un **panel de bêta-testeurs**, qui alimente ses premières données par une pratique régulière. Une fois validée par la **direction**, elle **remplace** la plateforme actuelle, qui est **fermée à moyen terme**.
+* Une **version MVP** de la nouvelle plateforme est mise à disposition d'un **panel de bêta-testeurs**, qui alimente ses premières données par une pratique régulière. La **phase bêta dure 6 mois** ; le panel reste **ouvert** aux inscriptions pendant toute sa durée. Il compte environ **500 bêta-testeurs au lancement** et vise environ **3 000 en fin de bêta**. Une fois validée par la **direction**, elle **remplace** la plateforme actuelle, qui est **fermée à moyen terme**.
 * Le MVP comprend déjà :
   * les **recettes des bêta-testeurs**, qui commencent à publier leurs propres recettes ;
   * les premiers **contenus maison**, que l'équipe métier commence à produire ;
@@ -49,7 +49,7 @@
 * Ne sont pas encore en place :
   * le **système de récompenses** ;
   * les **animations** de la communauté, qui n'existent pas non plus sur la plateforme actuelle ;
-  * le **parcours d'initiation** des nouveaux inscrits ;
+  * le **parcours d'initiation** des nouveaux inscrits, construit progressivement pendant la phase bêta sous forme de mini-tutoriels ;
   * l'**affichage du caractère sain**, dont l'échelle reste à définir par les nutritionnistes ;
   * les **recettes sponsorisées** : aucun partenariat n'est encore signé (voir [data_producers.md](data_producers.md)).
 
@@ -104,7 +104,7 @@ En plus de ses catalogues, chaque utilisateur dispose de deux espaces distincts 
   * popularité d'une recette : interactions reçues sur une fenêtre de temps, pondérées selon leur niveau d'engagement (voir [Interactivité](#interactivité)) ;
   * les poids des niveaux sont différents les uns des autres ; leurs valeurs et la fenêtre de temps restent à définir ;
   * saisonnalité et type de plat (street food, plat de fête…) des recettes, renseignés de deux façons :
-    * **calcul automatique** autant que possible, par exemple à partir de la saison des ingrédients ;
+    * **calcul automatique** pour la saisonnalité uniquement, à partir de la saison des ingrédients ; le type de plat est classé par l'auteur de la recette ;
     * **intelligence collective** : l'équipe métier dispose d'un outil décisionnel qui met la communauté à contribution ; chaque utilisateur peut estimer la saisonnalité d'un plat, et l'information n'est validée qu'à partir de plusieurs avis convergents ;
   * règles d'arbitrage entre calcul automatique et avis de la communauté : à définir.
 
@@ -233,6 +233,8 @@ Paramètres volontairement non fixés à ce stade, qui pourront être précisés
 * échelle du caractère sain, à définir par les nutritionnistes ;
 * articulation entre les données nutritionnelles publiées par les marques et l'évaluation de Humiam (calcul automatique et nutritionnistes) ;
 * modalités de l'intelligence collective pour le caractère local.
+
+Ces paramètres ont été arbitrés à l'issue de l'enquête, sauf le dernier, reporté à la fin de la phase bêta (voir [survey_synthesis.md](survey_synthesis.md#paramètres-arbitrés)).
 
 ## Hors périmètre
 
