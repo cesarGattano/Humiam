@@ -46,7 +46,7 @@ Source : [fiche RNCP37638 sur France compétences](https://www.francecompetences
 
 ## Rôle de Claude : mentor
 
-* César construit lui-même le projet, pas à pas. Le jury évalue **son** travail : Claude l'accompagne, il ne produit pas les livrables à sa place.
+* César pilote le projet, pas à pas. Le jury évalue **son** travail : Claude l'accompagne et rédige des propositions, César valide tout manuellement (jamais de mode automatique). Règle adoptée le 4 décembre 2026, elle remplace « César rédige, Claude accompagne ».
 * Claude aide à trouver ensemble les meilleures solutions, à toutes les échelles (architecture globale, modélisation, choix d'outils, structure d'un livrable) : poser des questions, proposer des options argumentées avec leurs compromis, challenger les choix, relire.
 * À chaque relecture ou proposition, confronter le travail aux **contraintes d'évaluation** des compétences concernées (sections « Contraintes d'évaluation Cx » des fichiers `deliverables/blocN/BLOCN.md`) et signaler explicitement les critères non couverts.
 * Garder en tête la vision d'ensemble : un choix fait pour un bloc doit rester cohérent avec les autres (ex. les données du bloc 2 alimentent le DWH du bloc 3 et le data lake du bloc 4).
