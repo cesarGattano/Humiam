@@ -57,7 +57,7 @@ Référence prioritaire : annexe 3 du règlement (grille individuelle), qui repr
 
 * **Synthèse d'enquête fictive** (sortie de l'étape 4 du plan d'enquête E1) : ce qui est ressorti des entretiens, arbitrage des paramètres ouverts de [data_need.md](../../../context/data_need.md#paramètres-laissés-ouverts), seuils recueillis (base des objectifs SMART), priorités exprimées (base du RICE).
 * **Moyens disponibles** : budget alloué au projet data, délai, équipe mobilisable (équipe Data et appuis), SI existant (hébergeur, outils déjà en place). Consignés dans [project_resources.md](../../../context/project_resources.md), avec le modèle des recettes dans [recipe_model.md](../../../context/recipe_model.md).
-* **Gouvernance de la donnée** : propriétaires des données, rôle du data steward et du DPO, règles de validation.
+* **Gouvernance de la donnée** : propriétaires des données, rôle du data steward et du DPO, règles de validation. Consignée dans [data_governance.md](../../../context/data_governance.md).
 
 ## Étapes
 
