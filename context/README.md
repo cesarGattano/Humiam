@@ -13,6 +13,10 @@ Ce dossier centralise les décisions prises pour construire le contexte d'entrep
 | [data_need.md](data_need.md) | Besoin data du projet | Décidé |
 | [data_producers.md](data_producers.md) | Rôles internes producteurs de données, modalités des entretiens | Décidé |
 | [data_consumers.md](data_consumers.md) | Rôles internes exploitants de données, modalités des entretiens | Décidé |
+| [survey_synthesis.md](survey_synthesis.md) | Synthèse de l'enquête : constats, cibles, paramètres arbitrés, priorités, thèmes transverses | Décidé |
+| [recipe_model.md](recipe_model.md) | Modèle des recettes : liens, versions, suppression, stockage en graphe | Décidé, points ouverts pour le bloc 2 |
+| [project_resources.md](project_resources.md) | Moyens du projet data : délai, équipe, SI existant, budget | Décidé |
+| [data_governance.md](data_governance.md) | Gouvernance de la donnée : rôles, domaines et propriétaires, règles de validation, instances, après-projet | Décidé |
 | [rgpd_watchlist.md](rgpd_watchlist.md) | Points de vigilance RGPD sur les données évoquées | Alimenté au fil de l'eau |
 
 ## Démarche

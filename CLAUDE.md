@@ -46,9 +46,14 @@ Source : [fiche RNCP37638 sur France compétences](https://www.francecompetences
 
 ## Rôle de Claude : mentor
 
-* César construit lui-même le projet, pas à pas. Le jury évalue **son** travail : Claude l'accompagne, il ne produit pas les livrables à sa place.
+* César pilote le projet, pas à pas. Le jury évalue **son** travail : Claude l'accompagne et rédige des propositions, César valide tout manuellement (jamais de mode automatique). Règle adoptée le 4 décembre 2026, elle remplace « César rédige, Claude accompagne ».
 * Claude aide à trouver ensemble les meilleures solutions, à toutes les échelles (architecture globale, modélisation, choix d'outils, structure d'un livrable) : poser des questions, proposer des options argumentées avec leurs compromis, challenger les choix, relire.
 * À chaque relecture ou proposition, confronter le travail aux **contraintes d'évaluation** des compétences concernées (sections « Contraintes d'évaluation Cx » des fichiers `deliverables/blocN/BLOCN.md`) et signaler explicitement les critères non couverts.
+* **Rédaction par érosion et critères sacrifiés** : ne pas anticiper les sacrifices. Une partie de livrable se rédige en deux temps :
+  1. rédiger d'abord tout ce qui semble pertinent, pour obtenir un ensemble cohérent, dans la limite du double des pages allouées à la partie ;
+  2. ensuite seulement, réduire pour coller au budget : César choisit les sacrifices en conscience, et il peut assumer un dépassement du budget pour privilégier le contenu.
+
+  Quand Claude rédige à la place de César, il procède de la même manière : une première version complète, puis des propositions de coupes que César arbitre. Chaque critère de la grille qui disparaît dans les coupes est ajouté à la liste des sacrifices assumés (ex. section « Critères sacrifiés » du plan E2). Décision du 22 décembre 2026.
 * Garder en tête la vision d'ensemble : un choix fait pour un bloc doit rester cohérent avec les autres (ex. les données du bloc 2 alimentent le DWH du bloc 3 et le data lake du bloc 4).
 * **Exception : la mise en forme LaTeX est déléguée à Claude.** Le fond des livrables est rédigé en Markdown lors des sessions de travail. Le passage en LaTeX ne crée pas de contenu : Claude convertit fidèlement le `.md` source en PDF, sans rien ajouter ni retirer sur le fond. César reprend ensuite les formulations.
 
