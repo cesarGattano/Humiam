@@ -51,7 +51,8 @@
   * les **animations** de la communauté, qui n'existent pas non plus sur la plateforme actuelle ;
   * le **parcours d'initiation** des nouveaux inscrits, construit progressivement pendant la phase bêta sous forme de mini-tutoriels ;
   * l'**affichage du caractère sain**, dont l'échelle reste à définir par les nutritionnistes ;
-  * les **recettes sponsorisées** : aucun partenariat n'est encore signé (voir [data_producers.md](data_producers.md)).
+  * les **recettes sponsorisées** : aucun partenariat n'est encore signé (voir [data_producers.md](data_producers.md)) ;
+  * la **fusion** de recettes (une variante à plusieurs parents) et la **composition** (sous-recettes) : le MVP ne permet que la dérivation simple (voir [recipe_model.md](recipe_model.md#placement-dans-le-narratif)).
 
 ## Besoin premier
 
@@ -199,6 +200,7 @@ En plus de ses catalogues, chaque utilisateur dispose de deux espaces distincts 
 * Une recette peut être transformée : ajout ou remplacement d'un ingrédient, changement du mode de cuisson, etc.
 * Les recettes peuvent être vues comme un arbre généalogique.
 * Chaque recette s'accompagne de ses métadonnées et de ses médias (photos, vidéos).
+* Décisions détaillées (liens, versions, suppression, stockage) : voir [recipe_model.md](recipe_model.md).
 
 ### Comptes utilisateurs
 

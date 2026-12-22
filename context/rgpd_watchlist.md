@@ -106,7 +106,10 @@ Chaque point est un avertissement à traiter lors de la conception (registre des
 > **Signalements et décisions de modération** : une décision de modération est rattachée à l'auteur du contenu, et un signalement à la personne qui l'a émis. Ce sont des données personnelles, au même titre que les sanctions éventuelles sur un compte (avertissement, suspension). L'identité de l'auteur d'un signalement ne doit pas être communiquée à la personne signalée, et la durée de conservation des contenus supprimés et de l'historique des décisions doit être définie, en conciliant preuve en cas de litige et minimisation.
 
 > [!WARNING]
-> **Suppression d'un compte et généalogie des recettes** : lorsqu'un auteur supprime son compte, le sort de ses recettes et des variantes créées à partir d'elles par d'autres utilisateurs doit être défini (anonymisation de l'auteur, maintien ou suppression des variantes).
+> **Suppression d'un compte et généalogie des recettes** : lorsqu'un auteur supprime son compte, le sort de ses recettes et des variantes créées à partir d'elles par d'autres utilisateurs doit être défini (anonymisation de l'auteur, maintien ou suppression des variantes). La question vaut aussi pour les **sous-recettes** intégrées dans les recettes d'autres utilisateurs, et pour les étapes **partagées** entre une recette et ses variantes : supprimer le contenu partagé casserait les recettes qui en dépendent, ce qui plaide pour l'anonymisation du lien d'auteur plutôt que pour la suppression du contenu. **Décision** : à la suppression du compte, les recettes sont conservées anonymisées et appartiennent à la plateforme (voir [recipe_model.md](recipe_model.md#suppression-et-propriété)). Comme pour la reprise des recettes, l'anonymisation porte aussi sur le texte, qui ne doit pas permettre d'identifier l'auteur. La cession des droits à la plateforme doit être prévue par les CGU.
+
+> [!WARNING]
+> **Liens entre recettes d'auteurs différents** : les liens de dérivation et de composition relient indirectement les auteurs (qui reprend les recettes de qui). Parcourus dans un graphe, ils révèlent des relations entre utilisateurs, au même titre que le graphe social. Leur exploitation analytique, par exemple pour des recommandations, doit avoir une finalité définie et rester agrégée.
 
 ## Activité et réactions
 

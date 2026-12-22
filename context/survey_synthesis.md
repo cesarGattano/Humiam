@@ -301,6 +301,14 @@ Classement d'ensemble des livrables data, retenu lors de la validation de la syn
 
 * Aucune attente particulière n'a été exprimée par les métiers. Le sujet est porté par l'équipe technique, dans l'étude technique.
 
+### Invention de recettes
+
+*Portée par les community managers, au nom de la communauté.*
+
+* **Pratique actuelle** : le MVP ne permet que la dérivation simple, c'est-à-dire créer une variante à partir d'une seule recette.
+* **Attente de la communauté** : pouvoir **inventer facilement de nouvelles recettes** à partir de celles déjà présentes dans ses catalogues, explorer des variantes et faciliter ses recherches. Les utilisateurs veulent à la fois retrouver les recettes qu'ils aiment et tenter des variations légères. La **fusion** de recettes et la **composition** (sous-recettes) y répondent.
+* Ce n'est pas une restitution de données : le besoin porte sur le modèle des recettes de la plateforme (liens de dérivation, de composition et de ressemblance), décrit dans [recipe_model.md](recipe_model.md). Il n'entre donc pas dans le classement des [livrables data](#priorités-exprimées).
+
 ## Opportunités, contraintes et points de tension
 
 ### Opportunités
@@ -309,6 +317,7 @@ Classement d'ensemble des livrables data, retenu lors de la validation de la syn
 * Le panel de bêta-testeurs est appétent pour les solutions numériques d'aide à la cuisine.
 * La saisie structurée des ingrédients rend possibles les calculs automatiques (caractère sain, saisonnalité).
 * Des données publiques de référence sont disponibles : Ciqual, Open Food Facts, classification NOVA, recommandations du PNNS.
+* Les liens entre recettes (variantes, sous-recettes, ressemblances) multiplient les combinaisons possibles : une source riche pour inventer et pour étudier les influences entre recettes (voir [Invention de recettes](#invention-de-recettes)).
 
 ### Contraintes
 

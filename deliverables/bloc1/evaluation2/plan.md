@@ -14,6 +14,7 @@ Référence prioritaire : annexe 3 du règlement (grille individuelle), qui repr
 * **Ordre** : la note de synthèse d'abord. La veille (C4) et le suivi (C6) démarrent juste après, début janvier au plus tard, pour avoir environ 12 semaines d'historique daté. Risque accepté : cet historique sera plus court.
 * **Volume** : un rapport de 15 pages au maximum, plus 15 pages d'annexes au maximum (les annexes ne comptent pas dans la limite). César accepte de sacrifier les parties jugées moins importantes, même si certains critères ne sont alors pas couverts. Chaque sacrifice est listé et assumé explicitement, et on prépare une réponse pour le jury.
 * **Méthode de travail** : Claude accompagne et rédige une proposition, César valide tout manuellement.
+* **Moyens réels** : réalisation **locale** (Docker), avec de l'**open source** autant que possible. Aucun budget personnel prévu : une centaine d'euros au maximum, pour des coûts inévitables. Des versions d'essai de cloud peuvent être utilisées en fin de période, à condition qu'elles couvrent la date de l'examen.
 
 ## Critères sacrifiés
 
@@ -31,6 +32,9 @@ Référence prioritaire : annexe 3 du règlement (grille individuelle), qui repr
 | La reprise des recettes de la plateforme actuelle se fait par **scraping**, alors que Humiam possède cette plateforme et pourrait lire sa base de données | La plateforme actuelle n'existe pas : un site web existant joue son rôle, et ses données ne sont accessibles que par scraping. Cela couvre aussi le type de source « scraping » exigé par C8 | « Dans la fiction, la reprise viendrait de la base de données ; faute de données réelles, je l'ai simulée par un scraping » |
 | Seule une **sélection** des recettes est reprise | Capacité limitée à extraire l'ensemble des recettes d'un site de grande taille | À préparer |
 | La fiction considère la reprise conforme aux CGU de la plateforme actuelle, mais le scraping vise un **site tiers réel** | Même raison que le scraping | Le choix du site tient compte de la légalité réelle : CGU, robots.txt, droit d'auteur, droit sui generis des bases de données. Site à choisir ensemble, lors de E4 |
+| L'activité des bêta-testeurs est **synthétique** : générée en historique depuis le 16 novembre 2026, puis en flux continu jusqu'à fin mars 2027 | La bêta n'existe pas | Les mesures intermédiaires du bilan sont calculées sur ces données, pas inventées. Aucune donnée personnelle réelle n'est traitée, mais les traitements sont conçus comme pour des données réelles |
+| L'équipe projet compte une dizaine de rôles, mais la réalisation est menée par **César seul**, avec l'assistance d'une IA | Projet de certification individuel | À préparer. Être transparent sur l'usage de l'IA et sur la part personnelle du travail |
+| Dans la fiction, la plateforme et le projet data sont hébergés **dans le cloud** ; la réalisation tourne **en local** (Docker), avec des équivalents open source des services cloud | Aucun budget pour un hébergement réel | À préparer |
 
 ## Constats structurants
 
@@ -52,7 +56,7 @@ Référence prioritaire : annexe 3 du règlement (grille individuelle), qui repr
 À consigner dans [context/](../../../context), une à la fois :
 
 * **Synthèse d'enquête fictive** (sortie de l'étape 4 du plan d'enquête E1) : ce qui est ressorti des entretiens, arbitrage des paramètres ouverts de [data_need.md](../../../context/data_need.md#paramètres-laissés-ouverts), seuils recueillis (base des objectifs SMART), priorités exprimées (base du RICE).
-* **Moyens disponibles** : budget alloué au projet data, délai, équipe mobilisable (équipe Data et appuis), SI existant (hébergeur, outils déjà en place).
+* **Moyens disponibles** : budget alloué au projet data, délai, équipe mobilisable (équipe Data et appuis), SI existant (hébergeur, outils déjà en place). Consignés dans [project_resources.md](../../../context/project_resources.md), avec le modèle des recettes dans [recipe_model.md](../../../context/recipe_model.md).
 * **Gouvernance de la donnée** : propriétaires des données, rôle du data steward et du DPO, règles de validation.
 
 ## Étapes
