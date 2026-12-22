@@ -30,7 +30,67 @@
 
 ---
 
+## Semaine 52 - 2026
+
+### 22 / 12 / 2026
+
+**Task** : Budget des pages du livrable E2
+
+**Action details**:
+* Suivre la proposition de Claude, l'adapter selon convenance.
+  
+**Encountered problem**:
+1. Impossible de définir un budget de pages à l'avance. Tout va s'ajuster par la suite de toute façon.
+
+### 22 / 12 / 2026
+
+**Task** : Définir le cadre du besoin data
+
+**Action details**:
+* Définir les ressources disponibles
+* Définir le SI existant
+* Définir le budget allouable
+* Définir les responsabilités et les règles de gouvernances
+* Définir les réunions, les revues et la passation en fin de projet
+
+**Technical choice**:
+* Claude Code
+  
+**Encountered problem**:
+1. Pour de nombreux points, je n'avais pas de connaissance
+2. Il y a une dissonance entre cas fictif et la réalisation concrète
+
+**Solution found**:
+1. Je m'en remets à Claude et des sources qu'il me fournit
+2. On construit un narratif, mais j'endosserais toutes les casquettes qu'il me sera possible d'endosser et Claude sera utilisé pour simuler des données ou des systèmes 
+
+**Useful links**
+* Voir [notions.md](../deliverables/bloc1/evaluation2/notions.md)
+
+### 21 / 12 / 2026
+
+**Task** : Synthèse des entretiens
+
+**Action details**:
+* Imaginer un résumé des entretiens fictifs
+
+**Technical choice**:
+* Claude pour simuler des réponses
+
 ---
+
+## Semaine 50 - 2026
+
+### 10-11 / 12 / 2026
+
+**Task** : Finalisation du livrable E1
+
+**Action details**:
+* Cross-comparaison des deux grilles
+* Rédaction sous forme pdf
+
+**Technical choice**:
+* Latex via Claude
 
 ---
 
