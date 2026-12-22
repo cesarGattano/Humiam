@@ -16,6 +16,21 @@ Référence prioritaire : annexe 3 du règlement (grille individuelle), qui repr
 * **Méthode de travail** : Claude accompagne et rédige une proposition, César valide tout manuellement.
 * **Moyens réels** : réalisation **locale** (Docker), avec de l'**open source** autant que possible. Aucun budget personnel prévu : une centaine d'euros au maximum, pour des coûts inévitables. Des versions d'essai de cloud peuvent être utilisées en fin de période, à condition qu'elles couvrent la date de l'examen.
 
+## Budget de pages
+
+Règle de comptage : la page de garde, le sommaire et la liste des annexes ne comptent pas dans les 15 pages du rapport, qui sont réservées au contenu. Le budget est indicatif et reste ajustable pendant la rédaction.
+
+| Section | Compétences | Corps (pages) | Annexes (pages) | Contenu des annexes |
+|---|---|---|---|---|
+| Note de synthèse : introduction (0,25), objectifs SMART et périmètre (0,75), étude d'opportunités (0,75), faisabilité et gouvernance de la donnée (0,75), conclusions RICE (0,5) | C1 | 3 | 2 | tableau RICE complet, benchmark détaillé |
+| Avant-projet : hypothèses et préconisations techniques macro (0,75), accessibilité côté équipe et utilisateurs finaux (0,5), actions RGPD techniques et non techniques (0,75). Feuille de route, calendrier et équipe renvoyés au document associé à E3 | C1 | 2 | 1 | tableau des actions RGPD (action, type, responsable, échéance) |
+| Topographie des données, dans l'ordre et sous les intitulés de la grille : sémantique (0,25), modèles de données (0,5), traitements et flux (0,75), mise à disposition, accès et conditions d'utilisation (0,5). Mêmes noms de flux que la matrice des flux de l'étude technique | C2 | 2 | 3 | glossaire métier avec métadonnées (1,5), dictionnaire de données ou modèles détaillés par système (1,5) |
+| Étude technique d'architecture, une rubrique titrée par élément de la grille : analyse fonctionnelle et contraintes métier (0,5), besoins non fonctionnels dont accessibilité des livrables et des postes (0,25), représentation fonctionnelle (0,25), représentation applicative et extrait de la matrice des flux (0,5), représentation d'infrastructure (0,25), représentation opérationnelle (0,25), décisions d'architecture (0,5), processus RGPD avec un schéma (0,75), stratégie RGESN (0,25), risques et coûts (0,5). Schémas simplifiés dans le corps ; faute de place, un texte descriptif renvoie au schéma complet en annexe | C3 | 4 | 5 | matrice des flux complète (1), fiches de décisions d'architecture (1,5), registre des traitements (1), grille RGESN (1), représentations en grand format (0,5) |
+| Bilan et retour d'expérience : bilan opérationnel au regard des objectifs SMART (0,25), bilan financier prévu et réalisé (0,25), retour d'expérience sur les problèmes et arbitrages (0,5). Section volontairement réduite : aucun critère de la grille ne l'évalue directement | C1, C6 | 1 | 1 | budget détaillé prévu et réalisé, avec imputations datées (preuve C6) |
+| Veille : thématique et organisation (créneau hebdomadaire, outil d'agrégation) (0,25), sources, fiabilité et diffusion (0,25). Bulletin produit dans un document séparé au format accessible, auquel le rapport renvoie. Section volontairement réduite | C4 | 0,5 | 0,5 | tableau des sources évaluées selon les critères de fiabilité de la grille |
+| Suivi de projet : outils configurés, accessibles et conformes RGAA (0,25), rituels documentés (0,25), indicateurs et leur mise à jour (0,25), imputation des dépenses au budget (0,25) | C6 | 1 | 1 | captures datées de l'outil de suivi, à plusieurs dates |
+| **Total** (marge : 1,5 page de corps, 2,5 pages d'annexes) | | **13,5** | **12,5** | |
+
 ## Critères sacrifiés
 
 | Compétence | Critère non couvert | Raison | Parade à l'oral |
@@ -73,5 +88,5 @@ Référence prioritaire : annexe 3 du règlement (grille individuelle), qui repr
 | 7 | Topographie des données : sémantique et glossaire métier, modèles de données, traitements et flux, mise à disposition et accès | section du rapport, annexes | C2 | janvier |
 | 8 | Étude technique d'architecture : 10 rubriques, matrice des flux, décisions d'architecture, RGPD, RGESN, risques et coûts | section du rapport, annexes, diagrammes | C3 | janvier, avant E4 |
 | 9 | Bilan opérationnel et financier, retour d'expérience sur les problèmes et arbitrages | sections finales | C1, C6 | mars 2027 |
-| 10 | Bulletin de veille accessible | annexe ou document séparé | C4 | mars 2027 |
+| 10 | Bulletin de veille accessible | document séparé | C4 | mars 2027 |
 | 11 | Matrice de traçabilité critères ↔ sections, questions probables du jury | fichiers de préparation | toutes | mars 2027 |
