@@ -150,6 +150,7 @@ Paramètres laissés ouverts dans [data_need.md](data_need.md#paramètres-laiss�
 ### Reprise des recettes de la plateforme actuelle
 
 * **Périmètre** : une **sélection** des recettes communautaires de la plateforme actuelle est **reprise** dans la nouvelle plateforme.
+* **Sélection** : elle est faite par l'**équipe métier**, qui choisit les recettes à reprendre (précision du 23 décembre 2026).
 * **Conditions juridiques** : les CGU de la plateforme actuelle autorisent cette reprise ; elle ne soulève pas de difficulté juridique.
 * **Rattachement aux auteurs** : les recettes reprises sont **anonymisées** ; leurs auteurs ne peuvent pas les revendiquer. Les **photos ne sont pas reprises**, et le texte repris ne doit pas permettre d'identifier l'auteur.
 * **Qualité** : chaque recette passe par un **contrôle qualité automatique**, réalisé par l'équipe technique. Les recettes qui ne le passent pas sont **rejetées**.
@@ -241,7 +242,7 @@ Classement d'ensemble des livrables data, retenu lors de la validation de la syn
 | 4 | Suivi du caractère local | Responsable éditorial·e | Non | Peut attendre |
 
 * Les livrables **intermédiaires** sont livrés **pendant** la phase bêta, après les indispensables : les cibles des Tendances, du Caractère sain et de la Concrétisation sont à atteindre d'ici sa fin.
-* Le socle technique (collecte, stockage, sources externes, qualité) et la gouvernance (glossaire, registre des traitements, habilitations) ne sont pas priorisés : ce sont des prérequis, dont le coût entre dans l'effort des livrables qui en dépendent.
+* Le socle technique (collecte des données internes et des sources externes, stockage, transformation, contrôles de qualité, mise à disposition ; alignement du 23 décembre 2026 sur la note de synthèse) et la gouvernance (glossaire, registre des traitements, habilitations) ne sont pas priorisés : ce sont des prérequis, dont le coût entre dans l'effort des livrables qui en dépendent.
 
 ### Éléments pour l'analyse RICE
 
@@ -257,11 +258,31 @@ Classement d'ensemble des livrables data, retenu lors de la validation de la syn
 | 7 | Concrétisation | 2 500 | Utilisateurs qui font des recherches | 2 | 100 % | Rien n'est mesuré aujourd'hui, la mesure est bien définie |
 | 2 | Top 50 des tendances | 3 000 | Affiché à tous | 1 | 80 % | Les poids et les fenêtres ne sont pas encore éprouvés |
 | 3 | Caractère sain | 3 000 | Score affiché sur chaque recette | 1 | 80 % | L'échelle est nouvelle et sa pondération reste à affiner |
-| 9 | Reprise des recettes | 2 500 | Utilisateurs qui font des recherches (catalogue plus riche) | 1 | 80 % | Le taux de rejet au contrôle qualité est inconnu |
+| 9 | Reprise des recettes | 2 500 | Utilisateurs qui font des recherches (catalogue plus riche) | 2 | 80 % | Le taux de rejet au contrôle qualité est inconnu |
 | 8 | Bilans de campagne | 1 500 | Utilisateurs avec la publicité activée, plus quelques annonceurs | 0,5 | 50 % | Ce sont des intentions : aucun partenariat signé, pas d'offre |
 | 4 | Caractère local | 500 | Effet différé : les décisions viendront après la bêta | 0,25 | 50 % | Aucune réflexion préalable, aucune cible |
 
-* L'**effort** sera estimé avec les équipes techniques lors de la rédaction de la note de synthèse.
+* L'**effort** est estimé en personnes-semaines (p-s) lors de la rédaction de la note de synthèse (décision du 23 décembre 2026).
+  * **Total par groupe** : il découle de la capacité de l'équipe Data (environ 4,5 équivalents temps plein) et de la durée de chaque objectif. O1 : 8 semaines, soit 36 p-s ; O2 : 6 semaines, soit 27 p-s.
+  * **Socle technique** : 31 p-s. Sa mise en service (24 p-s) est imputée à parts égales aux quatre livrables de O1 ; ses extensions (7 p-s) sont imputées aux livrables de O2 selon ce que chacun ajoute : un flux de publication vers la plateforme pour le top 50, une nouvelle source pour la reprise (plateforme actuelle) et pour le caractère sain (Ciqual, Open Food Facts, NOVA). Le socle pèse ainsi deux fois plus que les livrables de O1 eux-mêmes (répartition revue le 23 décembre 2026, sans changer l'effort total des livrables).
+  * **Répartition** : estimation relative au jugé, sans décomposition en tâches.
+
+| # | Livrable | Part du socle | Effort propre | Effort |
+|---|---|---|---|---|
+| 1 | Engagement | 6 | 2 | 8 |
+| 5 | Accueil des contenus maison | 6 | 2 | 8 |
+| 6 | Usages | 6 | 3 | 9 |
+| 7 | Concrétisation | 6 | 5 | 11 |
+| 2 | Top 50 des tendances | 1 | 3 | 4 |
+| 3 | Caractère sain | 3 | 10 | 13 |
+| 9 | Reprise des recettes | 3 | 7 | 10 |
+| 8 | Bilans de campagne | — | 5 | 5 |
+| 4 | Caractère local | — | 2 | 2 |
+
+* **Effort de O3** : sans total imposé, car O3 sort du budget prévisionnel ; il tient dans la marge des deux dernières semaines (environ 9 p-s, partagées avec le bilan de clôture).
+
+* **Impact de la reprise des recettes** : porté de 1 à 2 le 23 décembre 2026.
+* **Lecture du RICE** (décision du 23 décembre 2026) : les groupes de priorité restent ceux validés par le responsable éditorial, car ils suivent les dépendances (le socle et les interactions pondérées de O1 sont des prérequis). Le RICE ordonne les livrables **à l'intérieur de chaque groupe**. Le top 50 des tendances obtient le meilleur score global (600), parce qu'il réutilise O1 : il **ouvre O2**.
 
 ## Thèmes transverses
 

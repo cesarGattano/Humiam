@@ -2,11 +2,11 @@
 
 | Markdown | LaTeX |
 |---|---|
-| `# Titre` (titre du document) | `\title{}` dans le préambule |
-| `## Partie` | `\chapter{}` |
-| `### Sous-partie` | `\section{}` |
-| `#### Sous-sous-partie` | `\subsection{}` |
-| niveau plus profond | `\paragraph{}` non numéroté, ou restructurer avec César |
+| `# Titre` (titre du `.md` source, un élément du livrable) | `\chapter{}`, précédé de `% Source: ../<fichier>.md` ; le titre du document (`\title{}`) reprend la dénomination du livrable dans le règlement |
+| `## Partie` | `\section{}` |
+| `### Sous-partie` | `\subsection{}` |
+| niveau plus profond | `\subsubsection{}` ou `\paragraph{}` non numéroté, ou restructurer avec César |
+| `## Annexes…` d'un élément | après `\appendix`, `\chapter{}` d'annexes de l'élément ; ses `###` deviennent des `\section{}` |
 | `**gras**` | `\textbf{}` |
 | `*italique*` | `\emph{}` |
 | `` `code` `` | `\code{}` (seuls `%` et `#` s'échappent ; voir [class-api.md](class-api.md)) |

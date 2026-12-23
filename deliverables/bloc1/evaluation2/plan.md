@@ -22,7 +22,7 @@ Règle de comptage : la page de garde, le sommaire et la liste des annexes ne co
 
 | Section | Compétences | Corps (pages) | Annexes (pages) | Contenu des annexes |
 |---|---|---|---|---|
-| Note de synthèse : introduction (0,25), objectifs SMART et périmètre (0,75), étude d'opportunités (0,75), faisabilité et gouvernance de la donnée (0,75), conclusions RICE (0,5) | C1 | 3 | 2 | tableau RICE complet, benchmark détaillé |
+| Note de synthèse : introduction (0,25), objectifs SMART et périmètre (0,75), étude d'opportunités (0,75), faisabilité et gouvernance de la donnée (0,75), conclusions RICE (0,5) | C1 | 3 | 2 | tableau RICE complet |
 | Avant-projet : hypothèses et préconisations techniques macro (0,75), accessibilité côté équipe et utilisateurs finaux (0,5), actions RGPD techniques et non techniques (0,75). Feuille de route, calendrier et équipe renvoyés au document associé à E3 | C1 | 2 | 1 | tableau des actions RGPD (action, type, responsable, échéance) |
 | Topographie des données, dans l'ordre et sous les intitulés de la grille : sémantique (0,25), modèles de données (0,5), traitements et flux (0,75), mise à disposition, accès et conditions d'utilisation (0,5). Mêmes noms de flux que la matrice des flux de l'étude technique | C2 | 2 | 3 | glossaire métier avec métadonnées (1,5), dictionnaire de données ou modèles détaillés par système (1,5) |
 | Étude technique d'architecture, une rubrique titrée par élément de la grille : analyse fonctionnelle et contraintes métier (0,5), besoins non fonctionnels dont accessibilité des livrables et des postes (0,25), représentation fonctionnelle (0,25), représentation applicative et extrait de la matrice des flux (0,5), représentation d'infrastructure (0,25), représentation opérationnelle (0,25), décisions d'architecture (0,5), processus RGPD avec un schéma (0,75), stratégie RGESN (0,25), risques et coûts (0,5). Schémas simplifiés dans le corps ; faute de place, un texte descriptif renvoie au schéma complet en annexe | C3 | 4 | 5 | matrice des flux complète (1), fiches de décisions d'architecture (1,5), registre des traitements (1), grille RGESN (1), représentations en grand format (0,5) |
@@ -37,6 +37,7 @@ Règle de comptage : la page de garde, le sommaire et la liste des annexes ne co
 |---|---|---|---|
 | C6 | Les commandes communiquées aux prestataires externes couvrent les objectifs, la méthodologie, les outils, les livrables et les critères d'acceptance | Aspect prestataire non traité | À préparer |
 | C3 | Le choix des éventuels prestataires techniques intègre leur démarche d'éco-responsabilité | Aspect prestataire non traité | Le mot « éventuels » permet de dire que, sans prestataire, le critère est sans objet |
+| C1 | Benchmark des solutions et projets existants, prévu par la structure proposée pour la note de synthèse (ce n'est pas un critère de la grille) | Juger la pertinence de la demande métier ne relève pas de la position du data engineer : le besoin est validé par le responsable éditorial | « Le benchmark des solutions est mené dans l'étude technique, là où il éclaire les choix d'outils et d'architecture » |
 
 ## Incohérences assumées
 
@@ -50,6 +51,7 @@ Règle de comptage : la page de garde, le sommaire et la liste des annexes ne co
 | L'activité des bêta-testeurs est **synthétique** : générée en historique depuis le 16 novembre 2026, puis en flux continu jusqu'à fin mars 2027 | La bêta n'existe pas | Les mesures intermédiaires du bilan sont calculées sur ces données, pas inventées. Aucune donnée personnelle réelle n'est traitée, mais les traitements sont conçus comme pour des données réelles |
 | L'équipe projet compte une dizaine de rôles, mais la réalisation est menée par **César seul**, avec l'assistance d'une IA | Projet de certification individuel | À préparer. Être transparent sur l'usage de l'IA et sur la part personnelle du travail |
 | Dans la fiction, la plateforme et le projet data sont hébergés **dans le cloud** ; la réalisation tourne **en local** (Docker), avec des équivalents open source des services cloud | Aucun budget pour un hébergement réel | À préparer |
+| Le projet fictif livre des **restitutions** (tableaux de bord, top 50, score du caractère sain, bilans de campagne), mais la réalisation s'arrête à la **mise à disposition des données** : ces restitutions ne sont réalisées que si une évaluation l'exige | César est évalué comme data engineer, sur l'ingénierie en amont (voir CLAUDE.md, « Livrables de la certification et livrables du projet ») | « Le socle technique et la mise à disposition des données sont réalisés et prouvés par E4, E5 et E7 ; les restitutions relèvent des équipes en aval et ne sont réalisées que si une évaluation l'exige » |
 
 ## Constats structurants
 
@@ -81,7 +83,7 @@ Règle de comptage : la page de garde, le sommaire et la liste des annexes ne co
 | 0 | Notions à apprendre (SMART, RICE, topographie, vues d'architecture, matrice des flux, décisions d'architecture, RGESN, registre RGPD, critères de fiabilité des sources) | `notions.md` (César) | toutes | au fil de l'eau |
 | 1 | Budget de pages : répartir les 15 + 15 pages entre les sections, repérer d'autres critères à sacrifier | tableau dans ce plan | toutes | décembre |
 | 2 | Synthèse d'enquête fictive et décisions de contexte | `context/` | C1 | décembre |
-| 3 | Note de synthèse (introduction, objectifs SMART et périmètre, étude d'opportunités et benchmark, faisabilité, conclusions RICE) | section du rapport | C1 | décembre |
+| 3 | Note de synthèse (introduction, objectifs SMART et périmètre, étude d'opportunités, faisabilité, conclusions RICE) | section du rapport | C1 | décembre |
 | 4 | Lancement de la veille : thème, sources fiables, agrégateur, créneau hebdomadaire | fiche de veille, journal daté | C4 | début janvier au plus tard |
 | 5 | Configuration du suivi de projet : outil accessible, rituels documentés, indicateurs, budget prévisionnel | tableau de suivi, règles des rituels | C6 | début janvier au plus tard |
 | 6 | Avant-projet : hypothèses et préconisations techniques macro, accessibilité (équipe et utilisateurs finaux), actions RGPD techniques et non techniques | section du rapport, document partagé avec E3 | C1 | janvier |

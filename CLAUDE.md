@@ -36,6 +36,15 @@ Source : [fiche RNCP37638 sur France compétences](https://www.francecompetences
 * **E6 est hors périmètre** : déjà traitée séparément (voir [Takeoff-DBT](https://github.com/cesarGattano/Takeoff-DBT)). Ne pas en tenir compte, et notamment ne pas fusionner E2 avec E6 : E2 porte sur la dimension pilotage.
 * E5 et E7 demandent en principe un projet fictif proposé par l'équipe pédagogique ou un projet réalisé en poste. Le formateur accepte de tenter de les couvrir avec Humiam ; en cas de difficulté, il fournira des briefs fictifs dédiés. Signaler tôt tout point où Humiam peine à satisfaire les critères de E5 ou E7.
 
+### Livrables de la certification et livrables du projet
+
+Deux notions distinctes, à ne pas confondre (décision du 23 décembre 2026) :
+
+* **Livrables de la certification** : les documents et réalisations remis au jury, définis par le règlement (rapports, grilles, supports, code, démonstrations). Ce sont eux qui sont évalués.
+* **Livrables du projet** : ce que le projet data fictif de Humiam livre à ses commanditaires (tableaux de bord, scores, bilans de campagne…). Ils décrivent la fiction ; certains ne seront jamais réalisés.
+* César est jugé comme **data engineer** : il réalise la partie ingénierie en amont (collecte, stockage, transformation, qualité, mise à disposition des données), pas les restitutions en aval comme les tableaux de bord. Un livrable du projet n'est réalisé que dans la mesure où une évaluation l'exige.
+* Dans les documents, préciser de quels livrables on parle quand le contexte ne suffit pas.
+
 ### Points clés du règlement
 
 * **Format de l'oral (titre complet, 90 min)** : 60 min de présentation des blocs 1 à 3, possiblement sous la forme d'une mise en situation unique qui agrège les modalités (avec une démonstration et la simulation de réunion de lancement), puis 10 min d'échange sur E6, 10 min de présentation de E7 et 10 min de questions du jury.
@@ -74,7 +83,7 @@ Source : [fiche RNCP37638 sur France compétences](https://www.francecompetences
   * `README.md` : vue d'ensemble des blocs, liste des évaluations, glossaire
   * `blocN/BLOCN.md` : description des évaluations du bloc (tâches, livrables, contraintes d'évaluation)
   * `blocN/competences.md` : intitulé des compétences du bloc
-  * `blocN/evaluationN/` : travail en cours sur le livrable de l'évaluation N (fond en `.md`, mise en forme en `.tex` à côté)
+  * `blocN/evaluationN/` : travail en cours sur le livrable de l'évaluation N (fond en `.md`, mise en forme dans un fichier `.tex` unique du sous-dossier `latex/`, nommé d'après la dénomination du livrable dans le règlement)
   * `template/latex/` : classe LaTeX commune à tous les livrables (`humiam.cls`), template de départ et configuration de compilation
 * `.claude/skills/latex/` : skill Claude Code qui décrit les conventions de conversion Markdown → LaTeX
 * [context/](context) : contexte d'entreprise fictif de Humiam, construit étape par étape ; chaque décision y est consignée (index dans `context/README.md`)
@@ -90,6 +99,7 @@ Source : [fiche RNCP37638 sur France compétences](https://www.francecompetences
 
 * **Ne jamais modifier le dossier [logbook/](logbook)** : il est réservé à César. Il peut être lu pour le contexte.
 * **Langue** : livrables et contenu des documents Markdown en français ; noms de fichiers, code, messages de commit et commentaires dans le code en anglais. Exception : toujours écrire « RGPD », jamais « GDPR », y compris dans les noms de fichiers.
+* **Pas d'écriture inclusive dans les livrables** : le masculin sert de genre neutre (ex. « le chargé de partenariats », « le responsable éditorial »). Décision du 23 décembre 2026.
 * **Veille RGPD** : dès qu'une donnée ou une fonctionnalité évoquée soulève un enjeu RGPD, l'ajouter comme avertissement dans [context/rgpd_watchlist.md](context/rgpd_watchlist.md), même si elle n'est pas exploitée dans le projet.
 * **Commits** : format gitmoji conventionnel, en anglais (ex. `docs: :memo: Add interview grid`).
 * **Branches** : chaque travail se fait sur une branche dédiée, créée depuis `dev`, puis fusionnée dans `dev` par pull request. Seul `dev` est fusionné dans `main`, à chaque finalisation d'une évaluation et de ses livrables associés. Ne jamais ouvrir de pull request d'une branche de travail vers `main`, ni pousser directement sur `main`.
