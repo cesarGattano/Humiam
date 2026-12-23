@@ -83,7 +83,7 @@ Deux notions distinctes, à ne pas confondre (décision du 23 décembre 2026) :
   * `README.md` : vue d'ensemble des blocs, liste des évaluations, glossaire
   * `blocN/BLOCN.md` : description des évaluations du bloc (tâches, livrables, contraintes d'évaluation)
   * `blocN/competences.md` : intitulé des compétences du bloc
-  * `blocN/evaluationN/` : travail en cours sur le livrable de l'évaluation N (fond en `.md`, mise en forme en `.tex` à côté)
+  * `blocN/evaluationN/` : travail en cours sur le livrable de l'évaluation N (fond en `.md`, mise en forme dans un fichier `.tex` unique du sous-dossier `latex/`, nommé d'après la dénomination du livrable dans le règlement)
   * `template/latex/` : classe LaTeX commune à tous les livrables (`humiam.cls`), template de départ et configuration de compilation
 * `.claude/skills/latex/` : skill Claude Code qui décrit les conventions de conversion Markdown → LaTeX
 * [context/](context) : contexte d'entreprise fictif de Humiam, construit étape par étape ; chaque décision y est consignée (index dans `context/README.md`)

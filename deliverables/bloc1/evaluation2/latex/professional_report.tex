@@ -1,0 +1,325 @@
+% Humiam deliverable - E2: professional report
+% Filled element by element; each chapter names its Markdown source
+\documentclass{humiam}
+
+\title{Rapport professionnel}
+\shorttitle{Rapport professionnel}
+\author{César Gattano}
+\evaluation{Évaluation E2}
+\competences{Compétences C1, C2, C3, C4, C6}
+\docversion{0.1}
+\date{\today}
+
+\begin{document}
+
+\maketitle
+\tableofcontents
+
+% Source: ../synthesis_note.md
+\chapter{Note de synthèse}
+\label{chap:synthesis-note}
+
+\section{Introduction}
+\label{sec:introduction}
+
+Humiam est une PME d'une cinquantaine de salariés qui exploite une plateforme de recettes de cuisine communautaires. Cette plateforme est devenue limitée en termes de possibilités, et de nombreux aspects affectent l'expérience utilisateur. Les outils de mesure d'audience sont également limités aux mesures globales de l'hébergeur; de ce fait, l'équipe métier est contrainte de faire des choix sans données fiables sur lesquelles se reposer.
+
+L'entreprise a décidé de la remplacer par une nouvelle plateforme, pensée comme un réseau social de recettes de cuisine. Un MVP est ouvert depuis novembre 2026 à un panel de bêta-testeurs pour six mois. L'activité des bêta-testeurs est collectée, mais son exploitation n'est pas encore définie. Les enjeux du projet data sont triples: évaluer la nouvelle plateforme, permettre à l'équipe métier d'analyser les usages autour d'une alimentation saine, de saison et locale, et permettre au chargé de partenariats de déployer un nouveau marché publicitaire auprès des annonceurs.
+
+Le besoin a été exprimé par le responsable éditorial et complété par le chargé de partenariats. Nous le reformulons ainsi: collecter, fiabiliser et mettre à disposition les données de la nouvelle plateforme et des sources externes utiles, afin de mesurer l'engagement de la communauté, les tendances, le caractère sain et local des recettes, l'accueil des contenus maison, la régularité d'usage et l'aboutissement des recherches, ainsi que la visibilité des recettes sponsorisées.
+
+Cette note présente les \hyperref[sec:objectives]{objectifs et le périmètre fonctionnel du projet}, l'\hyperref[sec:opportunities]{étude d'opportunités}, l'\hyperref[sec:feasibility-governance]{étude de faisabilité et la gouvernance de la donnée} et l'\hyperref[sec:rice]{analyse RICE}.
+
+\section{Objectifs et périmètre fonctionnel du projet}
+\label{sec:objectives}
+
+La phase bêta se déroule de novembre 2026 à mai 2027 et le projet data de décembre 2026 à mars 2027. Ses objectifs découlent des cibles que se sont fixées l'équipe métier et le chargé de partenariats.
+
+\subsection{Cibles métier}
+\label{subsec:business-targets}
+
+Elles sont à atteindre d'ici la \textbf{fin de la phase bêta}. Leur atteinte dépend des actions métier (ligne éditoriale, animations, parcours d'initiation); le projet data les rend mesurables, il livrera une mesure intermédiaire de ces cibles. Elles portent sur huit thèmes: l'engagement de la communauté, l'accueil des contenus maison, la régularité d'usage, l'aboutissement des recherches, les tendances, le caractère sain, les recettes sponsorisées et le caractère local. Leurs définitions détaillées figurent en annexe~\ref{sec:detailed-targets}.
+
+\subsection{Objectifs SMART du projet}
+\label{subsec:smart-objectives}
+
+Les objectifs du projet suivent les priorités validées par le responsable éditorial à l'issue de l'enquête, avec une échéance par groupe de livrables. Ils sont rédigés selon la méthode SMART (voir annexe~\ref{sec:smart-criteria}).
+
+\textbf{O1: restitutions indispensables à la bêta.} D'ici fin janvier 2027, mettre en service le socle technique (voir annexe~\ref{sec:technical-foundation}) et quatre tableaux de bord: l'engagement et les usages pour les community managers, l'accueil des contenus maison pour le responsable éditorial, la concrétisation pour les deux. Chaque tableau de bord couvre l'activité collectée depuis le début du bêta-test, est mis à jour chaque semaine et est validé par ses exploitants. L'équipe Data y consacre les huit premières semaines du projet.
+
+\textbf{O2: restitutions intermédiaires.} D'ici mi-mars 2027, en s'appuyant sur le socle livré par O1: publier chaque semaine le top 50 des tendances sur la plateforme, et les recettes en progression en interne; calculer automatiquement le score du caractère sain de toutes les recettes structurées convenablement, et signaler chaque semaine aux nutritionnistes les recettes qui entrent dans le top 50; migrer la sélection par l'équipe métier des recettes de la plateforme actuelle, anonymisées et contrôlées automatiquement. L'équipe Data y consacre six semaines du projet.
+
+\textbf{O3: restitutions qui peuvent attendre.} Si la marge le permet, avant le 31 mars 2027: produire chaque mois, pour le chargé de partenariats, un bilan de campagne accessible par annonceur des recettes sponsorisées testées pendant la bêta, et pour le responsable éditorial, le suivi du caractère local. L'enveloppe allouée étant serrée, cet objectif est le premier sacrifié en cas de dérive et reporté après le projet.
+
+\textbf{O4: clôture.} Le 31 mars 2027, remettre à la direction un bilan opérationnel et financier qui donne une mesure intermédiaire de chaque cible métier, explique chaque écart aux objectifs et au budget prévisionnel, et planifie la mesure finale de mi-mai 2027.
+
+\subsection{Périmètre fonctionnel}
+\label{subsec:functional-scope}
+
+Le périmètre fonctionnel couvre les neuf livrables destinés à l'équipe métier et au chargé de partenariats: les tableaux de bord de l'engagement, de l'accueil des contenus maison, des usages et de la concrétisation (O1); le top 50 des tendances, le score du caractère sain et la reprise des recettes (O2); les bilans de campagne et le suivi du caractère local (O3). Le top 50 et le score du caractère sain sont aussi affichés aux utilisateurs. Il couvre aussi le socle technique qui les alimente, à partir de l'activité des bêta-testeurs collectée par le MVP (connexions, recherches, interactions), des recettes et de leurs métadonnées, d'une sélection par l'équipe métier des recettes de la plateforme actuelle et de sources externes: tables nutritionnelles Ciqual et Open Food Facts, référentiels des produits de saison, des productions par territoire et des communes, calendrier des fêtes et événements. Il inclut enfin la gouvernance de la donnée nécessaire à ces livrables: glossaire métier, registre des traitements, habilitations.
+
+\section{Étude d'opportunités}
+\label{sec:opportunities}
+
+Les entretiens métier se sont déroulés en novembre 2026 (7 pour autant de rôles producteur, 5 pour les rôles exploitants). La synthèse a été validée début décembre 2026 par le responsable éditorial.
+
+\textbf{Constat actuel}: les équipes métier travaillent et décident aujourd'hui sans données fiables (métriques de l'hébergeur, commentaires). Les recherches des utilisateurs ne sont pas enregistrées. L'évaluation d'un nutritionniste d'une recette se fait en 30 minutes, et ne permet pas d'envisager de suivre le volume des recettes communautaires. Le chargé de partenariats, au stade de la prospection, n'a encore aucun moyen de mesure à présenter aux annonceurs.
+
+\textbf{Opportunités}:
+
+\begin{itemize}
+  \item \textbf{Activité déjà collectée}: le MVP enregistre l'activité des bêta-testeurs depuis novembre 2026 (O1).
+  \item \textbf{Saisie structurée des ingrédients}: calculs automatiques du caractère sain et de la saisonnalité (O2).
+  \item \textbf{Données publiques de référence} fondent le score du caractère sain sans coût de licence (O2).
+  \item \textbf{Panel appétent} pour les solutions numériques d'aide à la cuisine justifie des cibles élevées (O1).
+  \item \textbf{Demande croissante de recettes de saison} chez les utilisateurs qui se mettent au fait maison (O2).
+\end{itemize}
+
+\textbf{Contraintes}:
+
+\begin{itemize}
+  \item \textbf{Aucune valeur de référence}: la mesure intermédiaire du bilan (O4) servira de référence.
+  \item \textbf{Biais du panel} de bêta-testeurs, plus motivés que le grand public, sur les cibles métiers (O1).
+  \item \textbf{Croissance du panel} (de 500 à 3\,000 bêta-testeurs): top 50 instable, comparaisons délicates (O2).
+  \item \textbf{Sources externes imparfaites} (Ciqual, Open Food Facts): incomplètes, erronées, manquantes (O2).
+  \item \textbf{Exigences RGPD}: analyse d'impact (AIPD) avant exploitation, aucune collecte de l'engagement passif, conservation des activités limitée à 13 mois (O1); inférence de données sensibles prohibée (\textbf{convictions religieuses}, \textbf{état de santé}).
+\end{itemize}
+
+\textbf{Arbitrages}: trois points de tension sont apparus entre les acteurs et ont été arbitrés lors de la validation de la synthèse (voir annexe~\ref{sec:arbitrations}).
+
+\section{Étude de la faisabilité et gouvernance de la donnée}
+\label{sec:feasibility-governance}
+
+\subsection{Faisabilité}
+\label{subsec:feasibility}
+
+\textbf{Objectifs}: O1 occupe 8 semaines, O2, 6 semaines, les deux semaines restantes vont au bilan de clôture (O4) et, si la marge le permet, à O3.
+
+\textbf{Qualité}: un livrable est validé par ses exploitants, couvre l'activité collectée depuis le début de la bêta et est mis à jour à la fréquence attendue (hebdomadaire ou mensuelle). La qualité des données repose sur des contrôles automatiques dès le socle technique (O1). Les recettes reprises passent un contrôle qualité, les nutritionnistes compense les imperfections des sources externes (O2).
+
+\textbf{Coûts}: le budget prévisionnel atteint l'enveloppe allouée de 150~k€: 142~k€ (temps équipe projet), 2,4~k€ (dépenses externes) et 5,6~k€ (surveillance après projet). O3 réalisé uniquement sur la marge.
+
+\textbf{Délais}: 80 jours ouvrés, du 7 décembre 2026 au 31 mars 2027 (limite ferme). J1 fin janvier (O1), J2 mi-mars (O2), J3 avant la clôture si la marge le permet (O3).
+
+\textbf{Moyens mobilisables}: une équipe Data (head of data, deux data engineers, analytics engineer et data analyst à 80~\%, data steward à 50~\%) et des appuis ponctuels de 5 à 20~\% (cloud / DevOps, bases de données, back-end, UX/UI, cybersécurité, juriste / DPO). Un cloud français héberge déjà le MVP, sans transfert de données hors UE, et les outils de suivi (GitHub, GitHub Projects) sont en place.
+
+\textbf{Conclusion}: le projet est faisable, sous quatre conditions: l'AIPD est menée avant la mise en service de O1, les équipes Dev, Infra et Base de données, très sollicitées par la bêta, sont disponibles dès janvier (principal risque), les dépenses externes restent sous leur plafond, et O3 sert de variable d'ajustement.
+
+\subsection{Gouvernance de la donnée}
+\label{subsec:governance}
+
+\textbf{Rôles et domaines}: les données sont réparties en sept \hyperref[sec:data-domains]{domaines}, chacun confié à un seul \textbf{propriétaire} nommé, qui en fixe les définitions, la qualité attendue, les droits d'accès et les usages autorisés. Le \textbf{data steward} tient le glossaire métier et le catalogue, suit la qualité et instruit les demandes; les \textbf{dépositaires} assurent la partie technique (stockage, sécurité, application des droits) et les \textbf{analystes} produisent les indicateurs et les restitutions dans le respect du glossaire. Le \textbf{head of data} définit le cadre de gouvernance et l'architecture. Le \textbf{DPO} conseille et contrôle la conformité au RGPD; il n'est propriétaire d'aucun domaine, ce qui préserve son indépendance.
+
+\textbf{Règles de décision et d'accès}: une \hyperref[sec:raci]{matrice RACI} couvre neuf activités, de la définition d'un indicateur à l'intégration d'une nouvelle source externe, avec un seul approbateur par activité. Un accès accordé est le plus restreint qui suffit (moindre privilège), attribué de préférence par groupe ou par rôle, et tracé. Les habilitations sont revues tous les six mois pour les données personnelles et sensibles, tous les ans pour les autres; en cas de départ, les accès sont retirés sans délai par le dépositaire.
+
+\textbf{Après le projet}: un dossier de passation remis à la clôture transmet les référentiels (glossaire, catalogue, matrice, registres, liste des accès), et la première revue du cadre a lieu à la fin de la bêta, en même temps que la mesure finale des cibles.
+
+\section{Conclusions: analyse RICE}
+\label{sec:rice}
+
+La méthode RICE classe les livrables selon le rapport entre leur valeur et leur coût: score = portée × impact × confiance / effort. L'effort, en personnes-semaines, inclut le socle technique, qui pèse plus lourd que les livrables eux-mêmes; il est imputé aux livrables qui le mettent en service (O1) ou l'étendent (O2). Les facteurs et leur estimation sont détaillés en \hyperref[sec:detailed-rice]{annexe}.
+
+\begin{center}
+  \begin{tabularx}{\linewidth}{l Y}
+    \toprule
+    \tableheader
+    \textbf{Groupe} & \textbf{Livrables classés par score} \\
+    \midrule
+    O1              & Usages (533), engagement (500), accueil des contenus maison (500), concrétisation (455) \\
+    O2              & Top 50 des tendances (600), reprise des recettes (400), caractère sain (185) \\
+    O3              & Bilans de campagne (75), caractère local (31) \\
+    \bottomrule
+  \end{tabularx}
+\end{center}
+
+Les groupes restent ceux validés par le responsable éditorial, car ils suivent les dépendances. Les livrables de O2 ont pour prérequis la réalisation du socle commun et de certains livrables de O1. Le RICE ordonne ainsi les livrables \textbf{à l'intérieur de chaque groupe}.
+
+\begin{itemize}
+  \item \textbf{O1}: malgré le poids du socle, ses livrables obtiennent des scores élevés, portés par un impact fort et une confiance élevée. Les usages passent en premier, la concrétisation, la plus coûteuse, en dernier.
+  \item \textbf{O2}: le top 50 des tendances obtient le meilleur score global, parce qu'il réutilise les acquis de O1 pour un effort réduit. Il \textbf{ouvre O2}. Le caractère sain, le plus coûteux, ferme le groupe.
+  \item \textbf{O3}: les scores faibles, dus à une portée, un impact et une confiance limités (aucun partenariat signé, aucune cible pour le caractère local), confirment que ce groupe est le premier sacrifié en cas de dérive.
+\end{itemize}
+
+Le besoin est établi, le projet est faisable dans les moyens alloués, et l'ordre de réalisation est confirmé: le projet peut être lancé selon les jalons prévus.
+
+\appendix
+
+% Source: ../synthesis_note.md
+\chapter{Annexes de la note de synthèse}
+\label{chap:synthesis-note-appendices}
+
+\section{Cibles métier détaillées}
+\label{sec:detailed-targets}
+
+Définitions communes:
+
+\begin{itemize}
+  \item un \textbf{utilisateur actif} d'une semaine s'y est connecté au moins une fois;
+  \item une \textbf{action engageante} est une interaction de niveau 3 ou plus, sur une échelle de cinq niveaux d'engagement:
+\end{itemize}
+
+\begin{center}
+  \begin{tabularx}{\linewidth}{c >{\raggedright\arraybackslash}p{4.4cm} Y}
+    \toprule
+    \tableheader
+    \textbf{Niveau} & \textbf{Type d'engagement}                   & \textbf{Interactions}                                                                                                                            \\
+    \midrule
+    1               & \textbf{Passif} (invisible)                  & Temps passé sur une page, parcours du catalogue d'un autre utilisateur                                                                           \\
+    2               & \textbf{Réactif} (visible, sans effort)      & Smiley posé sur un contenu, abonnement à un autre utilisateur                                                                                    \\
+    3               & \textbf{Appropriation et partage}            & Ajout d'une recette à son espace \enquote{Inspiration}, partage volontaire d'une recette à un autre utilisateur                                  \\
+    4               & \textbf{Intention, conservation et création} & Ajout d'une recette à son espace \enquote{Cuisine}, ajout de la recette d'un autre utilisateur à l'un de ses catalogues, création d'une variante \\
+    5               & \textbf{Réalisation}                         & Réalisation déclarée d'une recette                                                                                                               \\
+    \bottomrule
+  \end{tabularx}
+\end{center}
+
+\begin{itemize}
+  \item un compte est \textbf{régulier} lorsque, sur les 16 dernières semaines, il a validé au moins autant de semaines qu'il en a manquées; un nouvel inscrit le devient après 4 semaines consécutives d'utilisation;
+  \item le \textbf{top 50 des tendances} classe les recettes selon leur popularité sur 4 semaines glissantes, calculée à partir des interactions pondérées par niveau d'engagement.
+\end{itemize}
+
+% Keep the targets table in one piece, on the next page
+\clearpage
+Toutes les cibles sont à atteindre d'ici la fin de la phase bêta (mi-mai 2027).
+
+\begin{xltabular}{\linewidth}{>{\raggedright\arraybackslash}p{2.8cm} Y >{\raggedright\arraybackslash}p{2.5cm} >{\centering\arraybackslash}p{1.7cm}}
+  \toprule
+  \tableheader
+  \textbf{Question métier} & \textbf{Cible} & \textbf{Calcul} & \textbf{Objectif du projet} \\
+  \midrule
+  \endfirsthead
+  \toprule
+  \tableheader
+  \textbf{Question métier} & \textbf{Cible} & \textbf{Calcul} & \textbf{Objectif du projet} \\
+  \midrule
+  \endhead
+  \midrule
+  \multicolumn{4}{r}{\small\color{HumiamMuted}Suite page suivante} \\
+  \endfoot
+  \bottomrule
+  \endlastfoot
+  Engagement de la communauté  & 30~\% des utilisateurs actifs de la semaine ont au moins une action engageante dans cette même semaine & hebdomadaire & O1 \\
+  Accueil des contenus maison  & Une recette maison suscite, en médiane, 2 fois plus d'actions engageantes qu'une recette communautaire comparable (publiée la même semaine, avec au moins une action engageante), sur les 4 semaines qui suivent sa publication & hebdomadaire & O1 \\
+  Régularité d'usage           & 60~\% des comptes non supprimés, inscrits depuis au moins 4 semaines, sont réguliers; 60~\% des inscrits pendant la bêta suivent le parcours d'initiation jusqu'au bout (toutes les étapes en ligne à la fin de la bêta) & hebdomadaire & O1 \\
+  Aboutissement des recherches & Au plus 5~\% de recherches sans résultat; 50~\% des recherches avec résultats sont abouties, c'est-à-dire suivies d'une action engageante dans la même visite & mensuel & O1 \\
+  Tendances                    & Parmi les contenus maison du mois: 25~\% partagent le type de plat ou l'ingrédient principal d'une recette du top 50 au moment de leur publication; 25~\% anticipent les tendances (leur type de plat ou leur ingrédient principal entre dans le top 50 dans les 1 à 4 semaines qui suivent); 50~\% n'utilisent que des ingrédients végétaux de saison, selon un calendrier national & mensuel & O2 \\
+  Caractère sain               & 100~\% des recettes du top 50 ont une évaluation vérifiée par un nutritionniste dans la semaine de leur entrée; l'écart absolu médian entre les notes des nutritionnistes et celles du calcul automatique est inférieur à 10 points sur 100, soit un demi-niveau affiché & hebdomadaire, mensuel & O2 \\
+  Recettes sponsorisées        & 100~\% des affichages d'une recette de restaurateur ont lieu auprès d'utilisateurs dont la ville est dans le rayon ciblé; au plus 10~\% de recettes sponsorisées parmi les recettes affichées aux utilisateurs qui n'ont pas désactivé la publicité; une recette sponsorisée qui correspond à la recherche figure parmi les 10 premiers résultats dans 10~\% des cas & mensuel & O3 \\
+  Caractère local              & Aucune cible chiffrée: part des actions engageantes portant sur une recette locale pour l'utilisateur qui agit, pour éclairer la stratégie après la bêta & mensuel & O3 \\
+\end{xltabular}
+
+\section{Critères SMART}
+\label{sec:smart-criteria}
+
+\begin{itemize}
+  \item \textbf{Spécifique}: l'objectif est précis et clair dans sa formulation, il doit être directement relié au travail de la personne en charge de le réaliser.
+  \item \textbf{Mesurable}: l'objectif est qualifié ou quantifié (seuil, niveau, valeur à atteindre) que ce soit sur son résultat, ou sa fréquence de rafraîchissement en cas de processus automatique.
+  \item \textbf{Acceptable (et ambitieux)}: l'objectif fait sens par rapport à l'activité de l'entreprise et il est accepté par ceux qui le portent; il est assez ambitieux pour être motivant.
+  \item \textbf{Réaliste}: l'objectif doit être possible à atteindre (plus contraignant qu'un simple souhait) compte tenu des moyens et des capacités de ceux qui le réaliseront.
+  \item \textbf{Temporellement défini}: l'objectif a un délai et une date butoir.
+\end{itemize}
+
+\section{Socle technique}
+\label{sec:technical-foundation}
+
+Le socle technique désigne l'ensemble des traitements de données partagés par tous les livrables du projet. Il ne produit aucune restitution par lui-même: il fournit aux restitutions des données fiables et à jour. Il est mis en service avec O1, puis réutilisé et complété par O2 et O3.
+
+\begin{itemize}
+  \item \textbf{Collecte}: extraction régulière des données de la plateforme (activité des bêta-testeurs, comptes, catalogues, recettes et leurs métadonnées), de la sélection des recettes de la plateforme actuelle (O2) et des sources externes (tables nutritionnelles, référentiels, calendrier des fêtes).
+  \item \textbf{Stockage}: conservation de l'historique depuis le début de la bêta, dans la limite de 13 mois pour les données d'activité rattachées à un compte.
+  \item \textbf{Transformation}: nettoyage, rapprochement des sources entre elles et calcul des indicateurs selon les définitions du glossaire métier.
+  \item \textbf{Contrôles de qualité}: vérifications automatiques à chaque chargement (par exemple complétude, cohérence, doublons), avec signalement des anomalies.
+  \item \textbf{Mise à disposition}: accès des restitutions et de leurs exploitants aux données préparées, selon leurs habilitations.
+\end{itemize}
+
+Les choix d'outils et d'architecture qui le réalisent relèvent de l'étude technique.
+
+\section{Arbitrages}
+\label{sec:arbitrations}
+
+\begin{itemize}
+  \item \textbf{Community managers et juriste / DPO}: les métriques individuelles voulues par les premiers se heurtaient au principe de minimisation. Leur accès est réservé aux community managers et tracé.
+  \item \textbf{Chargé de partenariats et community managers}: la visibilité attendue par les annonceurs s'opposait à la non-intrusion attendue par la communauté. Les recettes sponsorisées sont plafonnées à 10~\% des recettes affichées, avec une couverture minimale garantie.
+  \item \textbf{Calcul automatique et intelligence collective} sur la saisonnalité: l'avis validé de la communauté prime, et le responsable éditorial analyse les écarts et corrige les classifications manifestement erronées.
+\end{itemize}
+
+\section{Domaines de données et propriétaires}
+\label{sec:data-domains}
+
+\begin{center}
+  \begin{tabularx}{\linewidth}{>{\raggedright\arraybackslash}p{4cm} Y >{\raggedright\arraybackslash}p{4.4cm}}
+    \toprule
+    \tableheader
+    \textbf{Domaine}       & \textbf{Données}                                                                                                                                             & \textbf{Propriétaire}          \\
+    \midrule
+    Recettes et contenus   & Recettes, versions et liens entre recettes, médias, classifications (saisonnalité, type de plat), référentiels des saisons et des productions par territoire & Responsable éditorial          \\
+    Caractère sain         & Échelle, scores et évaluations, données nutritionnelles des marques, usage de Ciqual et d'Open Food Facts                                                    & Nutritionniste référent        \\
+    Comptes utilisateurs   & Pseudo, identifiants de connexion, ville, date d'inscription, consentements, préférences alimentaires, statut de donateur                                    & Directeur des opérations (COO) \\
+    Communauté et activité & Engagement, régularité d'usage, recherches, avis de l'intelligence collective, récompenses, animations, calendrier des fêtes et événements                   & Community manager référent     \\
+    Modération             & Décisions de modération, signalements, historique, demandes juridiques                                                                                       & Modérateur référent            \\
+    Partenariats           & Contrats, campagnes, affichages des recettes sponsorisées, clics de redirection, référentiel des communes                                                    & Chargé de partenariats         \\
+    Données techniques     & Journaux techniques, métadonnées de traitement                                                                                                               & Head of data                   \\
+    \bottomrule
+  \end{tabularx}
+\end{center}
+
+\section{Matrice RACI de la gouvernance}
+\label{sec:raci}
+
+R: réalise; A: approuve (un seul par activité); C: consulté; I: informé.
+
+\begin{itemize}
+  \item Les \textbf{dépositaires} sont les data engineers, l'administrateur de bases de données et l'équipe Infra \& cloud: ils assurent le stockage, la sécurité, les sauvegardes et l'application des droits.
+  \item Les \textbf{analystes} sont l'analytics engineer et le data analyst: ils transforment les données en indicateurs et en restitutions (modèles analytiques, tableaux de bord, bilans), dans le respect des définitions du glossaire et des règles de gouvernance.
+\end{itemize}
+
+\begin{center}
+  \small
+  \begin{tabularx}{\linewidth}{Y c >{\centering\arraybackslash}p{2.1cm} >{\centering\arraybackslash}p{2.4cm} c c >{\centering\arraybackslash}p{2.4cm}}
+    \toprule
+    \tableheader
+    \textbf{Activité}                                                                            & \rothead{Propriétaire                                                                        \\du domaine} & \rothead{Data steward} & \rothead{Dépositaire} & \rothead{Analyste} & \rothead{Head of data} & \rothead{DPO} \\
+    \midrule
+    1. Définir un terme ou un indicateur du glossaire métier                                     & A                     & R             & C                & C & I & —                         \\
+    2. Fixer une règle de qualité des données                                                    & A                     & R             & C                & C & I & —                         \\
+    3. Accorder un accès à des données                                                           & A                     & R (instruit)  & R (applique)     & — & — & C si données personnelles \\
+    4. Mettre en œuvre un nouveau traitement de données personnelles                             & A                     & R (documente) & R (met en œuvre) & C & C & C                         \\
+    5. Mettre à disposition une restitution                                                      & A                     & C             & C                & R & I & C si données personnelles \\
+    6. Modifier un modèle de données                                                             & C                     & C             & R                & C & A & C si données personnelles \\
+    7. Intégrer une nouvelle source externe                                                      & A                     & R (documente) & R (intègre)      & C & C & C si données personnelles \\
+    8. Fixer une durée de conservation et sa procédure de suppression (données non personnelles) & A                     & R (documente) & R (applique)     & C & C & —                         \\
+    9. Classer la sensibilité d'une donnée                                                       & A                     & R             & I                & I & — & C                         \\
+    \bottomrule
+  \end{tabularx}
+\end{center}
+
+\section{Analyse RICE détaillée}
+\label{sec:detailed-rice}
+
+La \textbf{portée} compte les bêta-testeurs touchés sur la durée de la bêta, directement ou par les décisions qu'éclaire le livrable (3\,000 au maximum). L'\textbf{impact} suit l'échelle standard, de 0,25 (minimal) à 3 (massif). La \textbf{confiance} vaut 50, 80 ou 100~\%. L'\textbf{effort} est estimé en personnes-semaines (p-s), et le total de chaque groupe découle de la capacité de l'équipe Data sur la durée de l'objectif. Capacité de l'équipe Data: environ 4,5 équivalents temps plein, soit 36 p-s pour O1 (8 semaines) et 27 p-s pour O2 (6 semaines). O3, hors budget prévisionnel, tient dans la marge des deux dernières semaines. Le socle technique représente 31 p-s: sa mise en service (24 p-s) est répartie à parts égales sur les quatre livrables de O1, et ses extensions (7 p-s) sur les livrables de O2 selon ce que chacun ajoute (un flux de publication pour le top 50, une nouvelle source pour la reprise et pour le caractère sain).
+
+\begin{landscape}
+  \begin{center}
+    \small
+    \begin{tabularx}{\linewidth}{l >{\raggedright\arraybackslash}p{3.2cm} r Y c c Y >{\raggedright\arraybackslash}p{2.2cm} r}
+      \toprule
+      \tableheader
+      \textbf{Groupe} & \textbf{Livrable}           & \textbf{Portée} & \textbf{Justification de la portée}                              & \textbf{Impact} & \textbf{Confiance} & \textbf{Justification de la confiance}                               & \textbf{Effort (p-s), dont socle} & \textbf{Score} \\
+      \midrule
+      O1              & Usages                      & 3\,000          & Tous les inscrits (régularité, parcours d'initiation)            & 2               & 80~\%              & Le parcours est construit progressivement, son effet reste incertain & 9, dont 6                         & 533            \\
+      O1              & Engagement                  & 2\,000          & Utilisateurs actifs touchés par les animations                   & 2               & 100~\%             & Irritant fort, mesure bien définie                                   & 8, dont 6                         & 500            \\
+      O1              & Accueil des contenus maison & 2\,000          & Utilisateurs exposés aux contenus maison                         & 2               & 100~\%             & Il conditionne la ligne éditoriale                                   & 8, dont 6                         & 500            \\
+      O1              & Concrétisation              & 2\,500          & Utilisateurs qui font des recherches                             & 2               & 100~\%             & Rien n'est mesuré aujourd'hui, la mesure est bien définie            & 11, dont 6                        & 455            \\
+      \midrule
+      O2              & Top 50 des tendances        & 3\,000          & Affiché à tous                                                   & 1               & 80~\%              & Les poids et les fenêtres ne sont pas encore éprouvés                & 4, dont 1                         & 600            \\
+      O2              & Reprise des recettes        & 2\,500          & Utilisateurs qui font des recherches (catalogue plus riche)      & 2               & 80~\%              & Le taux de rejet au contrôle qualité est inconnu                     & 10, dont 3                        & 400            \\
+      O2              & Caractère sain              & 3\,000          & Score affiché sur chaque recette                                 & 1               & 80~\%              & L'échelle est nouvelle et sa pondération reste à affiner             & 13, dont 3                        & 185            \\
+      \midrule
+      O3              & Bilans de campagne          & 1\,500          & Utilisateurs avec la publicité activée, plus quelques annonceurs & 0,5             & 50~\%              & Ce sont des intentions: aucun partenariat signé, pas d'offre         & 5                                 & 75             \\
+      O3              & Caractère local             & 500             & Effet différé: les décisions viendront après la bêta             & 0,25            & 50~\%              & Aucune réflexion préalable, aucune cible                             & 2                                 & 31             \\
+      \bottomrule
+    \end{tabularx}
+  \end{center}
+\end{landscape}
+
+\end{document}
